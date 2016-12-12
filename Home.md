@@ -1,0 +1,97 @@
+## Targets
+
+A target describes where a file or package should be transfered to.
+
+The extension supports the following destination types:
+
+* [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
+* [[External Node.js based scripts|target_script]]
+* [[FTP|target_ftp]]
+* [[Local or shared network folders inside a LAN|target_local]]
+* [[Mail (SMTP)|target_mail]]
+* [[Remote machines like other VS Code instances|target_remote]]
+* [[SFTP|target_sftp]]
+* [[ZIP files|target_zip]]
+
+Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "A SFTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 22,
+                "user": "tester", "password": "password"
+            },
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+                "deployed": [
+                    {
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            },
+            {
+                "type": "local",
+                "name": "My local folder",
+                "description": "A local folder",
+                "dir": "E:/test/my_package_files"
+            },
+            {
+                "type": "local",
+                "name": "My network folder",
+                "description": "A SMB shared network folder",
+                "dir": "\\\\MyServer\\my_package_files"
+            },
+            {
+                "type": "zip",
+                "name": "My ZIP file",
+                "description": "Create a ZIP file in a target directory",
+                "target": "E:/test"
+            },
+            {
+                "type": "mail",
+                "name": "My mail server",
+                "description": "An email deployer",
+                "host": "smtp.example.com", "port": 465,
+                "secure": true, "requireTLS": true,
+                "user": "mkloubert@example.com", "password": "P@assword123!",
+                "from": "mkloubert@example.com",
+                "to": "tm@example.com, ys@example.com"
+            },
+            {
+                "type": "script",
+                "name": "My script",
+                "description": "A deploy script",
+                "script": "E:/test/deploy.js",
+                "options": {
+                    "TM": 5979,
+                    "MK": "23979"
+                }
+            },
+            {
+                "type": "remote",
+                "name": "My remote target",
+                "description": "Some remote VS Code instances to deploy to",
+                "hosts": ["localhost", "192.168.0.101", "192.168.0.101:5979"]
+            },
+            {
+                "type": "app",
+                "name": "My App",
+                "description": "An app to call",
+                "app": "E:/test/deploy.cmd",
+                "arguments": ["a", "b", "c"]
+            }
+        ]
+    }
+}
+```
