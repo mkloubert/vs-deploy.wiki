@@ -4,6 +4,25 @@
 
 Deploys to a ZIP file and sends it as attachment by mail via SMTP.
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "mail",
+                "name": "My mail server",
+                "description": "An email deployer",
+                "host": "smtp.example.com", "port": 465,
+                "secure": true, "requireTLS": true,
+                "user": "mkloubert@example.com", "password": "P@assword123!",
+                "from": "mkloubert@example.com",
+                "to": "tm@example.com, ys@example.com"
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `from` | The optional email address of the sender. |
@@ -16,5 +35,3 @@ Deploys to a ZIP file and sends it as attachment by mail via SMTP.
 | `secure` | Use secure connection or not. Default: `(true)` |
 | `to` | The optional initial list of target email addresses. |
 | `user` | Username |
-
-
