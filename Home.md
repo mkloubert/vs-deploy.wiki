@@ -140,3 +140,27 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing should be opened. Can be a URL, file or executable. |
+
+## Host
+
+You can run your VS Code instance into a `host mode` what means that you are able to receive files from a remote machine.
+
+```json
+{
+    "deploy": {
+        "host": [
+            {
+                "dir": "./files_from_remotes",
+                "maxMessageSize": 134217727,
+                "port": 5979
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `dir` | The directory where incoming files should be stored. Default: `./` |
+| `maxMessageSize` | Maximum size of one remote file message. Default: `16777215` |
+| `port` | The TCP port the host should be listen on. Default: `23979` |
