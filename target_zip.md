@@ -14,6 +14,8 @@ Deploys to a ZIP file.
                 "type": "zip",
                 "name": "My ZIP file",
                 "description": "Create a ZIP file in a target directory",
+
+                "open": false,
                 "target": "E:/test"
             }
         ]
