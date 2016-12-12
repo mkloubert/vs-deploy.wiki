@@ -95,3 +95,23 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
     }
 }
 ```
+
+| Name | Description |
+| ---- | --------- |
+| `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. |
+| `description` | The description of the target. |
+| `name` | The name of the target. |
+| `sortOrder` | An optional number to sort the target elements. Default: `0` |
+| `type` | The type. |
+
+### deployed
+
+| Name | Description |
+| ---- | --------- |
+| `type` | The type. Default: `open` |
+
+#### open
+
+| Name | Description |
+| ---- | --------- |
+| `target` | The thing should be opened. Can be a URL, file or executable. |
