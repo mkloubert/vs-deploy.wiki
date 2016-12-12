@@ -2,6 +2,28 @@
 
 # FTP
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+                "deployed": [
+                    {
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
 Deploys to a FTP server.
 
 | Name | Description |
