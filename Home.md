@@ -28,18 +28,12 @@ Add a `deploy` section:
 
         "targets": [
             {
-                "type": "ftp",
-                "name": "My FTP folder",
-                "description": "A FTP folder",
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "A SFTP folder",
                 "dir": "/my_package_files",
-                "host": "localhost", "port": 21,
-                "user": "anonymous", "password": "",
-
-                "deployed": [
-                    {
-                        "target": "https://github.com/mkloubert"
-                    }
-                ]
+                "host": "localhost", "port": 22,
+                "user": "tester", "password": "password"
             }
         ],
 
