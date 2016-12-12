@@ -249,7 +249,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 
 You can run your VS Code instance into a `host mode`, what means that you are able to receive files from a remote machine via a TCP network connection.
 
-![Demo Deploy on save](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo2.gif)
+![Demo Remote](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo3.gif)
 
 ```json
 {
