@@ -143,7 +143,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 ## Host
 
-You can run your VS Code instance into a `host mode` what means that you are able to receive files from a remote machine.
+You can run your VS Code instance into a `host mode`, what means that you are able to receive files from a remote machine via a TCP network connection.
 
 ```json
 {
