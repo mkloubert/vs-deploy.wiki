@@ -45,9 +45,7 @@ Add a `deploy` section:
 
         "host": [
             {
-                "dir": "./files_from_remotes",
-                "maxMessageSize": 134217727,
-                "port": 5979
+                "dir": "./files_from_remotes"
             }
         ]
     }
