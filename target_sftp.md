@@ -4,6 +4,8 @@
 
 Deploys to a SFTP server.
 
+![Demo SFTP](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo.gif)
+
 ```json
 {
     "deploy": {
