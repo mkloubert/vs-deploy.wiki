@@ -12,14 +12,11 @@ Deploys to a FTP server.
                 "type": "ftp",
                 "name": "My FTP folder",
                 "description": "A FTP folder",
+
                 "dir": "/my_package_files",
-                "host": "localhost", "port": 21,
-                "user": "anonymous", "password": "",
-                "deployed": [
-                    {
-                        "target": "https://github.com/mkloubert"
-                    }
-                ]
+                "host": "ftp.example.com", "port": 21,
+                "secure": false,
+                "user": "mkloubert", "password": "P@assword123!"
             }
         ]
     }
