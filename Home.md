@@ -110,7 +110,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | ---- | --------- |
 | `type` | The type. Default: `open` |
 
-#### open
+##### open
 
 | Name | Description |
 | ---- | --------- |
