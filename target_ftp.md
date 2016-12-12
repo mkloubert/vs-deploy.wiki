@@ -2,6 +2,8 @@
 
 # FTP
 
+Deploys to a FTP server.
+
 ```json
 {
     "deploy": {
@@ -23,8 +25,6 @@
     }
 }
 ```
-
-Deploys to a FTP server.
 
 | Name | Description |
 | ---- | --------- |
