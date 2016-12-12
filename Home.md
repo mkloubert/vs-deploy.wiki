@@ -1,4 +1,13 @@
-## Settings
+# vs-deploy wiki
+
+## Table of contents
+
+1. [Settings](#settings-)
+   * [Packages](#packages-)
+   * [Targets](#targets-)
+   * [Host](#host-)
+
+## Settings  [[&uarr;](#table-of-contents)]
 
 Open (or create) your `settings.json` in your `.vscode` subfolder of your workspace.
 
@@ -51,7 +60,7 @@ Add a `deploy` section:
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 
-### Packages
+### Packages [[&uarr;](#settings-)]
 
 A package is a description of files of your workspace that should be deployed.
 
@@ -91,7 +100,7 @@ Add the subsection `packages` and add one or more entry:
 | `name` | The name of the package. |
 | `sortOrder` | An optional number to sort the package elements. Default: `0` |
 
-### Targets
+### Targets [[&uarr;](#settings-)]
 
 A target describes where a file or package should be transfered to.
 
@@ -199,7 +208,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
 | `type` | The type. |
 
-#### deployed
+#### deployed [[&uarr;](#targets-)]
 
 The operations that should be invoked AFTER ALL files have been deployed successfully.
 
@@ -230,13 +239,13 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | ---- | --------- |
 | `type` | The type. Default: `open` |
 
-##### open
+##### open [[&uarr;](#deployed-)]
 
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 
-### Host
+### Host [[&uarr;](#settings-)]
 
 You can run your VS Code instance into a `host mode`, what means that you are able to receive files from a remote machine via a TCP network connection.
 
