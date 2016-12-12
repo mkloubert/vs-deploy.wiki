@@ -108,6 +108,8 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 ### deployed
 
+The operations that should be invoked AFTER ALL files have been deployed successfully.
+
 ```json
 {
     "deploy": {
@@ -139,7 +141,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
-| `target` | The thing should be opened. Can be a URL, file or executable. |
+| `target` | The thing that should be opened. Can be a URL, file or executable. |
 
 ## Host
 
