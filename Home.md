@@ -60,7 +60,7 @@ Add a `deploy` section:
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 
-### Packages [[&uarr;](#settings-)]
+### Packages [[&uarr;](#settings--)]
 
 A package is a description of files of your workspace that should be deployed.
 
@@ -100,7 +100,7 @@ Add the subsection `packages` and add one or more entry:
 | `name` | The name of the package. |
 | `sortOrder` | An optional number to sort the package elements. Default: `0` |
 
-### Targets [[&uarr;](#settings-)]
+### Targets [[&uarr;](#settings--)]
 
 A target describes where a file or package should be transfered to.
 
@@ -245,7 +245,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 
-### Host [[&uarr;](#settings-)]
+### Host [[&uarr;](#settings--)]
 
 You can run your VS Code instance into a `host mode`, what means that you are able to receive files from a remote machine via a TCP network connection.
 
