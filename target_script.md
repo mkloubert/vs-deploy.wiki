@@ -4,10 +4,31 @@
 
 Deploys via a JS script.
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "script",
+                "name": "My script",
+                "description": "A deploy script",
+                "script": "E:/test/deploy.js",
+                "options": {
+                    "TM": 5979,
+                    "MK": "23979"
+                }
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `options` | Optional value for the execution. |
 | `script` | The script file to exeute. Default: `./deploy.js` |
+
+## Implement own scripts
 
 A script file has the following skeleton:
 
@@ -43,11 +64,11 @@ function deployWorkspace(args) {
 exports.deployWorkspace = deployWorkspace;
 ```
 
-## args parameters
+### args parameters
 
 The `args` parameters have the following structure (for `DeployContext`, `DeployFileOptions` and `DeployWorkspaceOptions` interfaces see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/contracts.ts) file):
 
-### deployFile()
+#### deployFile()
 
 ```typescript
 /**
@@ -73,7 +94,7 @@ export interface DeployFileArguments {
 }
 ```
 
-### deployWorkspace()
+#### deployWorkspace()
 
 ```typescript
 /**
