@@ -7,6 +7,49 @@ Add a `deploy` section:
 ```json
 {
     "deploy": {
+        "packages": [
+            {
+                "name": "Version 2.3.4",
+                "description": "Package version 2.3.4",
+                "files": [
+                    "**/*.php",
+                    "/*.json"
+                ],
+                "exclude": [
+                    "tests/**"
+                ],
+                "deployOnSave": true
+            },
+            {
+                "name": "Version 2.3.5 (anything)",
+                "description": "Package version 2.3.5"
+            }
+        ],
+
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+
+                "deployed": [
+                    {
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            }
+        ],
+
+        "host": [
+            {
+                "dir": "./files_from_remotes",
+                "maxMessageSize": 134217727,
+                "port": 5979
+            }
+        ]
     }
 }
 ```
@@ -38,7 +81,6 @@ Add the subsection `packages` and add one or more entry:
                 ],
                 "deployOnSave": true
             },
-            
             {
                 "name": "Version 2.3.5 (anything)",
                 "description": "Package version 2.3.5"
