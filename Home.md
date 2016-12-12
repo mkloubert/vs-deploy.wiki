@@ -106,6 +106,28 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 ### deployed
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+                "deployed": [
+                    {
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `type` | The type. Default: `open` |
