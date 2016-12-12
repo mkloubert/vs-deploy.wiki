@@ -4,6 +4,21 @@
 
 Deploys to a remote machine over a TCP connection.
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "remote",
+                "name": "My remote target",
+                "description": "Some remote VS Code instances to deploy to",
+                "hosts": ["localhost", "192.168.0.101", "192.168.0.101:5979"]
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `hosts` | One or more more host to deploy to. |
