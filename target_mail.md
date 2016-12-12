@@ -1,5 +1,7 @@
 [[Home]] >> [[Targets|Home#targets]] >> mail
 
+# Mail (SMTP)
+
 Deploys to a ZIP file and sends it as attachment by mail via SMTP.
 
 | Name | Description |
