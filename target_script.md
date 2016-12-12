@@ -12,6 +12,7 @@ Deploys via a JS script.
                 "type": "script",
                 "name": "My script",
                 "description": "A deploy script",
+
                 "script": "E:/test/deploy.js",
                 "options": {
                     "TM": 5979,
