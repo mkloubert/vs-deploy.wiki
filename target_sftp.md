@@ -1,5 +1,7 @@
 [[Home]] >> [[Targets|Home#targets]] >> sftp
 
+# SFTP
+
 Deploys to a SFTP server.
 
 | Name | Description |
