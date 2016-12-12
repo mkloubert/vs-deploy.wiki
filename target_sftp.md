@@ -14,6 +14,7 @@ Deploys to a SFTP server.
                 "type": "sftp",
                 "name": "My SFTP folder",
                 "description": "A SFTP folder",
+
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
                 "user": "tester", "password": "password"
