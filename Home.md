@@ -117,6 +117,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 21,
                 "user": "anonymous", "password": "",
+
                 "deployed": [
                     {
                         "target": "https://github.com/mkloubert"
