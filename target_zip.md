@@ -1,5 +1,7 @@
 [[Home]] >> [[Targets|Home#targets]] >> zip
 
+# ZIP files
+
 Deploys to a ZIP file.
 
 | Name | Description |
