@@ -4,7 +4,7 @@
 
 Deploys to a ZIP file.
 
-![Demo ZIP](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo3.gif)
+![Demo ZIP](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo4.gif)
 
 ```json
 {
