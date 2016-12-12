@@ -4,6 +4,8 @@
 
 Deploys to a remote machine over a TCP connection.
 
+![Demo Remote](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo3.gif)
+
 ```json
 {
     "deploy": {
@@ -12,6 +14,7 @@ Deploys to a remote machine over a TCP connection.
                 "type": "remote",
                 "name": "My remote target",
                 "description": "Some remote VS Code instances to deploy to",
+
                 "hosts": ["localhost", "192.168.0.101", "192.168.0.101:5979"]
             }
         ]
