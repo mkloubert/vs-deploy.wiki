@@ -24,4 +24,4 @@ Deploys to a remote machine over a TCP connection.
 
 | Name | Description |
 | ---- | --------- |
-| `hosts` | One or more more host to deploy to. |
+| `hosts` | One or more host to deploy to. |
