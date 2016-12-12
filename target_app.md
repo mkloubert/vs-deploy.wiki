@@ -12,6 +12,7 @@ Deploys to an app, like a script or executable, on the local machine.
                 "type": "app",
                 "name": "My App",
                 "description": "An app to call",
+
                 "app": "E:/test/deploy.cmd",
                 "arguments": ["a", "b", "c"]
             }
