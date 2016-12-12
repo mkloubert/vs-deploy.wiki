@@ -1,5 +1,7 @@
 [[Home]] >> [[Targets|Home#targets]] >> ftp
 
+# FTP
+
 Deploys to a FTP server.
 
 | Name | Description |
