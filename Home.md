@@ -104,7 +104,7 @@ Add the subsection `packages` and add one or more entry:
 
 A target describes where a file or package should be transfered to.
 
-The extension supports the following destination types:
+The extension supports the following target types:
 
 * [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
 * [[External Node.js based scripts|target_script]]
