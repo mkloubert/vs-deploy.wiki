@@ -1,3 +1,62 @@
+## Settings
+
+Open (or create) your `settings.json` in your `.vscode` subfolder of your workspace.
+
+Add a `deploy` section:
+
+```json
+{
+    "deploy": {
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host)) |
+| `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
+
+## Packages
+
+A package is a description of files of your workspace that should be deployed.
+
+Add the subsection `packages` and add one or more entry:
+
+```json
+{
+    "deploy": {
+        "packages": [
+            {
+                "name": "Version 2.3.4",
+                "description": "Package version 2.3.4",
+                "files": [
+                    "**/*.php",
+                    "/*.json"
+                ],
+                "exclude": [
+                    "tests/**"
+                ],
+                "deployOnSave": true
+            },
+            
+            {
+                "name": "Version 2.3.5 (anything)",
+                "description": "Package version 2.3.5"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more targets (s. below) to deploy to or `(true)` for all targets. Default: `(false)` |
+| `description` | The description of the package. |
+| `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
+| `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
+| `name` | The name of the package. |
+| `sortOrder` | An optional number to sort the package elements. Default: `0` |
+
 ## Targets
 
 A target describes where a file or package should be transfered to.
