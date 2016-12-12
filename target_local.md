@@ -12,12 +12,14 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
                 "type": "local",
                 "name": "My local folder",
                 "description": "A local folder",
+
                 "dir": "E:/test/my_package_files"
             },
             {
                 "type": "local",
                 "name": "My network folder",
                 "description": "A SMB shared network folder",
+
                 "dir": "\\\\MyServer\\my_package_files"
             }
         ]
@@ -29,4 +31,3 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
 | ---- | --------- |
 | `dir` | The target directory. |
 | `empty` | Empty target directory BEFORE deploy or not. Default: `(false)` |
-
