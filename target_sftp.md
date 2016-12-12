@@ -4,6 +4,23 @@
 
 Deploys to a SFTP server.
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "A SFTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 22,
+                "user": "tester", "password": "password"
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `dir` | The remote directory on the server. Default: `/` |
