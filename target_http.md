@@ -49,7 +49,7 @@ The content of the file will be submitted via the request body.
 
 ## Placeholders
 
-As you in the setting example, `headers` and `url` can use placeholders:
+As you can see in the setting example, `headers` and `url` can use placeholders:
 
 | Name | Description | Description |
 | ---- | --------- | --------- |
