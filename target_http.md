@@ -22,7 +22,7 @@ Deploys to a HTTP server/service.
                 },
                 "submitContentLength": true,
                 "submitFileHeader": true,
-                "user": "mkloubert", password: "P@ssword123!"
+                "user": "mkloubert", "password": "P@ssword123!"
             }
         ]
     }
@@ -52,6 +52,7 @@ As you in the setting example, `headers` and `url` can use placeholders:
 | `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
 | `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
 | `VSDeploy-File-Size` | The size of the file that is submitted. | `5979` |
-| `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Mon, 05 sep 2016 23:09:00 GMT` |
+| `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Fri, 23 sep 2016 05:09:00 GMT` |
+| `VSDeploy-File-Time-Created` | The time the file that is submitted has been created. | `Mon, 05 sep 2016 23:09:00 GMT` |
 
 All **placeholders are case insensitive**.
