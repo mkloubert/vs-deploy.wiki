@@ -44,7 +44,7 @@ As you in the setting example, `headers` and `url` can use placeholders:
 
 | Name | Description | Description |
 | ---- | --------- | --------- |
-| `VSDeploy-Date` | The submission (not the file) date in _RFC 2822_ format. | `Sun, 23 sep 1979 05:09:00 +0100` |
+| `VSDeploy-Date` | The submission (not the file) date in _RFC 2822_ format. | `Sun, 23 sep 1979 05:09:00 +0200` |
 | `VSDeploy-File` | The path of the file that is submitted. | `/the/path/of/the/file.txt` |
 | `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
 | `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
