@@ -32,8 +32,9 @@ Deploys to a HTTP server/service.
 | ---- | --------- |
 | `headers` | The optional list of additional request headers to send. |
 | `method` | The HTTP method to use. Default `PUT` |
-| `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
 | `submitContentType` | Submit the `Content-type` request header or not. Default: `(true)` |
+| `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
+| `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
 | `submitFileHeader` | Submit the `X-vsdeploy-file` request header that contains the path of the file that is submitted. Default: `(false)` |
 | `url` | The request URL. |
 
@@ -43,6 +44,7 @@ As you in the setting example, `headers` and `url` can use placeholders:
 
 | Name | Description | Description |
 | ---- | --------- | --------- |
+| `VSDeploy-Date` | The submission (not the file) date. | `Sun, 23 sep 1979 05:09:00 GMT` |
 | `VSDeploy-File` | The path of the file that is submitted. | `/the/path/of/the/file.txt` |
 | `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
 | `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
