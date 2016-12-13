@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> zip
+[[Home]] >> [[Targets|Home#targets-]] >> zip
 
 # ZIP files
 
