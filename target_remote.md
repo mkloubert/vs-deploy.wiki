@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> remote
+[[Home]] >> [[Targets|Home#targets-]] >> remote
 
 # Remote machines like other VS Code instances
 
