@@ -44,7 +44,8 @@ As you in the setting example, `headers` and `url` can use placeholders:
 | Name | Description | Description |
 | ---- | --------- | --------- |
 | `VSDeploy-File` | The path of the file that is submitted. | `/the/path/of/the/file.txt` |
-| `VSDeploy-FileName` | The name of the file that is submitted. | `file.txt` |
-| `VSDeploy-FileSize` | The size of the file that is submitted. | `5979` |
+| `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
+| `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
+| `VSDeploy-File-Size` | The size of the file that is submitted. | `5979` |
 
 All **placeholders are case insensitive**.
