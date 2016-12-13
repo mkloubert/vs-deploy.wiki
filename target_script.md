@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> script
+[[Home]] >> [[Targets|Home#targets-]] >> script
 
 # External Node.js based scripts
 
