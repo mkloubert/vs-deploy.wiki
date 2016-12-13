@@ -34,7 +34,7 @@ Deploys via a JS script.
 A script file has the following skeleton:
 
 ```javascript
-// [REQUIRED]
+// this function is REQUIRED
 function deployFile(args) {
     return new Promise(function(resolve, reject) {
         try {
@@ -49,7 +49,10 @@ function deployFile(args) {
 }
 exports.deployFile = deployFile;
 
-// [OPTIONAL]
+// this function is OPTIONAL
+//
+// by default the 'deployFile' is called for
+// each file that s submitted that this function
 function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         try {
@@ -75,7 +78,7 @@ The `args` parameters have the following structure (for `DeployContext`, `Deploy
 /**
  * Arguments for deploying a file.
  */
-export interface DeployFileArguments {
+interface DeployFileArguments {
     /**
      * The underlying deploy context.
      */
@@ -101,7 +104,7 @@ export interface DeployFileArguments {
 /**
  * Arguments for deploying the workspace.
  */
-export interface DeployWorkspaceArguments {
+interface DeployWorkspaceArguments {
     /**
      * The underlying deploy context.
      */
