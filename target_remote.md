@@ -4,6 +4,8 @@
 
 Deploys to a remote machine over a TCP connection.
 
+If you want to receive files from a remote machine, you have to setup your VS Code as [[host|Home#host-]].
+
 ![Demo Remote](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo3.gif)
 
 ```json
