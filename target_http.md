@@ -22,7 +22,7 @@ Deploys to a HTTP server/service.
                     "X-My-Custom-Header-FileName": "The file name is: ${VSDeploy-File-Name}",
                     "X-My-Custom-Header-FileChanged": "The time the file has been changed: ${VSDeploy-File-Time-Changed}",
                     "X-My-Custom-Header-FileCreated": "The time the file has been created: ${VSDeploy-File-Time-Created}",
-                    "X-My-Custom-Header-FileSize": "The file size is: ${VSDeploy-File-Size}",
+                    "X-My-Custom-Header-FileSize": "The file size is: ${VSDeploy-File-Size}"
                 },
                 "submitContentLength": true,
                 "submitFileHeader": true,
