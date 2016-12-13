@@ -21,7 +21,8 @@ Deploys to a HTTP server/service.
                     "X-My-Custom-Header-FileSize": "The file size is: ${VSDeploy-File-Size}",
                 },
                 "submitContentLength": true,
-                "submitFileHeader": true
+                "submitFileHeader": true,
+                "user": "mkloubert", password: "P@ssword123!"
             }
         ]
     }
@@ -32,11 +33,13 @@ Deploys to a HTTP server/service.
 | ---- | --------- |
 | `headers` | The optional list of additional request headers to send. |
 | `method` | The HTTP method to use. Default `PUT` |
+| `password` | The optional password for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 | `submitContentType` | Submit the `Content-type` request header or not. Default: `(true)` |
 | `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
 | `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
 | `submitFileHeader` | Submit the `X-vsdeploy-file` request header that contains the path of the file that is submitted. Default: `(false)` |
 | `url` | The request URL. |
+| `user` | The optional username for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 
 ## Placeholders
 
@@ -49,5 +52,6 @@ As you in the setting example, `headers` and `url` can use placeholders:
 | `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
 | `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
 | `VSDeploy-File-Size` | The size of the file that is submitted. | `5979` |
+| `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Mon, 05 sep 2016 23:09:00 GMT` |
 
 All **placeholders are case insensitive**.
