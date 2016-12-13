@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> local
+[[Home]] >> [[Targets|Home#targets-]] >> local
 
 # Local or shared network folders inside a LAN
 
