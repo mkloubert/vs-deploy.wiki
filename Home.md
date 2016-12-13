@@ -109,6 +109,7 @@ The extension supports the following target types:
 * [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
 * [[External Node.js based scripts|target_script]]
 * [[FTP|target_ftp]]
+* [[HTTP(s)|target_http]]
 * [[Local or shared network folders inside a LAN|target_local]]
 * [[Mail (SMTP)|target_mail]]
 * [[Remote machines like other VS Code instances|target_remote]]
