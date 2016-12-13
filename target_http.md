@@ -4,6 +4,8 @@
 
 Deploys to a HTTP server/service.
 
+The content of the file will be submitted via the request body.
+
 ```json
 {
     "deploy": {
