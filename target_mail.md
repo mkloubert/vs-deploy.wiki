@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> mail
+[[Home]] >> [[Targets|Home#targets-]] >> mail
 
 # Mail (SMTP)
 
