@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> ftp
+[[Home]] >> [[Targets|Home#targets-]] >> ftp
 
 # FTP
 
