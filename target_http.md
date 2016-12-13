@@ -16,8 +16,12 @@ Deploys to a HTTP server/service.
                 "url": "https://host.example.com/webdav/?file=${VSDeploy-File}",
                 "method": "PUT",
                 "headers": {
+                    "X-My-Custom-Header-Date": "Submission date: ${VSDeploy-Date}",
                     "X-My-Custom-Header-File": "The file path is: ${VSDeploy-File}",
+                    "X-My-Custom-Header-FileMime": "The mime type of the file: ${VSDeploy-File-Mime}",
                     "X-My-Custom-Header-FileName": "The file name is: ${VSDeploy-File-Name}",
+                    "X-My-Custom-Header-FileChanged": "The time the file has been changed: ${VSDeploy-File-Time-Changed}",
+                    "X-My-Custom-Header-FileCreated": "The time the file has been created: ${VSDeploy-File-Time-Created}",
                     "X-My-Custom-Header-FileSize": "The file size is: ${VSDeploy-File-Size}",
                 },
                 "submitContentLength": true,
