@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> app
+[[Home]] >> [[Targets|Home#targets-]] >> app
 
 # Apps / executables / scripts (bash, batch, e.g.)
 
