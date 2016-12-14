@@ -10,7 +10,7 @@ To do this, you have to create a JavaScript file that has the following skeleton
 // this function is used to RESTORED transformed
 // data back into its origin format
 // 
-// if not defined, this 'transformData()' function is used
+// if not defined, the 'transformData()' function is used
 function restoreData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
@@ -29,7 +29,7 @@ exports.restoreData = restoreData;
 // this function is used to TRANSFORM unhandled
 // data into a new format
 // 
-// if not defined, this 'restoreData()' function is used
+// if not defined, the 'restoreData()' function is used
 function transformData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
