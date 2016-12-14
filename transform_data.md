@@ -1,6 +1,6 @@
 # Transform data
 
-You can "transform" data before it is send, or after it has been received from a source.
+You can "transform" data (of a file) before it is send, or after it has been received from a source.
 
 This is useful if you want to encrypt the data before it is send to a destination over a network connection and decrypt it after is has been received at the destination, e.g.
 
