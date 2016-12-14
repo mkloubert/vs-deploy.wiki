@@ -37,13 +37,40 @@ A script file has the following skeleton:
 // this function is REQUIRED
 function deployFile(args) {
     return new Promise(function(resolve, reject) {
-        try {
-            //TODO
+        // tell extension that whole operation
+        // has been completed
+        var onCompleted = function(err) {
+            if (args.deployOptions.onCompleted) {
+                args.deployOptions.onCompleted(args.sender, {
+                    error: err,
+                    file: args.file,
+                    target: args.target
+                });
+            }
 
             resolve();
+        };
+
+        // use this to tell the exetension that
+        // we begin to deploy the file
+        var onBeforeDeploy = function() {
+            if (args.deployOptions.onBeforeDeploy) {
+                args.deployOptions.onBeforeDeploy(me, {
+                    file: args.file,
+                    target: args.target
+                });
+            }
+        };
+
+        try {
+            onBeforeDeploy();
+
+            //TODO
+
+            onCompleted();
         }
         catch (e) {
-            reject(e);
+            onCompleted(e);
         }
     });
 }
@@ -55,6 +82,44 @@ exports.deployFile = deployFile;
 // each file that s submitted that this function
 function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
+        // tell extension that whole operation
+        // has been completed
+        var onCompleted = function(err) {
+            if (args.deployOptions.onCompleted) {
+                args.deployOptions.onCompleted(args.sender, {
+                    error: err,
+                    file: args.file,
+                    target: args.target
+                });
+            }
+
+            resolve();
+        };
+
+        // use this to tell the exetension that
+        // we begin to deploy a file
+        // from the 
+        var onBeforeDeployFile = function(fileToDeploy) {
+            if (args.deployOptions.onBeforeDeployFile) {
+                args.deployOptions.onBeforeDeployFile(me, {
+                    file: fileToDeploy,
+                    target: args.target
+                });
+            }
+        };
+
+        // tell extension that a file operation
+        // has been completed
+        var onFileCompleted = function(deployedFile, err) {
+            if (args.deployOptions.onFileCompleted) {
+                args.deployOptions.onFileCompleted(args.sender, {
+                    error: err,
+                    file: deployedFile,
+                    target: args.target
+                });
+            }
+        };
+
         try {
             //TODO
 
@@ -70,7 +135,7 @@ exports.deployWorkspace = deployWorkspace;
 
 ### args parameters
 
-The `args` parameters have the following structure (for `DeployContext`, `DeployFileOptions` and `DeployWorkspaceOptions` interfaces see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/contracts.ts) file):
+The `args` parameters have the following structure (for `DeployContext`, `DeployFileOptions` and `DeployWorkspaceOptions` interfaces see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/contracts.ts); for `DeployTargetScript` see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/plugins/script.ts)):
 
 #### deployFile()
 
@@ -91,6 +156,14 @@ interface DeployFileArguments {
      * The file to deploy.
      */
     file: string;
+    /**
+     * The underlying "parent" object.
+     */
+    sender: any;
+    /**
+     * The target.
+     */
+    target: DeployTargetScript;
     /**
      * Options from the target configuration.
      */
@@ -117,6 +190,14 @@ interface DeployWorkspaceArguments {
      * The list of files to deploy.
      */
     files: string[];
+    /**
+     * The underlying "parent" object.
+     */
+    sender: any;
+    /**
+     * The target.
+     */
+    target: DeployTargetScript;
     /**
      * Options from the target configuration.
      */
