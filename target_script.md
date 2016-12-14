@@ -121,6 +121,8 @@ function deployWorkspace(args) {
         };
 
         try {
+            // iterate over the file list
+            // of 'args.files' property...
             for (var i = 0; i < args.files.length; i++) {
                 var fileToDeploy = args.files[i];
 
