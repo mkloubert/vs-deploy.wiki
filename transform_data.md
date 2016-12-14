@@ -15,13 +15,13 @@ function restoreData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
             // we except Base64 encoded data here
-            var base64 = ctx.data.toString('utf8');
+            var base64 = ctx.data.toString('ascii');
 
             // return decoded data
-            resolve(new Buffer(base64, 'base64'));
+            resolve(new Buffer(base64, 'ascii'));
         }
         catch (e) {
-            reject(e);
+            reject(e);  // someone send use invalid data
         }
     });
 }
@@ -39,7 +39,7 @@ function transformData(ctx) {
             var base64 = ctx.data.toString('base64');
 
             // return encoded data
-            resolve(new Buffer(base64, 'utf8'));
+            resolve(new Buffer(base64, 'ascii'));
         }
         catch (e) {
             reject(e);
