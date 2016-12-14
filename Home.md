@@ -184,6 +184,13 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 }
             },
             {
+                "type": "http",
+                "name": "My HTTP service",
+                "description": "A HTTP service on a HTTP server, e.g.",
+                "url": "https://host.example.com/webdav/?file=${VSDeploy-File}",
+                "user": "mkloubert", "password": "P@ssword123!"
+            },
+            {
                 "type": "remote",
                 "name": "My remote target",
                 "description": "Some remote VS Code instances to deploy to",
