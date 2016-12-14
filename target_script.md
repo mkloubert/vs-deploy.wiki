@@ -65,7 +65,7 @@ function deployFile(args) {
         try {
             onBeforeDeploy();
 
-            //TODO
+            //TODO: do the MAGIC here
 
             onCompleted();
         }
@@ -121,12 +121,25 @@ function deployWorkspace(args) {
         };
 
         try {
-            //TODO
+            for (var i = 0; i < args.files.length; i++) {
+                var fileToDeploy = args.files[i];
+
+                try {
+                    onBeforeDeployFile(fileToDeploy);
+
+                    //TODO: do the MAGIC here
+
+                    onFileCompleted(fileToDeploy);
+                }
+                catch (e) {
+                    onFileCompleted(e);
+                }
+            }
 
             onCompleted();
         }
         catch (e) {
-            reject(e);
+            onCompleted(e);
         }
     });
 }
