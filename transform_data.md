@@ -21,7 +21,7 @@ function restoreData(ctx) {
             resolve(new Buffer(base64, 'ascii'));
         }
         catch (e) {
-            reject(e);  // someone send use invalid data
+            reject(e);  // some one send use invalid data
         }
     });
 }
