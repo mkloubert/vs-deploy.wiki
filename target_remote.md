@@ -62,7 +62,7 @@ import * as ZLIB from 'zlib';
 // as Buffer...
 
 let fileToSend: RemoteFile = {
-    data: ZLib.gzipSync(fileData)
+    data: ZLIB.gzipSync(fileData)
               .toString('base64'),
     isCompressed: true,
     name: '/the/path/to/the/file.txt',
@@ -111,7 +111,7 @@ let receivedFile: RemoteFile = JSON.parse(json.toString('utf8'));
 
 let fileData: Buffer = new Buffer(receivedFile.data, 'base64');
 if (receivedFile.isCompressed) {
-    fileData = ZLib.gunzipSync(fileData);  // before we can use it
+    fileData = ZLIB.gunzipSync(fileData);  // before we can use it
                                            // we have to decompress it
 }
 ```
