@@ -101,7 +101,7 @@ function deployWorkspace(args) {
         // from the 
         var onBeforeDeployFile = function(fileToDeploy) {
             if (args.deployOptions.onBeforeDeployFile) {
-                args.deployOptions.onBeforeDeployFile(me, {
+                args.deployOptions.onBeforeDeployFile(args.sender, {
                     file: fileToDeploy,
                     target: args.target
                 });
