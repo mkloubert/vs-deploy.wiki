@@ -90,7 +90,7 @@ jsonToSend.copy(binaryPackage, 4);
 
 ### Receive file
 
-The following TypeScript code shows how to create the JSON object from the data, that has been send over the network:
+The following TypeScript code shows how to create the JSON object from the data, that has been received from the network:
 
 ```typescript
 import * as ZLIB from 'zlib';
