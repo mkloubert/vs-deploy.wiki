@@ -123,7 +123,7 @@ function deployWorkspace(args) {
         try {
             //TODO
 
-            resolve();
+            onCompleted();
         }
         catch (e) {
             reject(e);
