@@ -132,7 +132,7 @@ function deployWorkspace(args) {
                     onFileCompleted(fileToDeploy);
                 }
                 catch (e) {
-                    onFileCompleted(e);
+                    onFileCompleted(fileToDeploy, e);
                 }
             }
 
