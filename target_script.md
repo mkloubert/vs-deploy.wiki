@@ -79,7 +79,7 @@ exports.deployFile = deployFile;
 // this function is OPTIONAL
 //
 // by default the 'deployFile' is called for
-// each file that s submitted that this function
+// each file that is submitted to this function
 function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
