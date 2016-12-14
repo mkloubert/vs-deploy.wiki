@@ -15,9 +15,9 @@ function restoreData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
             //TODO: we will "restore" the data in "ctx.data" and
-            //      and store it in "restoredData" as Buffer
+            //      and store it in "theRestoredData" as Buffer
 
-            resolve(restoredData);
+            resolve(theRestoredData);
         }
         catch (e) {
             reject(e);
@@ -34,9 +34,9 @@ function transformData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
             //TODO: we will "transform" the data in "ctx.data" and
-            //      and store it in "transformedData" as Buffer
+            //      and store it in "theTransformedData" as Buffer
 
-            resolve(transformedData);
+            resolve(theTransformedData);
         }
         catch (e) {
             reject(e);
