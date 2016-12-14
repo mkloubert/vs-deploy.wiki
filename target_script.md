@@ -51,7 +51,7 @@ function deployFile(args) {
             resolve();
         };
 
-        // use this to tell the exetension that
+        // use this to tell the extension that
         // we begin to deploy the file
         var onBeforeDeploy = function() {
             if (args.deployOptions.onBeforeDeploy) {
@@ -96,7 +96,7 @@ function deployWorkspace(args) {
             resolve();
         };
 
-        // use this to tell the exetension that
+        // use this to tell the extension that
         // we begin to deploy a file
         // from the 
         var onBeforeDeployFile = function(fileToDeploy) {
