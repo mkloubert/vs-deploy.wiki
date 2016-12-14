@@ -17,7 +17,7 @@ If you want to receive files from a remote machine, you have to setup your VS Co
                 "name": "My remote target",
                 "description": "Some remote VS Code instances to deploy to",
 
-                "hosts": ["localhost", "192.168.0.101", "192.168.0.101:5979"]
+                "hosts": ["localhost", "192.168.0.101", "192.168.0.102:5979"]
             }
         ]
     }
