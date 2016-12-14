@@ -46,7 +46,7 @@ function transformData(ctx) {
 exports.transformData = transformData;
 ```
 
-In plugins, like [[target_http|HTTP]] or [[target_remote|Remote]], you can define now the path to your new script and give it additional data, if needed:
+In plugins, like [[HTTP|target_http]] or [[Remote|target_remote]], you can define now the path to your new script and give it additional data, if needed:
 
 ```json
 {
