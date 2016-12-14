@@ -14,9 +14,10 @@ To do this, you have to create a JavaScript file that has the following skeleton
 function restoreData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
-            //TODO
+            //TODO: we will "restore" the data in "ctx.data" and
+            //      and store it in "restoredData" as Buffer
 
-            resolve();
+            resolve(restoredData);
         }
         catch (e) {
             reject(e);
@@ -32,9 +33,10 @@ exports.restoreData = restoreData;
 function transformData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
-            //TODO
+            //TODO: we will "transform" the data in "ctx.data" and
+            //      and store it in "transformedData" as Buffer
 
-            resolve();
+            resolve(transformedData);
         }
         catch (e) {
             reject(e);
