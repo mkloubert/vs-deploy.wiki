@@ -55,12 +55,12 @@ As you can see in the setting example, `headers` and `url` can use placeholders:
 
 | Name | Description | Example |
 | ---- | --------- | --------- |
-| `VSDeploy-Date` | The submission (not the file) date in _RFC 2822_ format. | `Sun, 23 sep 1979 05:09:00 GMT` |
+| `VSDeploy-Date` | The submission (not the file) date in _RFC 2822_ format. | `Sun, 23 Sep 1979 05:09:00 GMT` |
 | `VSDeploy-File` | The path of the file that is submitted. | `/the/path/of/the/file.txt` |
 | `VSDeploy-File-Mime` | The mime/content type of the file that is submitted. | `text/plain` |
 | `VSDeploy-File-Name` | The name of the file that is submitted. | `file.txt` |
 | `VSDeploy-File-Size` | The size of the file that is submitted. | `5979` |
-| `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Fri, 23 sep 2016 05:09:00 GMT` |
-| `VSDeploy-File-Time-Created` | The time the file that is submitted has been created. | `Mon, 05 sep 2016 23:09:00 GMT` |
+| `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Fri, 23 Sep 2016 05:09:00 GMT` |
+| `VSDeploy-File-Time-Created` | The time the file that is submitted has been created. | `Mon, 05 Sep 2016 23:09:00 GMT` |
 
 All **placeholders are case insensitive**.
