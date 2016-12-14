@@ -109,7 +109,7 @@ binaryPackage.copy(json, 0, 4);
 // create an object from it
 let receivedFile: RemoteFile = JSON.parse(json.toString('utf8'));
 
-let fileData: Buffer = new Buffer(receivedFile.data, 'base64');
+let fileData = new Buffer(receivedFile.data, 'base64');
 if (receivedFile.isCompressed) {
     fileData = ZLIB.gunzipSync(fileData);  // before we can use it
                                            // we have to decompress it
