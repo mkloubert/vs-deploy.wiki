@@ -27,3 +27,5 @@ If you want to receive files from a remote machine, you have to setup your VS Co
 | Name | Description |
 | ---- | --------- |
 | `hosts` | One or more host to deploy to. |
+| `transformer` | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
+| `transformerOptions` | The data for the "data transformation", if needed. |
