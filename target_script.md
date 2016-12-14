@@ -55,7 +55,7 @@ function deployFile(args) {
         // we begin to deploy the file
         var onBeforeDeploy = function() {
             if (args.deployOptions.onBeforeDeploy) {
-                args.deployOptions.onBeforeDeploy(me, {
+                args.deployOptions.onBeforeDeploy(args.sender, {
                     file: args.file,
                     target: args.target
                 });
