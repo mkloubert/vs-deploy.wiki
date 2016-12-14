@@ -41,7 +41,7 @@ interface RemoteFile {
      */
     data: string;
     /**
-     * Is 'data' compressed with GZIP or not.
+     * Is 'data' compressed with GZIP or not?
      */
     isCompressed: boolean;
     /**
