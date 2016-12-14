@@ -29,3 +29,89 @@ If you want to receive files from a remote machine, you have to setup your VS Co
 | `hosts` | One or more host to deploy to. |
 | `transformer` | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
 | `transformerOptions` | The data for the "data transformation", if needed. |
+
+## How it works
+
+Files are send and received as UTF-8 encoded JSON strings with the following interface:
+
+```typescript
+interface RemoteFile {
+    /**
+     * The Base64 encoded data.
+     */
+    data: string;
+    /**
+     * Is 'data' compressed with GZIP or not.
+     */
+    isCompressed: boolean;
+    /**
+     * The name / relative path of the file to send.
+     */
+    name: string;
+}
+``` 
+
+### Send file
+
+The following TypeScript code shows how to create the binary package, that has to be send over the network:
+
+```typescript
+import * as ZLIB from 'zlib';
+
+// loading the file content into 'fileData'
+// as Buffer
+
+let fileToSend: RemoteFile = {
+    data: ZLib.gzipSync(fileData)
+              .toString('base64'),
+    isCompressed: true,
+    name: '/the/path/to/the/file.txt',
+};
+
+// UTF-8 encoded JSON of 'fileToSend'
+let jsonToSend = new Buffer(JSON.stringify(fileToSend),
+                            'utf8');
+```
+
+Now a binary package is build from 'jsonToSend':
+
+```typescript
+// [0-3] jsonToSend.length
+//  [4+] jsonToSend
+let binaryPackage = Buffer.alloc(4 +
+                                 jsonToSend.length);
+
+// first the length of 'jsonToSend' is send
+binaryPackage.writeUInt32LE(jsonToSend.length, 0);
+
+// then the data of 'jsonToSend' itself
+jsonToSend.copy(binaryPackage, 4);
+```
+
+### Receive file
+
+The following TypeScript code shows how to create the JSON object from the data, that has been send over the network:
+
+```typescript
+import * as ZLIB from 'zlib';
+
+// received the binary package into 'binaryPackage'
+// as Buffer
+
+// the first 4 bytes are the length of the JSON
+let jsonLength = binaryPackage.readUInt32LE(0);
+
+// at the 5th byte (offset 4)
+// there is out json data
+let json = Buffer.alloc(jsonLength);
+binaryPackage.copy(json, 0, 4);
+
+// create an object from it
+let receivedFile: RemoteFile = JSON.parse(json.toString('utf8'));
+
+let fileData: Buffer = new Buffer(receivedFile.data, 'base64');
+if (receivedFile.isCompressed) {
+    fileData = ZLib.gunzipSync(fileData);  // before we can use it
+                                           // we have to decompress it
+}
+```
