@@ -59,7 +59,7 @@ The following TypeScript code shows how to create the binary package, that has t
 import * as ZLIB from 'zlib';
 
 // loading the file content into 'fileData'
-// as Buffer
+// as Buffer...
 
 let fileToSend: RemoteFile = {
     data: ZLib.gzipSync(fileData)
@@ -96,7 +96,7 @@ The following TypeScript code shows how to create the JSON object from the data,
 import * as ZLIB from 'zlib';
 
 // received the binary package into 'binaryPackage'
-// as Buffer
+// as Buffer...
 
 // the first 4 bytes are the length of the JSON
 let jsonLength = binaryPackage.readUInt32LE(0);
