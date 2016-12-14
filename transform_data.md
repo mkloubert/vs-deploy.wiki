@@ -73,7 +73,7 @@ The `ctx` arguments have the following structure (for `DataTransformerMode` enum
 /**
  * The context of data transformer.
  */
-export interface DataTransformerContext {
+interface DataTransformerContext {
     /**
      * The data to transform.
      */
