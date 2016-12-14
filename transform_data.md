@@ -14,10 +14,11 @@ To do this, you have to create a JavaScript file that has the following skeleton
 function restoreData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
-            //TODO: we will "restore" the data in "ctx.data" and
-            //      and store it in "theRestoredData" as Buffer
+            // we except Base64 encoded data here
+            var base64 = ctx.data.toString('utf8');
 
-            resolve(theRestoredData);
+            // return decoded data
+            resolve(new Buffer(base64, 'base64'));
         }
         catch (e) {
             reject(e);
@@ -33,10 +34,12 @@ exports.restoreData = restoreData;
 function transformData(ctx) {
     return new Promise(function(resolve, reject) {
         try {
-            //TODO: we will "transform" the data in "ctx.data" and
-            //      and store it in "theTransformedData" as Buffer
+            // we simply encode the "original" data
+            // to a Base64 string
+            var base64 = ctx.data.toString('base64');
 
-            resolve(theTransformedData);
+            // return encoded data
+            resolve(new Buffer(base64, 'utf8'));
         }
         catch (e) {
             reject(e);
