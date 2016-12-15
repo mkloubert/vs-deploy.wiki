@@ -102,7 +102,7 @@ import * as ZLIB from 'zlib';
 let jsonLength = binaryPackage.readUInt32LE(0);
 
 // at the 5th byte (offset 4)
-// there is out json data
+// there is our json data
 let json = Buffer.alloc(jsonLength);
 binaryPackage.copy(json, 0, 4);
 
