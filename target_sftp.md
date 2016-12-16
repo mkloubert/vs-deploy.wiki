@@ -33,5 +33,7 @@ Deploys to a SFTP server.
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host` | The host address of the server. Default: `127.0.0.1` |
 | `password` | Password |
-| `port` | The TCP port of the server. Default: `22` |
+| `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
+| `privateKeyPassphrase` | The path to the private key file, if authentification should be done via SSH key. |
+| `password` | Password |
 | `user` | Username. Default: `anonymous` |
