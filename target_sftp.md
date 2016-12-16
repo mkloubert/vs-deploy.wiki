@@ -35,5 +35,4 @@ Deploys to a SFTP server.
 | `password` | Password |
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The path to the private key file, if authentification should be done via SSH key. |
-| `password` | Password |
 | `user` | Username. Default: `anonymous` |
