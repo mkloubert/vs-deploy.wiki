@@ -57,7 +57,7 @@ Add a `deploy` section:
 
 | Name | Description |
 | ---- | --------- |
-| `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host)) |
+| `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
