@@ -34,5 +34,5 @@ Deploys to a SFTP server.
 | `host` | The host address of the server. Default: `127.0.0.1` |
 | `password` | Password |
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
-| `privateKeyPassphrase` | The path to the private key file, if authentification should be done via SSH key. |
+| `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `user` | Username. Default: `anonymous` |
