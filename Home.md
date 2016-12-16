@@ -130,14 +130,23 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "sftp",
                 "name": "My SFTP folder",
                 "description": "A SFTP folder",
+
+                "mappings": [
+                    {
+                        "source": "dir/of/files/that/should/be/mapped",
+                        "target": "dir/on/target"
+                    }
+                ],
+
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
-                "user": "tester", "password": "password"
+                "user": "tester", "password": "password",
             },
             {
                 "type": "ftp",
                 "name": "My FTP folder",
                 "description": "A FTP folder",
+
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 21,
                 "user": "anonymous", "password": "",
@@ -151,24 +160,28 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "local",
                 "name": "My local folder",
                 "description": "A local folder",
+
                 "dir": "E:/test/my_package_files"
             },
             {
                 "type": "local",
                 "name": "My network folder",
                 "description": "A SMB shared network folder",
+
                 "dir": "\\\\MyServer\\my_package_files"
             },
             {
                 "type": "zip",
                 "name": "My ZIP file",
                 "description": "Create a ZIP file in a target directory",
+
                 "target": "E:/test"
             },
             {
                 "type": "mail",
                 "name": "My mail server",
                 "description": "An email deployer",
+
                 "host": "smtp.example.com", "port": 465,
                 "secure": true, "requireTLS": true,
                 "user": "mkloubert@example.com", "password": "P@assword123!",
@@ -179,6 +192,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "script",
                 "name": "My script",
                 "description": "A deploy script",
+
                 "script": "E:/test/deploy.js",
                 "options": {
                     "TM": 5979,
@@ -189,6 +203,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "http",
                 "name": "My HTTP service",
                 "description": "A HTTP service on a HTTP server, e.g.",
+
                 "url": "https://host.example.com/webdav/?file=${VSDeploy-File}",
                 "user": "mkloubert", "password": "P@ssword123!"
             },
@@ -196,12 +211,14 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "remote",
                 "name": "My remote target",
                 "description": "Some remote VS Code instances to deploy to",
+
                 "hosts": ["localhost", "192.168.0.101", "192.168.0.101:5979"]
             },
             {
                 "type": "app",
                 "name": "My App",
                 "description": "An app to call",
+
                 "app": "E:/test/deploy.cmd",
                 "arguments": ["a", "b", "c"]
             }
@@ -214,6 +231,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | ---- | --------- |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
+| `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
 | `type` | The type. |
