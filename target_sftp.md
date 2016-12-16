@@ -17,7 +17,9 @@ Deploys to a SFTP server.
 
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
-                "user": "tester", "password": "password"
+                "user": "tester", "password": "password",
+                "hashes": ["0123456789abcdef0123456789abcdef01234567"],
+                "hashAlgorithm": "sha1"
             }
         ]
     }
@@ -27,6 +29,8 @@ Deploys to a SFTP server.
 | Name | Description |
 | ---- | --------- |
 | `dir` | The remote directory on the server. Default: `/` |
+| `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
+| `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host` | The host address of the server. Default: `127.0.0.1` |
 | `password` | Password |
 | `port` | The TCP port of the server. Default: `22` |
