@@ -282,13 +282,11 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 ```json
 {
     "deploy": {
-        "host": [
-            {
-                "dir": "./files_from_remotes",
-                "maxMessageSize": 134217727,
-                "port": 5979
-            }
-        ]
+        "host" {
+            "dir": "./files_from_remotes",
+             "maxMessageSize": 134217727,
+             "port": 5979
+        }
     }
 }
 ```
