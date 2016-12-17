@@ -39,12 +39,15 @@ function deployFile(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err) {
+        var onCompleted = function(err, args) {
+            args.canceled = canceled;
+
             if (err) {
                 reject(err);
             }
             else {
-                resolve();
+                resolve(args);  // send input arguments
+                                // back to the extension
             }
         };
 
@@ -81,12 +84,15 @@ function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err) {
+        var onCompleted = function(err, canceled) {
+            args.canceled = canceled;
+
             if (err) {
                 reject(err);
             }
             else {
-                resolve();
+                resolve(args);  // send input arguments
+                                // back to the extension
             }
         };
 
