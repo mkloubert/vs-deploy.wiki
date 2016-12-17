@@ -160,6 +160,10 @@ The `args` parameters have the following structure (for `DeployContext`, `Deploy
  */
 interface DeployFileArguments {
     /**
+     * The script can indicate if operation has been canceled or not.
+     */
+    canceled?: boolean;
+    /**
      * The underlying deploy context.
      */
     context: DeployContext;
@@ -193,6 +197,10 @@ interface DeployFileArguments {
  * Arguments for deploying the workspace.
  */
 interface DeployWorkspaceArguments {
+    /**
+     * The script can indicate if operation has been canceled or not.
+     */
+    canceled?: boolean;
     /**
      * The underlying deploy context.
      */
