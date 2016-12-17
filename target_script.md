@@ -39,7 +39,7 @@ function deployFile(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err, args) {
+        var onCompleted = function(err, canceled) {
             args.canceled = canceled;
 
             if (err) {
@@ -71,6 +71,8 @@ function deployFile(args) {
             onBeforeDeploy();
 
             //TODO: do the MAGIC here
+            var helpers = args.context.require('./helpers');
+            console.log('Helpers: ' + helpers.toStringSafe(12));
 
             onCompleted();
         }
