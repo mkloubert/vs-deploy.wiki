@@ -40,15 +40,12 @@ function deployFile(args) {
         // tell extension that whole operation
         // has been completed
         var onCompleted = function(err) {
-            if (args.deployOptions.onCompleted) {
-                args.deployOptions.onCompleted(args.sender, {
-                    error: err,
-                    file: args.file,
-                    target: args.target
-                });
+            if (err) {
+                reject(err);
             }
-
-            resolve();
+            else {
+                resolve();
+            }
         };
 
         // use this to tell the extension that
@@ -85,15 +82,12 @@ function deployWorkspace(args) {
         // tell extension that whole operation
         // has been completed
         var onCompleted = function(err) {
-            if (args.deployOptions.onCompleted) {
-                args.deployOptions.onCompleted(args.sender, {
-                    error: err,
-                    file: args.file,
-                    target: args.target
-                });
+            if (err) {
+                reject(err);
             }
-
-            resolve();
+            else {
+                resolve();
+            }
         };
 
         // use this to tell the extension that
