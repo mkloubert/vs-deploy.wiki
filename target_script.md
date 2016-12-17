@@ -71,8 +71,6 @@ function deployFile(args) {
             onBeforeDeploy();
 
             //TODO: do the MAGIC here
-            var helpers = args.context.require('./helpers');
-            console.log('Helpers: ' + helpers.toStringSafe(12));
 
             onCompleted();
         }
