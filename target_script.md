@@ -51,6 +51,11 @@ function deployFile(args) {
             }
         };
 
+        if (args.context.isCancelling()) {
+            onCompleted(null, true);  // cancellation request
+            return;
+        }
+
         // use this to tell the extension that
         // we begin to deploy the file
         var onBeforeDeploy = function() {
@@ -124,6 +129,11 @@ function deployWorkspace(args) {
             // iterate over the file list
             // of 'args.files' property...
             for (var i = 0; i < args.files.length; i++) {
+                if (args.context.isCancelling()) {
+                    onCompleted(null, true);  // cancellation request
+                    return;
+                }
+
                 var fileToDeploy = args.files[i];
 
                 try {
