@@ -223,6 +223,12 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
                 "app": "E:/test/deploy.cmd",
                 "arguments": ["a", "b", "c"]
+            },
+            {
+                "type": "batch",
+                "name": "My Batch",
+                "description": "A batch operation",
+                "targets": ["My mail server", "My ZIP file"]
             }
         ]
     }
