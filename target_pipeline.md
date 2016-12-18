@@ -99,7 +99,7 @@ exports.pipe = pipe;
 // this will be invoked AFTER new files
 // were processed by target
 // 
-// here you do things like cleanups, e.g.
+// here you can do things like cleanups, e.g.
 function onPipeCompleted(args, err) {
     return new Promise((resolve, reject) => {
         try {
