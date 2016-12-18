@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> sftp
+[[Home]] >> [[Targets|Home#targets-]] >> batch
 
 # Batch
 
