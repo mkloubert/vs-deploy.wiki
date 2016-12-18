@@ -125,6 +125,7 @@ There also some special target types you can use:
 | Name | Description |
 | ---- | --------- |
 | [batch](target_batch) | Deploys to one or more other target. |
+| [pipeline](target_pipeline) | Pipes a list of sources files to a new destination, by using a script and sends the new file list to a target. |
 | [test](target_test) | A mock deployer, which is a good tool to check package configuration(s). |
 
 Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
