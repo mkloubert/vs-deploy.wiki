@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets]] >> sftp
+[[Home]] >> [[Targets|Home#targets-]] >> test
 
 # Test / mock
 
