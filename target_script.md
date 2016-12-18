@@ -160,8 +160,6 @@ exports.deployWorkspace = deployWorkspace;
 
 ### args parameters
 
-The `args` parameters have the following structure (for `DeployContext`, `DeployFileOptions` and `DeployWorkspaceOptions` interfaces see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/contracts.ts); for `DeployTargetScript` see [script.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/plugins/script.ts)):
-
 #### deployFile()
 
 s. [DeployFileArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.deployfilearguments.html)
