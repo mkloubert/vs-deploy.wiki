@@ -22,7 +22,7 @@ Deploys to one or more other target.
                 "type": "local",
                 "name": "Online",
                 "description": "Local path of 'online' files",
-                "dir": "/deploy_output_path"
+                "dir": "/deploy_online_path"
             },
             {
                 "type": "local",
