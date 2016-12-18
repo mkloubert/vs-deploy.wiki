@@ -120,7 +120,12 @@ The extension supports the following target types:
 * [[SFTP|target_sftp]]
 * [[ZIP files|target_zip]]
 
-An additional target is [test](target_test) which is a good tool to check package configuration.
+There also some special target type you can use:
+
+| Name | Description |
+| ---- | --------- |
+| [batch](target_batch) | Deploys to one or more other target. |
+| [test](target_test) | A mock deployer, which is a good tool to check package configuration(s). |
 
 Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
 
