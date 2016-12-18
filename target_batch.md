@@ -19,15 +19,19 @@ Deploys to one or more other target.
 
         "targets": [
             {
-                "type": "local",
+                "type": "sftp",
                 "name": "Online",
-                "description": "Local path of 'online' files",
-                "dir": "/deploy_online_path"
+                "description": "A folder on a SFTP server",
+
+                "dir": "/my_online_files",
+                "host": "localhost", "port": 22,
+                "user": "tester", "password": "password",
             },
             {
                 "type": "local",
                 "name": "Backup",
                 "description": "Local path of 'backup' files",
+
                 "dir": "/deploy_backup_path"
             },
 
