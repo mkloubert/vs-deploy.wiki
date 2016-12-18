@@ -69,6 +69,8 @@ function pipe(args) {
         try {
             // update "args.baseDirectory" with the new
             // target root directory, like a temporary folder
+            // so the target will be able to resolve
+            // relative file paths, e.g.
 
             var newFileList = [];
             for (var i = 0; i < args.files.length; i++) {
