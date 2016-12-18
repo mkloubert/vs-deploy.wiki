@@ -120,7 +120,7 @@ The extension supports the following target types:
 * [[SFTP|target_sftp]]
 * [[ZIP files|target_zip]]
 
-There also some special target type you can use:
+There also some special target types you can use:
 
 | Name | Description |
 | ---- | --------- |
