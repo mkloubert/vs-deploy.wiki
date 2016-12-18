@@ -33,8 +33,8 @@ Deploys to one or more other target.
 
             {
                 "type": "batch",
-                "name": "my batch",
-                "description": "",
+                "name": "My batch",
+                "description": "Deploys to 'Online' and 'Backup' in one operation",
                 "targets": ["Online", "Backup"]
             }
         ]
