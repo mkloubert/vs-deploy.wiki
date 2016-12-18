@@ -23,8 +23,7 @@ Deploys to one or more other target.
                 "name": "Online",
                 "description": "A folder on a SFTP server",
 
-                "dir": "/my_online_files",
-                "host": "localhost", "port": 22,
+                "host": "example.com",
                 "user": "tester", "password": "password",
             },
             {
