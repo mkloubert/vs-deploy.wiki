@@ -164,77 +164,8 @@ The `args` parameters have the following structure (for `DeployContext`, `Deploy
 
 #### deployFile()
 
-```typescript
-/**
- * Arguments for deploying a file.
- */
-interface DeployFileArguments {
-    /**
-     * The script can indicate if operation has been canceled or not.
-     */
-    canceled?: boolean;
-    /**
-     * The underlying deploy context.
-     */
-    context: DeployContext;
-    /**
-     * Deploy options.
-     */
-    deployOptions: DeployFileOptions;
-    /**
-     * The file to deploy.
-     */
-    file: string;
-    /**
-     * The underlying "parent" object.
-     */
-    sender: any;
-    /**
-     * The target.
-     */
-    target: DeployTargetScript;
-    /**
-     * Options from the target configuration.
-     */
-    targetOptions: any;
-}
-```
+s. [DeployFileArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.deployfilearguments.html)
 
 #### deployWorkspace()
 
-```typescript
-/**
- * Arguments for deploying the workspace.
- */
-interface DeployWorkspaceArguments {
-    /**
-     * The script can indicate if operation has been canceled or not.
-     */
-    canceled?: boolean;
-    /**
-     * The underlying deploy context.
-     */
-    context: DeployContext;
-    /**
-     * Deploy options.
-     */
-    deployOptions: DeployWorkspaceOptions;
-    /**
-     * The list of files to deploy.
-     */
-    files: string[];
-    /**
-     * The underlying "parent" object.
-     */
-    sender: any;
-    /**
-     * The target.
-     */
-    target: DeployTargetScript;
-    /**
-     * Options from the target configuration.
-     */
-    targetOptions: any;
-}
-```
-
+s. [DeployWorkspaceArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.deployworkspacearguments.html)
