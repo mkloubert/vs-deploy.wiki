@@ -19,6 +19,13 @@ Deploys to one or more other target.
 
         "targets": [
             {
+                "type": "batch",
+                "name": "My batch",
+                "description": "Deploys to 'Online' and 'Backup' in one operation",
+                "targets": ["Online", "Backup"]
+            },
+
+            {
                 "name": "Online",
                 "type": "sftp",
                 "description": "A folder on a SFTP server",
@@ -32,13 +39,6 @@ Deploys to one or more other target.
                 "description": "Local path of 'backup' files",
 
                 "dir": "/deploy_backup_path"
-            },
-
-            {
-                "type": "batch",
-                "name": "My batch",
-                "description": "Deploys to 'Online' and 'Backup' in one operation",
-                "targets": ["Online", "Backup"]
             }
         ]
     }
