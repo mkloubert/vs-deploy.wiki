@@ -31,7 +31,7 @@ Deploys via a JS script.
 
 ## Implement own scripts
 
-A script file has the following skeleton:
+A script file has the following skeleton (s. [ScriptModule](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.scriptmodule.html)):
 
 ```javascript
 // this function is REQUIRED
