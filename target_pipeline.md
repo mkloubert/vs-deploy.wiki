@@ -42,7 +42,7 @@ With a "pipe" script, you can encrypt them into a temporary directory and return
 | `script` | The script file to exeute. Default: `./pipeline.js` |
 | `target` | The name of the target that should be process the "piped"/new files. |
 
-## Implement own scripts
+## Implement a pipe
 
 A script file has the following skeleton (s. [PipelineModule](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_pipeline_.pipelinemodule.html)):
 
