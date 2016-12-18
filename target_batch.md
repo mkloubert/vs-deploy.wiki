@@ -24,7 +24,7 @@ Deploys to one or more other target.
                 "description": "A folder on a SFTP server",
 
                 "host": "example.com",
-                "user": "tester", "password": "password",
+                "user": "tester", "password": "password"
             },
             {
                 "name": "Backup",
