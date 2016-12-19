@@ -27,8 +27,10 @@ If you want to receive files from a remote machine, you have to setup your VS Co
 | Name | Description |
 | ---- | --------- |
 | `hosts` | One or more host to deploy to. |
+| `messageTransformer` | The optional path to the script that transforms the data of a whole message BEFORE it is send. s. [[Transform data|transform_data]] |
+| `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `transformer` | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
-| `transformerOptions` | The data for the "data transformation", if needed. |
+| `transformerOptions` | The data for the "file data transformation", if needed. |
 
 ## How it works
 
@@ -118,6 +120,6 @@ if (receivedFile.isCompressed) {
 
 ### Security hint
 
-Data is send uncrypted!
+Data is send uncrypted by default!
 
-If you have sensitive code that is being to be transfered, you have to use things like a proxy, a VPN connection or a [[data transformer|transform_data]] (s. `transformer` target setting).
+If you have sensitive code that is being to be transfered, you have to use things like a proxy, a VPN connection or a [[data transformer|transform_data]] (s. `messageTransformer` or `transformer` target settings).
