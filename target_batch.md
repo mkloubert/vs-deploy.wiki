@@ -38,7 +38,8 @@ Deploys to one or more other target.
                 "type": "local",
                 "description": "Local path of 'backup' files",
 
-                "dir": "/deploy_backup_path"
+                "dir": "/deploy_backup_path",
+                "empty": true
             }
         ]
     }
