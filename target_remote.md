@@ -115,3 +115,9 @@ if (receivedFile.isCompressed) {
                                            // we have to decompress it
 }
 ```
+
+### Security hint
+
+Data is send uncrypted!
+
+If you have sensitive code, that is being to be transfered, you have to use things like a proxy, a VPN connection or a [[data transformer|transform_data]] (s. `transformer`).
