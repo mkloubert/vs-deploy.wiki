@@ -122,4 +122,4 @@ if (receivedFile.isCompressed) {
 
 Data is send uncrypted by default!
 
-If you have sensitive code that is being to be transfered, you have to use things like a proxy, a VPN connection or a [[data transformer|transform_data]] (s. `messageTransformer` or `transformer` target settings).
+If you have sensitive code that is being to be transfered, you have to use things like a proxy, a VPN connection or a [[data transformer|transform_data]] (s. `messageTransformer` and `transformer` target settings).
