@@ -243,12 +243,57 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
+| `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
 | `type` | The type. |
+
+#### beforeDeploy [[&uarr;](#targets-)]
+
+The operations that should be invoked AFTER ALL files have been deployed successfully.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "ftp",
+                "name": "My FTP folder",
+                "description": "A FTP folder",
+                "dir": "/my_package_files",
+                "host": "localhost", "port": 21,
+                "user": "anonymous", "password": "",
+
+                "beforeDeploy": [
+                    {
+                        "type": "wait",
+                        "time": 5000
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `type` | The type. Default: `open` |
+
+##### open [[&uarr;](#beforeDeploy-)]
+
+| Name | Description |
+| ---- | --------- |
+| `target` | The thing that should be opened. Can be a URL, file or executable. |
+
+##### wait [[&uarr;](#beforeDeploy-)]
+
+| Name | Description |
+| ---- | --------- |
+| `time` | The number of milliseconds to wait before next operation is invoked. |
 
 #### deployed [[&uarr;](#targets-)]
 
@@ -286,6 +331,12 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
+
+##### wait [[&uarr;](#deployed-)]
+
+| Name | Description |
+| ---- | --------- |
+| `time` | The number of milliseconds to wait before next operation is invoked. |
 
 ### Host [[&uarr;](#settings--)]
 
