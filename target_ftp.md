@@ -53,7 +53,8 @@ For an Azure website like `http://nameofyoursite.azurewebsites.net`:
             {
                 "type": "ftp", "name": "FTP",
                 "host": "waws-prod-sn1-053.ftp.azurewebsites.windows.net",
-                "user": "nameofyoursite\\$nameofyoursite", "password": "sOmeCrYPTicL00kIngStr1nG",
+                "user": "nameofyoursite\\$nameofyoursite",
+                "password": "sOmeCrYPTicL00kIngStr1nG",
                 "dir": "/site/wwwroot"
             }
         ]
