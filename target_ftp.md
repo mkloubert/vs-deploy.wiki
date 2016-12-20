@@ -8,7 +8,7 @@ Deploys to a FTP server.
 
 1. [Settings](#settings-)
 2. [Examples](#examples--)
-   * [Azure](#azure-)
+   * [Azure](#azure--)
 
 ## Settings  [[&uarr;](#table-of-contents)]
 
