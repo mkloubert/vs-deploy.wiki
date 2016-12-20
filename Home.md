@@ -283,13 +283,13 @@ The operations that should be invoked BEFORE target starts being deployed.
 | ---- | --------- |
 | `type` | The type. Default: `open` |
 
-##### open [[&uarr;](#beforeDeploy-)]
+##### open [[&uarr;](#beforedeploy-)]
 
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 
-##### wait [[&uarr;](#beforeDeploy-)]
+##### wait [[&uarr;](#beforedeploy-)]
 
 | Name | Description |
 | ---- | --------- |
