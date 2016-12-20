@@ -7,7 +7,7 @@ Deploys to a FTP server.
 ## Table of contents
 
 1. [Settings](#settings-)
-2. [Examples](#examples-)
+2. [Examples](#examples--)
    * [Packages](#azure-)
 
 ## Settings  [[&uarr;](#table-of-contents)]
@@ -42,7 +42,7 @@ Deploys to a FTP server.
 
 ## Examples  [[&uarr;](#table-of-contents)]
 
-### Azure  [[&uarr;](#examples-)]
+### Azure  [[&uarr;](#examples--)]
 
 For an Azure website like `http://nameofyoursite.azurewebsites.net`:
 
