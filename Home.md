@@ -287,6 +287,7 @@ The operations that should be invoked BEFORE target starts being deployed.
 
 | Name | Description |
 | ---- | --------- |
+| `arguments` | A list of one or more optional arguments for the execution. |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
@@ -331,6 +332,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 
 | Name | Description |
 | ---- | --------- |
+| `arguments` | A list of one or more optional arguments for the execution. |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
