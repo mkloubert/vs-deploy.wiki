@@ -44,6 +44,8 @@ Deploys to a FTP server.
 
 ### Azure  [[&uarr;](#examples-)]
 
+For an Azure website like `http://nameofyoursite.azurewebsites.net`:
+
 ```json
 {
     "deploy": {
