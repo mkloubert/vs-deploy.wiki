@@ -253,7 +253,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 #### beforeDeploy [[&uarr;](#targets-)]
 
-The operations that should be invoked AFTER ALL files have been deployed successfully.
+The operations that should be invoked BEFORE target starts being deployed.
 
 ```json
 {
