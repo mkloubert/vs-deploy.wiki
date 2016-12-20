@@ -4,6 +4,14 @@
 
 Deploys to a FTP server.
 
+## Table of contents
+
+1. [Settings](#settings-)
+2. [Examples](#examples-)
+   * [Packages](#azure-)
+
+## Settings  [[&uarr;](#table-of-contents)]
+
 ```json
 {
     "deploy": {
@@ -31,3 +39,24 @@ Deploys to a FTP server.
 | `port` | The TCP port of the server. Default: `21` or `990` (`secure` = `(true)`) |
 | `secure` | Use secure connection or not. Default: `(false)` |
 | `user` | Username. Default: `anonymous` |
+
+## Examples  [[&uarr;](#table-of-contents)]
+
+### Azure  [[&uarr;](#examples-)]
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "ftp", "name": "FTP",
+                "host": "waws-prod-sn1-053.ftp.azurewebsites.windows.net",
+                "user": "nameofyoursite\\$nameofyoursite", "password": "sOmeCrYPTicL00kIngStr1nG",
+                "dir": "/site/wwwroot"
+            }
+        ]
+    }
+}
+```
+
+You can find more information in [this article](https://weblogs.asp.net/bleroy/azure-web-sites-ftp-credentials).
