@@ -251,7 +251,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
 | `type` | The type. |
 
-#### beforeDeploy [[&uarr;](#targets-)]
+#### beforeDeploy [[&uarr;](#targets--)]
 
 The operations that should be invoked AFTER ALL files have been deployed successfully.
 
@@ -295,7 +295,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | ---- | --------- |
 | `time` | The number of milliseconds to wait before next operation is invoked. |
 
-#### deployed [[&uarr;](#targets-)]
+#### deployed [[&uarr;](#targets--)]
 
 The operations that should be invoked AFTER ALL files have been deployed successfully.
 
