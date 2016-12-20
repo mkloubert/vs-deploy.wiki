@@ -288,6 +288,7 @@ The operations that should be invoked BEFORE target starts being deployed.
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
+| `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 ##### wait [[&uarr;](#beforedeploy-)]
 
@@ -331,6 +332,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | Name | Description |
 | ---- | --------- |
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
+| `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 ##### wait [[&uarr;](#deployed-)]
 
