@@ -103,6 +103,7 @@ Add the subsection `packages` and add one or more entry:
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `name` | The name of the package. |
 | `sortOrder` | An optional number to sort the package elements. Default: `0` |
+| `targets` | One or more optional and explicit target names to deploy to. |
 
 ### Targets [[&uarr;](#settings--)]
 
