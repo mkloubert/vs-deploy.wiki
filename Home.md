@@ -365,7 +365,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `dir` | The directory where incoming files should be stored. Default: `./` |
 | `maxMessageSize` | Maximum size of one remote file message. Default: `16777215` |
 | `messageTransformer` | The path to a module that UNtransforms received message data. s. [[Transform data|transform_data]] |
-| `messageTransformerOptions` | The data for the message "data transformation", if needed. |
+| `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `port` | The TCP port the host should be listen on. Default: `23979` |
 | `transformer` | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
-| `transformerOptions` | The data for the file "data transformation", if needed. |
+| `transformerOptions` | The data for the "file data transformation", if needed. |
