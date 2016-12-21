@@ -57,6 +57,7 @@ Add a `deploy` section:
 
 | Name | Description |
 | ---- | --------- |
+| `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
@@ -101,6 +102,7 @@ Add the subsection `packages` and add one or more entry:
 | `description` | The description of the package. |
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
+| `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `name` | The name of the package. |
 | `sortOrder` | An optional number to sort the package elements. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
@@ -247,6 +249,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
+| `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
