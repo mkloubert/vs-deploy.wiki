@@ -5,7 +5,7 @@
 Pipes a list of sources files to a new destination, by using a script and sends the new file list to a target.
 
 For example: You have PHP files that needs to be encrypted with optimizers, like Zend Optimizer, before they are uploaded.
-With a "pipe" script, you can encrypt them into a temporary directory and returns the list of that encrypted files, which will be processed by an "SFTP" based target, e.g.
+With a "pipe" script, you can encrypt them into a temporary directory and returns the list of that encrypted files, which will be processed by a "SFTP" based target, e.g.
 
 ```json
 {
