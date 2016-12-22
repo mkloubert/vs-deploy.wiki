@@ -74,6 +74,14 @@ function pipe(args) {
 
             var newFileList = [];
             for (var i = 0; i < args.files.length; i++) {
+                if (args.context.isCancelling()) {
+                    // user started a "cancellation request"
+                    // so we stop here and tell that we
+                    // have canceled 
+                    completed(null, true);
+                    return;
+                }
+
                 var originalFile = args.files[i];
 
                 // do the MAGIC here
