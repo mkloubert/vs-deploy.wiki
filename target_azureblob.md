@@ -1,6 +1,6 @@
-[[Home]] >> [[Targets|Home#targets-]] >> test
+[[Home]] >> [[Targets|Home#targets-]] >> azureblob
 
-# Amazon AWS S3 buckets
+# Azure blob storages
 
 Deploys to a container of an Azure blob storage.
 
