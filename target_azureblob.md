@@ -29,4 +29,4 @@ Deploys to a container of an Azure blob storage.
 | `dir` | The directory inside the container where to deploy to. Default: `/` |
 | `container` | The name of the container to deploy to. |
 | `host` | The optional custom hostname to use. |
-| `publicAccessLevel` | The public access level. Default: `blob`. See [How to use Blob storage from Node.js / Container security](https://docs.microsoft.com/en-us/azure/storage/storage-nodejs-how-to-use-blob-storage) for more information. |
+| `publicAccessLevel` | The public access level. Default: `blob`. See [How to use Blob storage from Node.js / Container security](https://docs.microsoft.com/en-us/azure/storage/storage-nodejs-how-to-use-blob-storage#create-a-container) for more information. |
