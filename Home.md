@@ -385,7 +385,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 
 ### Quick deployment [[&uarr;](#settings--)]
 
-You can enable a button in the status bar at the bottom for [quick deployments](https://github.com/mkloubert/vs-deploy/issues/11#issuecomment-268279358).
+You can enable a button in the status bar at the bottom for "quick deployments".
 
 ![quick-deploy-demo](https://cloud.githubusercontent.com/assets/4951215/21357062/254fe36a-c6d4-11e6-8ba3-374c8195e7f3.gif)
 
