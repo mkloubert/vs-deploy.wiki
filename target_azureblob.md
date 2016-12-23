@@ -11,7 +11,7 @@ Deploys to a container of an Azure blob storage.
             {
                 "type": "azureblob",
                 "name": "My Azure blob storage",
-                "description": "An container in an Azure blob storage",
+                "description": "A container in an Azure blob storage",
 
                 "container": "my-container",
                 "account": "my-storage-account",
