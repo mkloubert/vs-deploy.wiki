@@ -114,6 +114,7 @@ A target describes where a file or package should be transfered to.
 
 The extension supports the following target types:
 
+* [[Amazon AWS S3 buckets|target_s3bucket]]
 * [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
 * [[External Node.js based scripts|target_script]]
 * [[FTP|target_ftp]]
