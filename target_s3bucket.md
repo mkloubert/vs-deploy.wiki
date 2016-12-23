@@ -25,3 +25,4 @@ Before you can use it, you have to create a `credentials` file in your user fold
 | ---- | --------- |
 | `acl` | The ACL for the files in bucket. Default: `public-read` |
 | `bucket` | The name of the bucket to deploy to. |
+| `dir` | The directory inside the bucket where to deploy to. Default: `/` |
