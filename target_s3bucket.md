@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#targets-]] >> test
+[[Home]] >> [[Targets|Home#targets-]] >> s3bucket
 
 # Amazon AWS S3 buckets
 
