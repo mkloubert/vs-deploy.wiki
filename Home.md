@@ -63,6 +63,7 @@ Add a `deploy` section:
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
+| `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 
 ### Packages [[&uarr;](#settings--)]
