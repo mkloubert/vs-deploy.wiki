@@ -6,6 +6,7 @@
    * [Packages](#packages-)
    * [Targets](#targets-)
    * [Host](#host-)
+   * [Quick deployment](#quick-deployment-)
 
 ## Settings  [[&uarr;](#table-of-contents)]
 
@@ -381,3 +382,36 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `port` | The TCP port the host should be listen on. Default: `23979` |
 | `transformer` | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
+
+### Quick deployment [[&uarr;](#settings--)]
+
+```json
+{
+    "deploy": {
+        "button": {
+            "enabled": true,
+            "text": "Deploy my stuff!",
+            
+            "packages": [ "Project 1" ]
+        },
+
+        "packages": [
+            {
+                "name": "Project 1",
+
+                "targets": [
+                    "My website"
+                ]
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My website",
+                "type": "ftp",
+                "host": "ftp.example.com"
+            }
+        ]
+    }
+}
+```
