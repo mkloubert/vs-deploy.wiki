@@ -1,0 +1,32 @@
+[[Home]] >> [[Targets|Home#targets-]] >> test
+
+# Amazon AWS S3 buckets
+
+Deploys to a container of an Azure blob storage.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "azureblob",
+                "name": "My Azure blob storage",
+                "description": "An container in an Azure blob storage",
+
+                "container": "my-container",
+                "account": "my-storage-account",
+                "accessKey": "<ACCESS-KEY-FROM-AZURE-PORTAL>"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `accessKey` | The access key from the [Azure portal](https://portal.azure.com). |
+| `account` | The name of the storage account. |
+| `dir` | The directory inside the bucket where to deploy to. Default: `/` |
+| `container` | The name of the container to deploy to. |
+| `host` | The optional custom hostname to use. |
+| `publicAccessLevel` | The public access level. Default: `blob`. See [How to use Blob storage from Node.js / Container security](https://docs.microsoft.com/en-us/azure/storage/storage-nodejs-how-to-use-blob-storage) for more information. |
