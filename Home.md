@@ -117,6 +117,7 @@ The extension supports the following target types:
 
 * [[Amazon AWS S3 buckets|target_s3bucket]]
 * [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
+* [[Azure blob storages|target_azureblob]]
 * [[External Node.js based scripts|target_script]]
 * [[FTP|target_ftp]]
 * [[HTTP(s)|target_http]]
@@ -240,12 +241,23 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "type": "batch",
                 "name": "My Batch",
                 "description": "A batch operation",
+
                 "targets": ["My mail server", "My ZIP file"]
+            },
+            {
+                "type": "azureblob",
+                "name": "My Azure blob storage",
+                "description": "An container in an Azure blob storage",
+
+                "container": "my-container",
+                "account": "my-storage-account",
+                "accessKey": "<ACCESS-KEY-FROM-AZURE-PORTAL>"
             },
             {
                 "type": "s3bucket",
                 "name": "My Amazon Bucket",
                 "description": "An Amazon AWS S3 bucket",
+
                 "bucket": "my-bucket"
             }
         ]
