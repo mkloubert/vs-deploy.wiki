@@ -239,6 +239,12 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "name": "My Batch",
                 "description": "A batch operation",
                 "targets": ["My mail server", "My ZIP file"]
+            },
+            {
+                "type": "s3bucket",
+                "name": "My Amazon Bucket",
+                "description": "An Amazon AWS S3 bucket",
+                "bucket": "my-bucket"
             }
         ]
     }
