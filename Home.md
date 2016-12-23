@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-1. [Settings](#settings-)
+1. [Settings](#settings--)
    * [Packages](#packages-)
    * [Targets](#targets-)
    * [Host](#host-)
