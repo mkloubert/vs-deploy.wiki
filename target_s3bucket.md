@@ -25,4 +25,28 @@ Before you can use it, you have to create a `credentials` file in your user fold
 | ---- | --------- |
 | `acl` | The ACL for the files in bucket. Default: `public-read` |
 | `bucket` | The name of the bucket to deploy to. |
+| `credentials` | The credentials to use. |
 | `dir` | The directory inside the bucket where to deploy to. Default: `/` |
+
+## credentials
+
+| Name | Description |
+| ---- | --------- |
+| `config` | The configuration data for the credential provider. |
+| `type` | The credential provider to use. Default: `shared` |
+
+### type
+
+The following providers are supported:
+
+| Name | Description | Class in [AWS SDK](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/index.html) |
+| ---- | --------- | --------- |
+| `cognito` | Represents credentials retrieved from STS Web Identity Federation using the Amazon Cognito Identity service. | [CognitoIdentityCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/CognitoIdentityCredentials.html) |
+| `ec2` | Represents credentials received from relative URI specified in the ECS container. | [ECSCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/ECSCredentials.html) |
+| `ec2meta` | Represents credentials received from the metadata service on an EC2 instance. | [EC2MetadataCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/EC2MetadataCredentials.html) |
+| `environment` | Represents credentials from the environment. | [EnvironmentCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/EnvironmentCredentials.html) |
+| `file` | Represents credentials from a JSON file on disk. | [FileSystemCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/FileSystemCredentials.html) |
+| `saml` | Represents credentials retrieved from STS SAML support. | [SAMLCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/SAMLCredentials.html) |
+| `shared` | Represents credentials loaded from shared credentials file. | [SharedIniFileCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/SharedIniFileCredentials.html) |
+| `temp` | Represents temporary credentials retrieved from 'AWS.STS'. | [TemporaryCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/TemporaryCredentials.html) |
+| `web` | Represents credentials retrieved from STS Web Identity Federation support. | [WebIdentityCredentials](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/WebIdentityCredentials.html) |
