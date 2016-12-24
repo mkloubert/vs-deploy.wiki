@@ -6,6 +6,8 @@ Deploys to an Amazon AWS S3 bucket.
 
 **HINT:** By default, before you can use it, you have to create a `credentials` file in your user folder of your operating system with the access keys. Read [Configuring the Access Keys](https://docs.aws.amazon.com/sdk-for-javascript/v2/developer-guide/getting-started-nodejs.html#getting-started-nodejs-configure-keys) to learn more.
 
+But you also have the chance to define a custom [credential provider](#credentials).
+
 ```json
 {
     "deploy": {
