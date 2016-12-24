@@ -32,7 +32,7 @@ Before you can use it, you have to create a `credentials` file in your user fold
 
 | Name | Description |
 | ---- | --------- |
-| `config` | The configuration data for the credential provider. |
+| `config` | The configuration data for the credential provider (class constructor). |
 | `type` | The credential provider to use. Default: `shared` |
 
 ### type
