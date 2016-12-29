@@ -7,6 +7,7 @@
    * [Targets](#targets-)
    * [Host](#host-)
    * [Quick deployment](#quick-deployment-)
+2. [Translations](#translations--)
 
 ## Settings  [[&uarr;](#table-of-contents)]
 
@@ -431,3 +432,7 @@ You can enable a button in the status bar at the bottom for "quick deployments".
     }
 }
 ```
+
+## Translations  [[&uarr;](#table-of-contents)]
+
+s. [Issue #18](https://github.com/mkloubert/vs-deploy/issues/18)
