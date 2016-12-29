@@ -60,6 +60,7 @@ Add a `deploy` section:
 | Name | Description |
 | ---- | --------- |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
+| `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
