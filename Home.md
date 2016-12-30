@@ -111,6 +111,7 @@ Add the subsection `packages` and add one or more entry:
 | `name` | The name of the package. |
 | `sortOrder` | An optional number to sort the package elements. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
+| `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
 ### Targets [[&uarr;](#settings--)]
 
