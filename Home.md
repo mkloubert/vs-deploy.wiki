@@ -68,6 +68,7 @@ Add a `deploy` section:
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
+| `useTargetListForDeployOnSave` | Use `targets` property of a package instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 
 ### Packages [[&uarr;](#settings--)]
 
