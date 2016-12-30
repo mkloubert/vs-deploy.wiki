@@ -29,6 +29,7 @@ If you want to receive files from a remote machine, you have to setup your VS Co
 | `hosts` | One or more host to deploy to. |
 | `messageTransformer` | The optional path to the script that transforms the data of a whole message BEFORE it is send. s. [[Transform data|transform_data]] |
 | `messageTransformerOptions` | The data for the "message data transformation", if needed. |
+| `tag` | An optional value that also should be submitted with each JSON file message. |
 | `transformer` | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
 
