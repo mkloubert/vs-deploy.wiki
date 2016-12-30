@@ -41,15 +41,39 @@ interface RemoteFile {
     /**
      * The Base64 encoded data.
      */
-    data: string;
+    data?: string;
     /**
      * Is 'data' compressed with GZIP or not?
      */
-    isCompressed: boolean;
+    isCompressed?: boolean;
+    /**
+     * Indicates if that file is the first one or not.
+     */
+    isFirst?: boolean;
+    /**
+     * Indicates if that file is the last one or not.
+     */
+    isLast?: boolean;
     /**
      * The name / relative path of the file to send.
      */
     name: string;
+    /**
+     * The number / index of the file (beginning at 1).
+     */
+    nr?: number;
+    /**
+     * The ID of the session / transaction.
+     */
+    session?: string;
+    /**
+     * A custom value for the remote machine from the settings of the sending client.
+     */
+    tag?: any;
+    /**
+     * The total number of files that will be send.
+     */
+    totalCount?: number;
 }
 ``` 
 
