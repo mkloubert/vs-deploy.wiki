@@ -85,6 +85,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `disableSkipDirective` | Disables the specified skip directive. |
 | `enableLink` | Enables one or more specified link extensions during a synchronization operation. The link extensions are specified after `enableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `enableRule` | Enables one or more synchronization rules during a synchronization operation. The rules are specified after `enableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
+| `enableSkipDirective` | Enables the specified skip directive. |
 | `postSync` | Runs the specified command or batch file on the destination after a synchronization completes. |
 | `preSync` | Runs the specified command or batch file on the destination before a synchronization starts. |
 | `removeParam` | Removes a parameter definition from the list of declared parameters. |
