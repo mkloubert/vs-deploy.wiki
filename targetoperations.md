@@ -71,6 +71,37 @@ Waits a number of milliseconds, before the next operation is executed.
 
 Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/library/d860fa74-738a-4f09-87f6-66c6705145f9) (msdeploy).
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "deployed": [
+                    {
+                        "type": "webdeploy",
+                        "exec": "C:/Program Files/IIS/Microsoft Web Deploy V3/msdeploy.exe",
+
+                        "verb": "sync",
+                        "source": "contentPath=c:\\sourcedir",
+                        "dest": "contentPath=c:\\newdir",
+                        "whatif": true
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+This example represents the following execcution from command line:
+
+```batch
+"C:\Program Files\IIS\Microsoft Web Deploy V3\msdeploy.exe" -verb:sync -source:contentPath=c:\sourcedir -dest:contentPath=c:\newdir -whatif
+```
+
 | Name | Description |
 | ---- | --------- |
 | `allowUntrusted` | When specified, untrusted SSL connections are allowed; otherwise, untrusted SSL Connections are not allowed. Default: `(false)` |
@@ -79,13 +110,15 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `declareParam` | Creates a user-specified parameter for a package or archive. When the package or archive is later synchronized, the value of the declared parameter is specified by using `setParam`. |
 | `declareParamFile` | Specifies an XML file that contains declarations of parameters that will be used in an operation. The XML format of the declared parameters matches that of the parameters that are found in the archive or package. |
 | `dest` | Specifies the destination (the target object) of the operation that the `verb` argument specifies. The <provider> and its associated settings more narrowly define the destination object or how it will be processed. |
+| `dir` | The custom working directory for the execution. |
 | `disableAppStore` | Default: `(false)` |
 | `disableLink` | Disables one or more specified link extensions during a synchronization operation. The link extensions are specified after `disableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `disableRule` | Disables the specified synchronization rule or rules during a synchronization operation. The rules are specified after `disableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
 | `disableSkipDirective` | Disables the specified skip directive. |
 | `enableLink` | Enables one or more specified link extensions during a synchronization operation. The link extensions are specified after `enableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `enableRule` | Enables one or more synchronization rules during a synchronization operation. The rules are specified after `enableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
-| `enableSkipDirective` | Enables the specified skip directive. |
+| `exec` | The path of the executable. Default: `msdeploy.exe` |
+| `dir` | The custom working directory for the execution. |
 | `postSync` | Runs the specified command or batch file on the destination after a synchronization completes. |
 | `preSync` | Runs the specified command or batch file on the destination before a synchronization starts. |
 | `removeParam` | Removes a parameter definition from the list of declared parameters. |
@@ -101,6 +134,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `useCheckSum` | Specifies that files will be compared by using their CRC (Cyclic Redundancy Check) checksum and ignoring their last write time. Default: `(false)` |
 | `verb` | Specifies the action that the operation will perform. |
 | `verbose` | Specifies that the Informational verbosity level will be included in the output of the operation. Default: `(false)` |
+| `wait` | Wait until execution has been finished or not. Default: `(true)` |
 | `webServerDir` | Specifies the path of the program files for the current instance of IIS Express. |
 | `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
 | `xml` | Specifies that the output should be returned in XML format. Default: `(false)` |
