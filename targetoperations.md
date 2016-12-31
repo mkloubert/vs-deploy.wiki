@@ -2,6 +2,8 @@
 
 # Operations
 
+This page describes the supported operation types that can be defined with `beforeDeploy` and `deployed` properties inside a [[target|Home#targets-]].
+
 ## Table of contents
 
 * [open](#open-)
