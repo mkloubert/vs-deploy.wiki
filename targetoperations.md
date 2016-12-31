@@ -2,7 +2,12 @@
 
 # Operations
 
-## open
+## Table of contents
+
+* [open](#open-)
+* [wait](#wait-)
+
+### open [[&uarr;](#table-of-contents)]
 
 | Name | Description |
 | ---- | --------- |
@@ -10,7 +15,7 @@
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
-## wait
+### wait [[&uarr;](#table-of-contents)]
 
 | Name | Description |
 | ---- | --------- |
