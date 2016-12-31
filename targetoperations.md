@@ -9,6 +9,26 @@
 
 ### open [[&uarr;](#table-of-contents)]
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "deployed": [
+                    {
+                        "type": "open",
+                        "target": "https://github.com/mkloubert"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `arguments` | A list of one or more optional arguments for the execution. |
@@ -16,6 +36,26 @@
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 ### wait [[&uarr;](#table-of-contents)]
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "deployed": [
+                    {
+                        "type": "wait",
+                        "time": 1000
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
 
 | Name | Description |
 | ---- | --------- |
