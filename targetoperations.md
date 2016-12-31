@@ -71,4 +71,25 @@ Waits a number of milliseconds, before the next operation is executed.
 
 Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/library/d860fa74-738a-4f09-87f6-66c6705145f9) (msdeploy).
 
-
+| Name | Description |
+| ---- | --------- |
+| `allowUntrusted` | When specified, untrusted SSL connections are allowed; otherwise, untrusted SSL Connections are not allowed. Default: `(false)` |
+| `declareParam` | Creates a user-specified parameter for a package or archive. When the package or archive is later synchronized, the value of the declared parameter is specified by using `setParam`. |
+| `declareParamFile` | Specifies an XML file that contains declarations of parameters that will be used in an operation. The XML format of the declared parameters matches that of the parameters that are found in the archive or package. |
+| `dest` | Specifies the destination (the target object) of the operation that the `verb` argument specifies. The <provider> and its associated settings more narrowly define the destination object or how it will be processed. |
+| `disableLink` | Disables one or more specified link extensions during a synchronization operation. The link extensions are specified after `disableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
+| `disableRule` | Disables the specified synchronization rule or rules during a synchronization operation. The rules are specified after `disableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
+| `enableLink` | Enables one or more specified link extensions during a synchronization operation. The link extensions are specified after `enableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
+| `enableRule` | Enables one or more synchronization rules during a synchronization operation. The rules are specified after `enableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
+| `postSync` | Runs the specified command or batch file on the destination after a synchronization completes. |
+| `preSync` | Runs the specified command or batch file on the destination before a synchronization starts. |
+| `removeParam` | Removes a parameter definition from the list of declared parameters. |
+| `replace` | Specifies items to replace during a synchronization operation. More than one `replace` argument can appear on the same command line. |
+| `retryAttempts` | Specifies the number of times the provider will retry after a failure. |
+| `retryInterval` | Specifies, in milliseconds, the interval between provider retry attempts. |
+| `setParam` | Specifies values during a sync operation for the parameters that you specify. |
+| `setParamFile` | Applies parameter settings from an XML "answer" file during a sync operation. |
+| `skip` | Specifies an action or object to be excluded during a synchronization operation. |
+| `source` | Specifies the source of the data for the operation that the `verb` argument specifies. |
+| `verb` | Specifies the action that the operation will perform. |
+| `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
