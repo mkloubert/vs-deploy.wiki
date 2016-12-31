@@ -104,4 +104,4 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `webServerDir` | Specifies the path of the program files for the current instance of IIS Express. |
 | `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
 | `xml` | Specifies that the output should be returned in XML format. Default: `(false)` |
-
+| `xpath` | Specifies an XPath expression to apply to XML output. |
