@@ -284,47 +284,11 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 The operations that should be invoked BEFORE target starts being deployed.
 
-```json
-{
-    "deploy": {
-        "targets": [
-            {
-                "type": "ftp",
-                "name": "My FTP folder",
-                "description": "A FTP folder",
-                "dir": "/my_package_files",
-                "host": "localhost", "port": 21,
-                "user": "anonymous", "password": "",
-
-                "beforeDeploy": [
-                    {
-                        "type": "wait",
-                        "time": 5000
-                    }
-                ]
-            }
-        ]
-    }
-}
-```
-
 | Name | Description |
 | ---- | --------- |
 | `type` | The type. Default: `open` |
 
-##### open [[&uarr;](#beforedeploy-)]
-
-| Name | Description |
-| ---- | --------- |
-| `arguments` | A list of one or more optional arguments for the execution. |
-| `target` | The thing that should be opened. Can be a URL, file or executable. |
-| `wait` | Wait until execution has been finished or not. Default: `(true)` |
-
-##### wait [[&uarr;](#beforedeploy-)]
-
-| Name | Description |
-| ---- | --------- |
-| `time` | The number of milliseconds to wait before next operation is invoked. |
+For more information about supported types, see [[Operations|targetoperations]].
 
 #### deployed [[&uarr;](#targets-)]
 
@@ -357,19 +321,7 @@ The operations that should be invoked AFTER ALL files have been deployed success
 | ---- | --------- |
 | `type` | The type. Default: `open` |
 
-##### open [[&uarr;](#deployed-)]
-
-| Name | Description |
-| ---- | --------- |
-| `arguments` | A list of one or more optional arguments for the execution. |
-| `target` | The thing that should be opened. Can be a URL, file or executable. |
-| `wait` | Wait until execution has been finished or not. Default: `(true)` |
-
-##### wait [[&uarr;](#deployed-)]
-
-| Name | Description |
-| ---- | --------- |
-| `time` | The number of milliseconds to wait before next operation is invoked. |
+For more information about supported types, see [[Operations|targetoperations]].
 
 ### Host [[&uarr;](#settings--)]
 
