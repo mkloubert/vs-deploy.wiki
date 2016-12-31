@@ -98,6 +98,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `skip` | Specifies an action or object to be excluded during a synchronization operation. |
 | `source` | Specifies the source of the data for the operation that the `verb` argument specifies. |
 | `unicode` | Specifies that the string values for the username and password provider settings will be encoded in UTF-8. Default: `(false)` |
+| `useCheckSum` | Specifies that files will be compared by using their CRC (Cyclic Redundancy Check) checksum and ignoring their last write time. Default: `(false)` |
 | `verb` | Specifies the action that the operation will perform. |
 | `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
 | `xml` | Specifies that the output should be returned in XML format. Default: `(false)` |
