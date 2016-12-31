@@ -66,3 +66,9 @@ Waits a number of milliseconds, before the next operation is executed.
 | Name | Description |
 | ---- | --------- |
 | `time` | The number of milliseconds to wait before next operation is invoked. |
+
+## webdeploy
+
+Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/library/d860fa74-738a-4f09-87f6-66c6705145f9) (msdeploy).
+
+
