@@ -97,7 +97,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 }
 ```
 
-This example represents the following execcution from command line:
+This example represents the following execution from command line:
 
 ```batch
 "C:\Program Files\IIS\Microsoft Web Deploy V3\msdeploy.exe" -verb:sync -source:contentPath=c:\sourcedir -dest:contentPath=c:\newdir -whatif
