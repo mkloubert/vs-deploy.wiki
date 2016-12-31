@@ -11,6 +11,8 @@ This page describes the supported operation types that can be defined with `befo
 
 ### open [[&uarr;](#table-of-contents)]
 
+Opens a target, like an executable or a website.
+
 ```json
 {
     "deploy": {
@@ -38,6 +40,8 @@ This page describes the supported operation types that can be defined with `befo
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 ### wait [[&uarr;](#table-of-contents)]
+
+Waits a number of milliseconds, before the next operation is executed.
 
 ```json
 {
