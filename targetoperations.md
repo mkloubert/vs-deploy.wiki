@@ -100,6 +100,8 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `unicode` | Specifies that the string values for the username and password provider settings will be encoded in UTF-8. Default: `(false)` |
 | `useCheckSum` | Specifies that files will be compared by using their CRC (Cyclic Redundancy Check) checksum and ignoring their last write time. Default: `(false)` |
 | `verb` | Specifies the action that the operation will perform. |
+| `verbose` | Specifies that the Informational verbosity level will be included in the output of the operation. Default: `(false)` |
+| `webServerDir` | Specifies the path of the program files for the current instance of IIS Express. |
 | `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
 | `xml` | Specifies that the output should be returned in XML format. Default: `(false)` |
 
