@@ -75,6 +75,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | ---- | --------- |
 | `allowUntrusted` | When specified, untrusted SSL connections are allowed; otherwise, untrusted SSL Connections are not allowed. Default: `(false)` |
 | `appHostConfigDir` | Specifies the path of the ApplicationHost.config file for the current instance of IIS Express. |
+| `args` | One or more additional arguments for the execution. |
 | `declareParam` | Creates a user-specified parameter for a package or archive. When the package or archive is later synchronized, the value of the declared parameter is specified by using `setParam`. |
 | `declareParamFile` | Specifies an XML file that contains declarations of parameters that will be used in an operation. The XML format of the declared parameters matches that of the parameters that are found in the archive or package. |
 | `dest` | Specifies the destination (the target object) of the operation that the `verb` argument specifies. The <provider> and its associated settings more narrowly define the destination object or how it will be processed. |
