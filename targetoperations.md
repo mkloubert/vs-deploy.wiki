@@ -79,6 +79,7 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `declareParam` | Creates a user-specified parameter for a package or archive. When the package or archive is later synchronized, the value of the declared parameter is specified by using `setParam`. |
 | `declareParamFile` | Specifies an XML file that contains declarations of parameters that will be used in an operation. The XML format of the declared parameters matches that of the parameters that are found in the archive or package. |
 | `dest` | Specifies the destination (the target object) of the operation that the `verb` argument specifies. The <provider> and its associated settings more narrowly define the destination object or how it will be processed. |
+| `disableAppStore` | Default: `(false)` |
 | `disableLink` | Disables one or more specified link extensions during a synchronization operation. The link extensions are specified after `disableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `disableRule` | Disables the specified synchronization rule or rules during a synchronization operation. The rules are specified after `disableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
 | `disableSkipDirective` | Disables the specified skip directive. |
