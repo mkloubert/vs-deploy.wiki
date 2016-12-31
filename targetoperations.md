@@ -8,6 +8,7 @@ This page describes the supported operation types that can be defined with `befo
 
 * [open](#open-)
 * [wait](#wait-)
+* [webdeploy](#webdeploy-)
 
 ### open [[&uarr;](#table-of-contents)]
 
