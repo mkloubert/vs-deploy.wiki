@@ -94,7 +94,11 @@ Executes Microsoft's [Web Deploy tool](https://technet.microsoft.com/en-us/libra
 | `retryInterval` | Specifies, in milliseconds, the interval between provider retry attempts. |
 | `setParam` | Specifies values during a sync operation for the parameters that you specify. |
 | `setParamFile` | Applies parameter settings from an XML "answer" file during a sync operation. |
+| `showSecure` | When specified, displays encrypted configuration properties (such as passwords) in clear text when the output format is XML. Default: `(false)` |
 | `skip` | Specifies an action or object to be excluded during a synchronization operation. |
 | `source` | Specifies the source of the data for the operation that the `verb` argument specifies. |
+| `unicode` | Specifies that the string values for the username and password provider settings will be encoded in UTF-8. Default: `(false)` |
 | `verb` | Specifies the action that the operation will perform. |
 | `whatif` | Specifies that the command will be run without actually making any changes. Default: `(false)` |
+| `xml` | Specifies that the output should be returned in XML format. Default: `(false)` |
+
