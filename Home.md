@@ -274,9 +274,11 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. |
 | `description` | The description of the target. |
+| `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
+| `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
 | `sortOrder` | An optional number to sort the target elements. Default: `0` |
 | `type` | The type. |
 
