@@ -109,7 +109,7 @@ Add the subsection `packages` and add one or more entry:
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `name` | The name of the package. |
-| `sortOrder` | An optional number to sort the package elements. Default: `0` |
+| `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
@@ -279,7 +279,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
-| `sortOrder` | An optional number to sort the target elements. Default: `0` |
+| `sortOrder` | An optional number or object to sort the target elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `type` | The type. |
 
 #### beforeDeploy [[&uarr;](#targets-)]
