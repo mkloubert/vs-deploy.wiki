@@ -357,7 +357,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 
 #### Validation [[&uarr;](#host-)]
 
-Each received file can be valided before it is saved by using a script.
+Each received file can be validated before it is saved, by using a script.
 
 An example of a "validator script":
 
