@@ -366,6 +366,10 @@ function validate(args) {
     return new Promise(function(resolve, reject) {
         // take all, but "wwwroot/lib/jquery/LICENSE.txt"
         resolve('wwwroot/lib/jquery/LICENSE.txt' != args.value.name);
+
+        // TIP: you can overwrite the 'target' property
+        //      if you want to define a new target path
+        //      for the file
     });
 }
 exports.validate = validate;
