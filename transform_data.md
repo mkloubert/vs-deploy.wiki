@@ -73,24 +73,5 @@ In plugins, like [[HTTP|target_http]] or [[Remote|target_remote]], you can defin
 
 ## ctx parameters
 
-The `ctx` arguments have the following structure (for `DataTransformerMode` enum see [contracts.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/contracts.ts) file):
+The `ctx` uses [DataTransformerContext](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.datatransformercontext.html) interface.
 
-```typescript
-/**
- * The context of data transformer.
- */
-interface DataTransformerContext {
-    /**
-     * The data to transform.
-     */
-    data: Buffer;
-    /**
-     * The mode.
-     */
-    mode: DataTransformerMode;
-    /**
-     * The optional options for transformation (s. 'transformerOptions').
-     */
-    options?: any;
-}
-```
