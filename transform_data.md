@@ -18,7 +18,7 @@ function restoreData(ctx) {
             var base64 = ctx.data.toString('ascii');
 
             // return decoded data
-            resolve(new Buffer(base64, 'ascii'));
+            resolve(new Buffer(base64, 'base64'));
         }
         catch (e) {
             reject(e);  // some one has send us
