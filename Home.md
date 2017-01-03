@@ -371,6 +371,12 @@ function validate(args) {
 exports.validate = validate;
 ```
 
+##### args
+
+s. [ValidatorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.validatorarguments.html)
+
+The `context` property uses the [ValidatorContext interface](https://mkloubert.github.io/vs-deploy/interfaces/_host_.validatorcontext.html).
+
 ### Quick deployment [[&uarr;](#settings--)]
 
 You can enable a button in the status bar at the bottom for "quick deployments".
