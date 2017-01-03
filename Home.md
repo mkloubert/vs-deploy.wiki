@@ -375,7 +375,9 @@ exports.validate = validate;
 
 s. [ValidatorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.validatorarguments.html)
 
-The `context` property uses the [ValidatorContext interface](https://mkloubert.github.io/vs-deploy/interfaces/_host_.validatorcontext.html).
+The `value` property uses the [RemoteFile](https://mkloubert.github.io/vs-deploy/interfaces/_host_.remotefile.html) interface.
+
+The `context` property uses the [ValidatorContext](https://mkloubert.github.io/vs-deploy/interfaces/_host_.validatorcontext.html) interface.
 
 ### Quick deployment [[&uarr;](#settings--)]
 
