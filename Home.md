@@ -352,7 +352,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `port` | The TCP port the host should be listen on. Default: `23979` |
 | `transformer` | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
-| `validator` | The optional path to the script that validates received files. s. [[Validation](#validation-)] |
+| `validator` | The optional path to the script that validates received files. s. [Validation](#validation-) |
 | `validatorOptions` | The data for the 'validator', if needed. |
 
 #### Validation [[&uarr;](#host-)]
