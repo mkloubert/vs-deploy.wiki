@@ -6,7 +6,6 @@
    * [Packages](#packages-)
    * [Targets](#targets-)
    * [Host](#host-)
-       ** [Validation](#validation-)
    * [Quick deployment](#quick-deployment-)
 2. [Translations](#translations--)
 
