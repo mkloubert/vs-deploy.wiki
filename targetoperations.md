@@ -96,7 +96,7 @@ exports.execute = execute;
 
 #### args
 
-@TODO
+s. [DeployScriptOperationArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.deployscriptoperationarguments.html)
 
 ### wait [[&uarr;](#table-of-contents)]
 
