@@ -57,7 +57,7 @@ Runs a script from a file.
                     {
                         "type": "script",
                         
-                        "script": "my_beforeDeploy_script.js",
+                        "script": "./my_beforeDeploy_script.js",
                         "options": 5979 
                     }
                 ]
