@@ -7,6 +7,7 @@ This page describes the supported operation types, which can be defined with `be
 ## Table of contents
 
 * [open](#open-)
+* [script](#script-)
 * [wait](#wait-)
 * [webdeploy](#webdeploy-)
 
@@ -40,6 +41,63 @@ Opens a target, like an executable or a website.
 | `target` | The thing that should be opened. Can be a URL, file or executable. |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
+### script [[&uarr;](#table-of-contents)]
+
+Runs a script from a file.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "script",
+                        
+                        "script": "my_beforeDeploy_script.js",
+                        "options": 5979 
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `options` | Additional options for the script execution. |
+| `script` | The path to the script file. |
+
+A script looks like that:
+
+```javascript
+function execute(args) {
+    return new Promise(function(resolve, reject) {
+        try {
+            // do the MAGIC here
+
+            // from the configuration above
+            // args.options would contain
+            // 5979 as value
+
+            resolve();  // tell that anything went fine
+        }
+        catch (e) {
+            reject(e); // Oops, an error!
+        }
+    });
+}
+exports.execute = execute;
+```
+
+#### args
+
+@TODO
+
 ### wait [[&uarr;](#table-of-contents)]
 
 Waits a number of milliseconds, before the next operation is executed.
@@ -52,7 +110,7 @@ Waits a number of milliseconds, before the next operation is executed.
                 "type": "test",
                 "name": "This is a test",
 
-                "deployed": [
+                "beforeDeploy": [
                     {
                         "type": "wait",
                         "time": 1000
