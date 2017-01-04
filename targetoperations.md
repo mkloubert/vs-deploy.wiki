@@ -80,8 +80,8 @@ function execute(args) {
         try {
             // do the MAGIC here
 
-            // from the configuration above
-            // args.options would contain
+            // from the configuration example
+            // above 'args.options' would contain
             // 5979 as value
 
             resolve();  // tell that anything went fine
