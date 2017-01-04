@@ -337,8 +337,9 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
     "deploy": {
         "host": {
             "dir": "./files_from_remotes",
-             "maxMessageSize": 134217727,
-             "port": 5979
+            "maxMessageSize": 134217727,
+            "port": 5979,
+            "showPopupOnSuccess": false
         }
     }
 }
