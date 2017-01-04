@@ -350,6 +350,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `messageTransformer` | The path to a module that UNtransforms received message data. s. [[Transform data|transform_data]] |
 | `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `port` | The TCP port the host should be listen on. Default: `23979` |
+| `showPopupOnSuccess` | Show popup if host has been started or stopped successfully. Default: `(true)` |
 | `transformer` | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
 | `validator` | The optional path to the script that validates received files. s. [Validation](#validation-) |
