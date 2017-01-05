@@ -60,7 +60,7 @@ Add a `deploy` section:
 | Name | Description |
 | ---- | --------- |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
-| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages. Default: `(true)` |
+| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
