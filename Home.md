@@ -123,6 +123,7 @@ The extension supports the following target types:
 * [[Amazon AWS S3 buckets|target_s3bucket]]
 * [[Apps / executables / scripts (bash, batch, e.g.)|target_app]]
 * [[Azure blob storages|target_azureblob]]
+* [[DropBox|target_dropbox]]
 * [[External Node.js based scripts|target_script]]
 * [[FTP|target_ftp]]
 * [[HTTP(s)|target_http]]
