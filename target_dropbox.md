@@ -25,5 +25,5 @@ Uploads files to a DropBox folder.
 | Name | Description |
 | ---- | --------- |
 | `dir` | The target directory inside the folder. Default: `/` |
-| `empty` | Delete target directory be deploy or not. Default: `(false)` |
+| `empty` | Delete target directory before deploy or not. Default: `(false)` |
 | `token` | The generated access token from [App Console](https://www.dropbox.com/developers/apps). |
