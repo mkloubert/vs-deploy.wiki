@@ -265,6 +265,13 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "description": "An Amazon AWS S3 bucket",
 
                 "bucket": "my-bucket"
+            },
+            {
+                "type": "dropbox",
+                "name": "My DropBox folder",
+                "description": "Deploy to my DropBox folder",
+
+                "token": "<ACCESS-TOKEN>"
             }
         ]
     }
