@@ -16,7 +16,7 @@ Uploads files to a DropBox folder.
                 "dir": "/sub/directory/inside/the/folder",
                 "token": "<ACCESS-TOKEN>",
                 "empty": true
-            },    
+            }
         ]
     }
 }
