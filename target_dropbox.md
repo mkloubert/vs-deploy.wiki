@@ -1,6 +1,6 @@
 [[Home]] >> [[Targets|Home#targets-]] >> dropbox
 
-# DropBox folder
+# DropBox
 
 Uploads files to a DropBox folder.
 
