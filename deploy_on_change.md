@@ -43,4 +43,6 @@ You can define a list of files, using [glob patterns](https://github.com/isaacs/
 
 In that example, all `.js` files will be deployed to `My test target` if they are changed.
 
-You also can set `deployOnChange` to `(true)`, what means, that the settings from `files` property of package will be used.
+You also can set `deployOnChange` to `(true)`, what means, that ALL of your workspace will be handled.
+
+If you do not set `useTargetList` to `(true), you have to setup `deployOnSave` property.
