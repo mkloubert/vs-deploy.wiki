@@ -60,6 +60,8 @@ Add a `deploy` section:
 | Name | Description |
 | ---- | --------- |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
+| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages. Default: `(true)` |
+| `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
@@ -104,6 +106,7 @@ Add the subsection `packages` and add one or more entry:
 
 | Name | Description |
 | ---- | --------- |
+| `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
 | `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
 | `description` | The description of the package. |
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
