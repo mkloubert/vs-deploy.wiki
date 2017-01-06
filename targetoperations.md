@@ -177,7 +177,6 @@ This example represents the following execution from command line:
 | `enableLink` | Enables one or more specified link extensions during a synchronization operation. The link extensions are specified after `enableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `enableRule` | Enables one or more synchronization rules during a synchronization operation. The rules are specified after `enableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
 | `exec` | The path of the executable. Default: `msdeploy.exe` |
-| `dir` | The custom working directory for the execution. |
 | `postSync` | Runs the specified command or batch file on the destination after a synchronization completes. |
 | `preSync` | Runs the specified command or batch file on the destination before a synchronization starts. |
 | `removeParam` | Removes a parameter definition from the list of declared parameters. |
