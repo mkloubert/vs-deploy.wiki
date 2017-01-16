@@ -63,6 +63,8 @@ Add a `deploy` section:
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
+| `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
+| `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
