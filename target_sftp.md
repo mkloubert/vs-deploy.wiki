@@ -53,7 +53,7 @@ Deploys to a SFTP server.
                 "host": "localhost",
 
                 "user": "mkloubert",
-                "privateKey": "/.ssh/id_rsa",
+                "privateKey": "/.ssh/id_rsa"
             }
         ]
     }
