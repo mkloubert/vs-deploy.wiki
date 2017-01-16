@@ -384,7 +384,7 @@ function validate(args) {
         // take all, but "wwwroot/lib/jquery/LICENSE.txt"
         resolve('wwwroot/lib/jquery/LICENSE.txt' != args.value.name);
 
-        // TIP: you can overwrite the 'target' property
+        // TIP: you can overwrite the 'args.context.target' property
         //      if you want to define a new target path
         //      for the file
     });
