@@ -37,3 +37,25 @@ Deploys to a SFTP server.
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `user` | Username. Default: `anonymous` |
+
+## Using key file
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
+                "description": "SFTP target with key file",
+
+                "dir": "/my_package_files",
+                "host": "localhost",
+
+                "user": "mkloubert",
+                "privateKey": "/.ssh/id_rsa",
+            }
+        ]
+    }
+}
+```
