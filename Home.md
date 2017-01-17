@@ -138,6 +138,7 @@ The extension supports the following target types:
 * [[Mail (SMTP)|target_mail]]
 * [[Remote machines like other VS Code instances|target_remote]]
 * [[SFTP|target_sftp]]
+* [[SQL|target_sql]]
 * [[ZIP files|target_zip]]
 
 There also some special target types you can use:
