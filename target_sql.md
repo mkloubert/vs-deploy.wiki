@@ -33,6 +33,13 @@ Executes SQL scripts.
 | `options` | The options for the connection. |
 | `sqlFilesOnly` | Use `.sql` files only or not. Default: `(true)` |
 
+## engine
+
+| Name | Description |
+| ---- | --------- |
+| `mysql` | MySQL |
+| `sql` | Microsoft SQL |
+
 ## options
 
 ### MySQL
