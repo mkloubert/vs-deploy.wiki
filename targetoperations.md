@@ -137,7 +137,7 @@ Executes SQL scripts.
 | Name | Description |
 | ---- | --------- |
 | `engine` | The engine to use. Default: `mysql` |
-| `options` | The options for the connection. |
+| `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
 
 #### options [[&uarr;](#sql-)]
