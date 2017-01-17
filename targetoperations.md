@@ -140,7 +140,7 @@ Executes SQL scripts.
 | `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
 
-#### engine [[&uarr;](#engine-)]
+#### engine [[&uarr;](#sql-)]
 
 | Name | Description |
 | ---- | --------- |
