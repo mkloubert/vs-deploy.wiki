@@ -29,8 +29,8 @@ Executes SQL scripts.
 | Name | Description |
 | ---- | --------- |
 | `encoding` | The text encoding of the SQL files. Default: `utf8` |
-| `engine` | The engine to use. Default: `mysql` |
-| `options` | The options for the connection. |
+| `engine` | The [[engine|#engine]] to use. Default: `mysql` |
+| `options` | The [[options|#options]] for the connection. |
 | `sqlFilesOnly` | Use `.sql` files only or not. Default: `(true)` |
 
 ## engine
