@@ -1,5 +1,7 @@
 [[Home]] >> [[Settings|Home#settings--]] >> Open on startup
 
+Defines a list of files to open at startup.
+
 ```json
 {
     "deploy": {
