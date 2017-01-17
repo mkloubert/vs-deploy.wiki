@@ -48,7 +48,7 @@ You can define a list of files, using [glob patterns](https://github.com/isaacs/
 }
 ```
 
-In that example, all `.js` files will be deployed to `My test target` if they are changed.
+In that example, all `.css` files will be deployed to `My test target` if they are changed.
 
 You also can set `deployOnChange` to `(true)`, what means, that you have to setup `deployOnSave` property.
 
