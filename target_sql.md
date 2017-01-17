@@ -43,4 +43,5 @@ Executes SQL scripts.
 | `host` | The host. Default: `127.0.0.1` |
 | `port` | The TCP port. Default: `3306` |
 | `password` | The password. |
+| `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. |
