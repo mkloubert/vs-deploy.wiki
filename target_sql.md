@@ -52,6 +52,7 @@ Executes SQL scripts.
 | ---- | --------- |
 | `database` | The database to connect to. |
 | `driver` | The driver to use (for more information s. [mssql](https://www.npmjs.com/package/mssql#general-same-for-all-drivers)). Default: `tedious` |
+| `encrypt` | Encrypt the connection or not. Default: `(false)` |
 | `host` | The host. Default: `127.0.0.1` |
 | `port` | The TCP port. Default: `1433` |
 | `password` | The password. |
