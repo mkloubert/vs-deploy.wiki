@@ -121,7 +121,7 @@ Executes SQL scripts.
                             "user": "dbUser",
                             "password": "P@assword123!", 
                             "database": "myDatabase"
-                        }
+                        },
 
                         "queries": [
                             "TRUNCATE TABLE `logs`"
