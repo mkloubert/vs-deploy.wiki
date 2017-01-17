@@ -136,9 +136,16 @@ Executes SQL scripts.
 
 | Name | Description |
 | ---- | --------- |
-| `engine` | The engine to use. Default: `mysql` |
+| `engine` | The [engine](#engine-) to use. Default: `mysql` |
 | `options` | The [options](#options-) for the connection. |
 | `queries` | One or more query to invoke. |
+
+#### engine [[&uarr;](#engine-)]
+
+| Name | Description |
+| ---- | --------- |
+| `mysql` | MySQL |
+| `sql` | Microsoft SQL |
 
 #### options [[&uarr;](#sql-)]
 
