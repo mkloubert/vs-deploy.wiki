@@ -1,0 +1,46 @@
+[[Home]] >> [[Targets|Home#targets-]] >> sql
+
+# SQL
+
+Executes SQL scripts.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sql",
+                "name": "My SQL server",
+                "description": "My SQL target",
+                
+                "engine": "mysql",
+                "options": {
+                    "host": "mysql.example.com",
+                    "user": "dbUser",
+                    "password": "P@assword123!", 
+                    "database": "myDatabase"
+                }
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `encoding` | The text encoding of the SQL files. Default: `utf8` |
+| `engine` | The engine to use. Default: `mysql` |
+| `options` | The options for the connection. |
+| `sqlFilesOnly` | Use `.sql` files only or not. Default: `(true)` |
+
+## options
+
+### MySQL
+
+| Name | Description |
+| ---- | --------- |
+| `database` | The database to connect to. |
+| `host` | The host. Default: `127.0.0.1` |
+| `port` | The TCP port. Default: `3306` |
+| `password` | The password. |
+| `user` | The username. |
