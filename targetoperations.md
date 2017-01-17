@@ -8,6 +8,7 @@ This page describes the supported operation types, which can be defined with `be
 
 * [open](#open-)
 * [script](#script-)
+* [sql](#sql-)
 * [wait](#wait-)
 * [webdeploy](#webdeploy-)
 
@@ -97,6 +98,59 @@ exports.execute = execute;
 #### args
 
 s. [DeployScriptOperationArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.deployscriptoperationarguments.html)
+
+### sql [[&uarr;](#table-of-contents)]
+
+Executes SQL scripts.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "sql",
+                        
+                        "engine": "mysql",
+                        "options": {
+                            "host": "mysql.example.com",
+                            "user": "dbUser",
+                            "password": "P@assword123!", 
+                            "database": "myDatabase"
+                        }
+
+                        "queries": [
+                            "TRUNCATE TABLE `logs`"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `engine` | The engine to use. Default: `mysql` |
+| `options` | The options for the connection. |
+| `queries` | One or more query to invoke. |
+
+#### options [[&uarr;](#sql-)]
+
+#### MySQL [[&uarr;](#options-)]
+
+| Name | Description |
+| ---- | --------- |
+| `database` | The database to connect to. |
+| `host` | The host. Default: `127.0.0.1` |
+| `port` | The TCP port. Default: `3306` |
+| `password` | The password. |
+| `user` | The username. |
 
 ### wait [[&uarr;](#table-of-contents)]
 
