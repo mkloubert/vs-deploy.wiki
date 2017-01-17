@@ -45,3 +45,14 @@ Executes SQL scripts.
 | `password` | The password. |
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. |
+
+### SQL (Microsoft SQL)
+
+| Name | Description |
+| ---- | --------- |
+| `database` | The database to connect to. |
+| `driver` | The driver to use (for more information s. [mssql](https://www.npmjs.com/package/mssql#general-same-for-all-drivers)). Default: `tedious` |
+| `host` | The host. Default: `127.0.0.1` |
+| `port` | The TCP port. Default: `1433` |
+| `password` | The password. |
+| `user` | The username. Default: `sa` |
