@@ -68,7 +68,7 @@ Add a `deploy` section:
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
-| `open` | A list of files to open on startup. s [[Open on startup|open_on_startup]] |
+| `open` | A list of files to open on startup. s. [[Open on startup|open_on_startup]] |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
