@@ -10,10 +10,16 @@ Defines one or more commands that should be available in VS Code.
         "commands": [
             {
                 "command": "mkloubert.mycommand",
+
                 "script": "./my-script.js",
                 "options": {
                     "MK": 23979,
                     "TM": "5979"
+                },
+
+                "button": {
+                    "text": "My command",
+                    "tooltip": "An optional button for the command"
                 }
             }
         ]
@@ -42,3 +48,7 @@ function execute(args) {
 }
 exports.execute = execute;
 ```
+
+## args
+
+s. [ScriptCommandExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.scriptcommandexecutorarguments.html)
