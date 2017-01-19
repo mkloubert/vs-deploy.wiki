@@ -60,7 +60,7 @@ Add a `deploy` section:
 | Name | Description |
 | ---- | --------- |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
-| `commands` | A list of one or more script based commands to register (s. [[Commands|commands]]).  |
+| `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands|commands]]).  |
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
