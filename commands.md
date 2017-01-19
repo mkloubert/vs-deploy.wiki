@@ -2,7 +2,7 @@
 
 # Commands
 
-Defines one or more command that should be available in VS Code.
+Defines one or more commands that should be available in VS Code.
 
 ```json
 {
