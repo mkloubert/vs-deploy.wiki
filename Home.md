@@ -74,6 +74,7 @@ Add a `deploy` section:
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `showDeployResultInStatusBar` | Show an item in the status bar after deployment or not. Default: `(false)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
+| `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 
@@ -118,7 +119,6 @@ Add the subsection `packages` and add one or more entry:
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `name` | The name of the package. |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
-| `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
