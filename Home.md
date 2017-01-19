@@ -118,6 +118,7 @@ Add the subsection `packages` and add one or more entry:
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `name` | The name of the package. |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
+| `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
