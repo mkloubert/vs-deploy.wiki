@@ -197,6 +197,11 @@ Executes a Visual Studio Code command.
 }
 ```
 
+| Name | Description |
+| ---- | --------- |
+| `arguments` | One or more optional argument for the execution. |
+| `command` | The ID of the command to execute. |
+
 ### wait [[&uarr;](#table-of-contents)]
 
 Waits a number of milliseconds, before the next operation is executed.
