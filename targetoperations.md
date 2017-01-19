@@ -9,6 +9,7 @@ This page describes the supported operation types, which can be defined with `be
 * [open](#open-)
 * [script](#script-)
 * [sql](#sql-)
+* [vscommand](#vscommand-)
 * [wait](#wait-)
 * [webdeploy](#webdeploy-)
 
@@ -171,6 +172,30 @@ Executes SQL scripts.
 | `port` | The TCP port. Default: `1433` |
 | `password` | The password. |
 | `user` | The username. Default: `sa` |
+
+### vscommand [[&uarr;](#table-of-contents)]
+
+Executes a Visual Studio Code command.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type":"vscommand",
+                        "command": "workbench.action.tasks.build"
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
 
 ### wait [[&uarr;](#table-of-contents)]
 
