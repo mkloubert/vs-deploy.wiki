@@ -146,7 +146,7 @@ function deployWorkspace(args) {
             // of 'args.files' property...
             for (var i = 0; i < args.files.length; i++) {
                 if (hasCancelled) {
-                    onCompleted(null, true);  // cancellation request
+                    onCompleted();  // cancellation request
                     return;
                 }
 
