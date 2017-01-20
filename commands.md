@@ -59,7 +59,7 @@ function execute(args) {
             // this property can be used to store
             // data for this command only
             // 
-            // this data will be available at the next execution
+            // this data will be available at the next execution(s)
             // while the current session
             args.commandState = 22121986;
 
@@ -67,7 +67,7 @@ function execute(args) {
             // data for this command and all the others commands
             // registrated by that extension
             // 
-            // this data will be available at the next execution
+            // this data will be available at the next execution(s)
             // while the current session
             // 
             // HINT: the 'globalState' itself cannot be changed, but its properties!
