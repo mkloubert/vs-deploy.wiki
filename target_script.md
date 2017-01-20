@@ -39,8 +39,9 @@ function deployFile(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err, canceled) {
-            args.canceled = canceled;
+        var hasCancelled = false;
+        var onCompleted = function(err) {
+            args.canceled = hasCancelled;
 
             if (err) {
                 reject(err);
@@ -51,8 +52,15 @@ function deployFile(args) {
             }
         };
 
-        if (args.context.isCancelling()) {
-            onCompleted(null, true);  // cancellation request
+        // [HINT for version 5.x+9
+        // this is the replacement for
+        // 'isCancelling()' method
+        me.context.on('deploy.cancel', function() {
+            hasCancelled = true;
+        });
+
+        if (hasCancelled) {
+            onCompleted();  // cancellation request
             return;
         }
 
@@ -89,8 +97,9 @@ function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err, canceled) {
-            args.canceled = canceled;
+        var hasCancelled = false;
+        var onCompleted = function(err, hasCancelled) {
+            args.canceled = hasCancelled;
 
             if (err) {
                 reject(err);
@@ -100,6 +109,13 @@ function deployWorkspace(args) {
                                 // back to the extension
             }
         };
+
+        // [HINT for version 5.x+9
+        // this is the replacement for
+        // 'isCancelling()' method
+        me.context.on('deploy.cancel', function() {
+            hasCancelled = true;
+        });
 
         // use this to tell the extension that
         // we begin to deploy a file
@@ -129,7 +145,7 @@ function deployWorkspace(args) {
             // iterate over the file list
             // of 'args.files' property...
             for (var i = 0; i < args.files.length; i++) {
-                if (args.context.isCancelling()) {
+                if (hasCancelled) {
                     onCompleted(null, true);  // cancellation request
                     return;
                 }
