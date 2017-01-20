@@ -37,6 +37,7 @@ Deploys to a SFTP server.
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `user` | Username. Default: `anonymous` |
+| `unix` | Settings for Linux/UNIX based targets. |
 
 ## Using key file
 
@@ -59,3 +60,12 @@ Deploys to a SFTP server.
     }
 }
 ```
+
+## unix
+
+Settings for Linux/UNIX based targets.
+
+| Name | Description |
+| ---- | --------- |
+| `convertCRLF` | Convert CR+LF to LF in text files or not. Default: `(false)` |
+| `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use. Default: `ascii` |
