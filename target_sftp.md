@@ -37,7 +37,7 @@ Deploys to a SFTP server.
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `user` | Username. Default: `anonymous` |
-| `unix` | Settings for Linux/UNIX based targets. |
+| `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
 
 ## Using key file
 
