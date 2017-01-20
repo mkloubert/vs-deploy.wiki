@@ -67,5 +67,5 @@ Settings for Linux/UNIX based targets.
 
 | Name | Description |
 | ---- | --------- |
-| `convertCRLF` | Convert CR+LF (`\r\n`) to LF (`\n`) in text files or not. Default: `(false)` |
+| `convertCRLF` | Convert CR+LF (`\r\n`) to LF (`\n`) in text files for target or not. Default: `(false)` |
 | `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use. Default: `ascii` |
