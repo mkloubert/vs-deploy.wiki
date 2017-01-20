@@ -55,7 +55,7 @@ function deployFile(args) {
         // [HINT for version 5.x+]
         // this is the replacement for
         // 'isCancelling()' method
-        me.context.once('deploy.cancel', function() {
+        args.context.once('deploy.cancel', function() {
             hasCancelled = true;
         });
 
@@ -113,7 +113,7 @@ function deployWorkspace(args) {
         // [HINT for version 5.x+]
         // this is the replacement for
         // 'isCancelling()' method
-        me.context.once('deploy.cancel', function() {
+        args.context.once('deploy.cancel', function() {
             hasCancelled = true;
         });
 
