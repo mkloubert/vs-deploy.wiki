@@ -27,7 +27,24 @@ Defines one or more commands that should be available in VS Code.
 }
 ```
 
-Example for `my-script.js`:
+| Name | Description |
+| ---- | --------- |
+| `button` | Settings for optional button in the status bar. |
+| `options` | Optional data for the execution. |
+| `script` | The path of the script that is executed when command is invoked. |
+
+### button
+
+| Name | Description |
+| ---- | --------- |
+| `color` | The custom (text) color for the button. Default `#ffffff` |
+| `isRight` | Set button on the right side or not. Default `(false)` |
+| `priority` | The custom priority. |
+| `show` | Show button on startup or not. Default `(true)` |
+| `text` | The caption for the button. |
+| `isRight` | The tooltip for the button. |
+
+## Example
 
 ```javascript
 function execute(args) {
@@ -49,6 +66,6 @@ function execute(args) {
 exports.execute = execute;
 ```
 
-## args
+### args
 
 s. [ScriptCommandExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.scriptcommandexecutorarguments.html)
