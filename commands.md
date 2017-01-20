@@ -56,6 +56,22 @@ function execute(args) {
             vscode.window.showInformationMessage('Hello, TM: ' + args.options.TM);
             vscode.window.showInformationMessage('Hello, MK: ' + args.options.MK);
 
+            // this property can be used to store
+            // data for this command only
+            // 
+            // this data will be available at the next execution
+            // while the current session
+            args.commandState = 22121986;
+
+            // this property can be used to store
+            // data for this command and all the others commands
+            // 
+            // this data will be available at the next execution
+            // while the current session
+            // 
+            // HINT: the 'globalState' itself cannot be changed, but its properties!
+            args.globalState.mycommand = 171081; 
+
             resolve();
         }
         catch (e) {
