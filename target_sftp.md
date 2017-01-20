@@ -68,4 +68,4 @@ Settings for Linux/UNIX based targets.
 | Name | Description |
 | ---- | --------- |
 | `convertCRLF` | Convert CR+LF (`\r\n`) to LF (`\n`) in text files for target or not. Default: `(false)` |
-| `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use. Default: `ascii` |
+| `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use (s. [Buffer.toString()](https://nodejs.org/api/buffer.html#buffer_buf_tostring_encoding_start_end) for more information). Default: `ascii` |
