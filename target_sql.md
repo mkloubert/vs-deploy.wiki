@@ -51,7 +51,7 @@ Executes SQL scripts.
 | `port` | The TCP port. Default: `3306` |
 | `password` | The password. |
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
-| `user` | The username. |
+| `user` | The username. Default: `root` |
 
 ### SQL (Microsoft SQL)
 
