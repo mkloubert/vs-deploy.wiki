@@ -42,7 +42,7 @@ Defines one or more commands that should be available in VS Code.
 | `priority` | The custom priority. |
 | `show` | Show button on startup or not. Default `(true)` |
 | `text` | The caption for the button. |
-| `isRight` | The tooltip for the button. |
+| `tooltip` | The tooltip for the button. |
 
 ## Example
 
