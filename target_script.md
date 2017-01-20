@@ -52,7 +52,7 @@ function deployFile(args) {
             }
         };
 
-        // [HINT for version 5.x+9
+        // [HINT for version 5.x+]
         // this is the replacement for
         // 'isCancelling()' method
         me.context.on('deploy.cancel', function() {
@@ -110,7 +110,7 @@ function deployWorkspace(args) {
             }
         };
 
-        // [HINT for version 5.x+9
+        // [HINT for version 5.x+]
         // this is the replacement for
         // 'isCancelling()' method
         me.context.on('deploy.cancel', function() {
