@@ -65,6 +65,7 @@ function execute(args) {
 
             // this property can be used to store
             // data for this command and all the others commands
+            // registrated by that extension
             // 
             // this data will be available at the next execution
             // while the current session
