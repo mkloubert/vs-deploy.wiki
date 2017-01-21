@@ -188,7 +188,7 @@ Executes SQL scripts.
 | Name | Description |
 | ---- | --------- |
 | `engine` | The [engine](#engine-) to use. Default: `mysql` |
-| `options` | The [options](#options--2) for the connection. |
+| `options` | The [options](#options--1) for the connection. |
 | `queries` | One or more query to invoke. |
 
 #### engine [[&uarr;](#sql-)]
@@ -200,7 +200,7 @@ Executes SQL scripts.
 
 #### options [[&uarr;](#sql-)]
 
-#### MySQL [[&uarr;](#options--2)]
+#### MySQL [[&uarr;](#options--1)]
 
 | Name | Description |
 | ---- | --------- |
@@ -211,7 +211,7 @@ Executes SQL scripts.
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. Default: `root` |
 
-#### SQL (Microsoft SQL) [[&uarr;](#options--2)]
+#### SQL (Microsoft SQL) [[&uarr;](#options--1)]
 
 | Name | Description |
 | ---- | --------- |
