@@ -53,12 +53,15 @@ Compiles files.
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
 
-#### options [[&uarr;](#sql-)]
+#### options [[&uarr;](#compile-)]
 
 | Name | Description |
 | ---- | --------- |
 | `exclude` | A list of files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | A list of files to compile (s. [node-glob](https://github.com/isaacs/node-glob)). |
+
+#### LESS [[&uarr;](#options--1)]
+
 
 ### open [[&uarr;](#table-of-contents)]
 
@@ -185,7 +188,7 @@ Executes SQL scripts.
 | Name | Description |
 | ---- | --------- |
 | `engine` | The [engine](#engine-) to use. Default: `mysql` |
-| `options` | The [options](#options-) for the connection. |
+| `options` | The [options](#options--2) for the connection. |
 | `queries` | One or more query to invoke. |
 
 #### engine [[&uarr;](#sql-)]
@@ -197,7 +200,7 @@ Executes SQL scripts.
 
 #### options [[&uarr;](#sql-)]
 
-#### MySQL [[&uarr;](#options-)]
+#### MySQL [[&uarr;](#options--2)]
 
 | Name | Description |
 | ---- | --------- |
@@ -208,7 +211,7 @@ Executes SQL scripts.
 | `rejectUnauthorized` | Reject untrusted SSL connections or not. |
 | `user` | The username. Default: `root` |
 
-#### SQL (Microsoft SQL) [[&uarr;](#options-)]
+#### SQL (Microsoft SQL) [[&uarr;](#options--2)]
 
 | Name | Description |
 | ---- | --------- |
