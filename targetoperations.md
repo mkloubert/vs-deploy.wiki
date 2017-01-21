@@ -76,7 +76,7 @@ Compiles files.
 | ---- | --------- |
 | `files` | Default: `/**/*.ts` |
 
-There still a lot of more options. Read [Using the Compiler API](https://github.com/Microsoft/TypeScript/wiki/Using-the-Compiler-API) to get more information.
+There also a lot of more options. Read [Using the Compiler API](https://github.com/Microsoft/TypeScript/wiki/Using-the-Compiler-API) to get more information.
 
 ### open [[&uarr;](#table-of-contents)]
 
