@@ -45,7 +45,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `compiler` | The compiler to use. |
-| `options` | [[Options](#options-)] for the compiler. |
+| `options` | [Options](#options-) for the compiler. |
 
 #### compiler [[&uarr;](#compile-)]
 
