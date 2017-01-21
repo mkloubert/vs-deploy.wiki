@@ -52,6 +52,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
+| `typescript` | [TypeScript](https://www.typescriptlang.org/) |
 
 #### options [[&uarr;](#compile-)]
 
@@ -68,6 +69,14 @@ Compiles files.
 | `extension` | The custom file extension for the output files to use. Default: `css` |
 | `files` | Default: `/**/*.less` |
 | `paths` | Search paths for @import directives. |
+
+##### TypeScript [[&uarr;](#options-)]
+
+| Name | Description |
+| ---- | --------- |
+| `files` | Default: `/**/*.ts` |
+
+There still a lot of more options. Read [Using the Compiler API](https://github.com/Microsoft/TypeScript/wiki/Using-the-Compiler-API) to get more information.
 
 ### open [[&uarr;](#table-of-contents)]
 
