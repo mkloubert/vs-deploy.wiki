@@ -45,7 +45,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `compiler` | The compiler to use. |
-| `options` | Options for the compiler. |
+| `options` | [[Options](#options-)] for the compiler. |
 
 #### compiler [[&uarr;](#compile-)]
 
@@ -60,8 +60,14 @@ Compiles files.
 | `exclude` | A list of files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | A list of files to compile (s. [node-glob](https://github.com/isaacs/node-glob)). |
 
-#### LESS [[&uarr;](#options--1)]
+##### LESS [[&uarr;](#options-)]
 
+| Name | Description |
+| ---- | --------- |
+| `compress` | Compress files or not. Default: `(false)` |
+| `extension` | The custom file extension for the output files to use. Default: `css` |
+| `files` | Default: `/**/*.less` |
+| `paths` | Search paths for @import directives. |
 
 ### open [[&uarr;](#table-of-contents)]
 
