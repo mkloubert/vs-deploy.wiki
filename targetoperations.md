@@ -6,12 +6,59 @@ This page describes the supported operation types, which can be defined with `be
 
 ## Table of contents
 
+* [compile](#compile-)
 * [open](#open-)
 * [script](#script-)
 * [sql](#sql-)
 * [vscommand](#vscommand-)
 * [wait](#wait-)
 * [webdeploy](#webdeploy-)
+
+### compile [[&uarr;](#table-of-contents)]
+
+Compiles files.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "test",
+                "name": "This is a test",
+
+                "beforeDeploy": [
+                    {
+                        "type": "compile",
+                        
+                        "compiler": "less",
+                        "options": {
+                            "files": [ "/styles/**/*.less" ]
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `compiler` | The compiler to use. |
+| `options` | Options for the compiler. |
+
+#### compiler [[&uarr;](#compile-)]
+
+| Name | Description |
+| ---- | --------- |
+| `less` | [LESS](http://lesscss.org/) |
+
+#### options [[&uarr;](#sql-)]
+
+| Name | Description |
+| ---- | --------- |
+| `exclude` | A list of files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
+| `files` | A list of files to compile (s. [node-glob](https://github.com/isaacs/node-glob)). |
 
 ### open [[&uarr;](#table-of-contents)]
 
@@ -187,7 +234,7 @@ Executes a Visual Studio Code command.
 
                 "beforeDeploy": [
                     {
-                        "type":"vscommand",
+                        "type": "vscommand",
                         "command": "workbench.action.tasks.build"
                     }
                 ]
