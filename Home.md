@@ -183,6 +183,15 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "user": "anonymous", "password": "",
                 "deployed": [
                     {
+                        "type": "sql",
+                        "engine": "mysql",
+
+                        "queries": [
+                            "TRUNCATE TABLE `debug`",
+                            "TRUNCATE TABLE `logs`"
+                        ]
+                    },
+                    {
                         "target": "https://github.com/mkloubert"
                     }
                 ]
