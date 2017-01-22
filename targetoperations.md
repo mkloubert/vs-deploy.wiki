@@ -8,7 +8,7 @@ This page describes the supported operation types, which can be defined with `be
 
 * [compile](#compile-)
 * [open](#open-)
-* [script](#script-)
+* [script](#script--1)
 * [sql](#sql-)
 * [vscommand](#vscommand-)
 * [wait](#wait-)
