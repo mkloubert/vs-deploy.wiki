@@ -52,6 +52,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
+| `script` | Script based compiler. |
 | `typescript` | [TypeScript](https://www.typescriptlang.org/) |
 
 #### options [[&uarr;](#compile-)]
@@ -69,6 +70,35 @@ Compiles files.
 | `extension` | The custom file extension for the output files to use. Default: `css` |
 | `files` | Default: `/**/*.less` |
 | `paths` | Search paths for @import directives. |
+
+##### Script [[&uarr;](#options-)]
+
+| Name | Description |
+| ---- | --------- |
+| `data` | Additional data for the compilation. |
+| `script` | The path to the script to execute. Default: `./compile.js` |
+
+Example for a compiler script:
+
+```javascript
+function compile(args) {
+    return new Promise(function(resolve, reject) {
+        try {
+            // do the MAGIC here
+
+            // if errors where occurred, fill
+            // the args.result.errors array with the
+            // error data
+
+            resolve();  // tell, that we haved finished
+        }
+        catch (e) {
+            reject(e);  // unhandled error
+        }
+    });
+}
+exports.compile = compile;
+```
 
 ##### TypeScript [[&uarr;](#options-)]
 
