@@ -100,6 +100,8 @@ function compile(args) {
 exports.compile = compile;
 ```
 
+The `args` parameter uses the [ScriptCompilerArguments](https://mkloubert.github.io/vs-deploy/interfaces/_compilers_.scriptcompilerarguments.html) interface.
+
 ##### TypeScript [[&uarr;](#options-)]
 
 | Name | Description |
