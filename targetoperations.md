@@ -52,7 +52,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
-| `script` | Script based compiler. |
+| `script` | [Script](#script) based compiler. |
 | `typescript` | [TypeScript](https://www.typescriptlang.org/) |
 
 #### options [[&uarr;](#compile-)]
@@ -78,7 +78,7 @@ Compiles files.
 | `data` | Additional data for the compilation. |
 | `script` | The path to the script to execute. Default: `./compile.js` |
 
-Example for a compiler script:
+Example of a compiler script:
 
 ```javascript
 function compile(args) {
