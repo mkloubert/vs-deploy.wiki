@@ -52,7 +52,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
-| `script` | [Script](#script) based compiler. |
+| `script` | [Script](#script-) based compiler. |
 | `typescript` | [TypeScript](https://www.typescriptlang.org/) |
 
 #### options [[&uarr;](#compile-)]
