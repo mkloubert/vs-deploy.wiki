@@ -39,10 +39,7 @@ function deployFile(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var hasCancelled = false;
         var onCompleted = function(err) {
-            args.canceled = hasCancelled;
-
             if (err) {
                 reject(err);
             }
@@ -52,14 +49,11 @@ function deployFile(args) {
             }
         };
 
-        // [HINT for version 5.x+]
-        // this is the replacement for
-        // 'isCancelling()' method
         args.context.once('deploy.cancel', function() {
-            hasCancelled = true;
+            args.canceled = true;
         });
 
-        if (hasCancelled) {
+        if (args.content.isCancelling()) {
             onCompleted();  // cancellation request
             return;
         }
