@@ -91,7 +91,7 @@ function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var onCompleted = function(err, hasCancelled) {
+        var onCompleted = function(err) {
             if (err) {
                 reject(err);
             }
