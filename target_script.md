@@ -91,10 +91,7 @@ function deployWorkspace(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
-        var hasCancelled = false;
         var onCompleted = function(err, hasCancelled) {
-            args.canceled = hasCancelled;
-
             if (err) {
                 reject(err);
             }
@@ -104,11 +101,8 @@ function deployWorkspace(args) {
             }
         };
 
-        // [HINT for version 5.x+]
-        // this is the replacement for
-        // 'isCancelling()' method
         args.context.once('deploy.cancel', function() {
-            hasCancelled = true;
+            args.canceled = true;
         });
 
         // use this to tell the extension that
@@ -139,7 +133,7 @@ function deployWorkspace(args) {
             // iterate over the file list
             // of 'args.files' property...
             for (var i = 0; i < args.files.length; i++) {
-                if (hasCancelled) {
+                if (args.canceled) {
                     onCompleted();  // cancellation request
                     return;
                 }
