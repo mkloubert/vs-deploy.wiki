@@ -53,7 +53,7 @@ function deployFile(args) {
             args.canceled = true;
         });
 
-        if (args.content.isCancelling()) {
+        if (args.context.isCancelling()) {
             onCompleted();  // cancellation request
             return;
         }
