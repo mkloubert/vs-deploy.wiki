@@ -75,6 +75,7 @@ Add a `deploy` section:
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `showDeployResultInStatusBar` | Show an item in the status bar after deployment or not. Default: `(false)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
+| `showWarningsForNonExistingTargets` | Indicates if a warning popup / notification should be displayed if targets do not exist. Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
