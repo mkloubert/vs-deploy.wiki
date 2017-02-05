@@ -54,6 +54,7 @@ Compiles files.
 | `less` | [LESS](http://lesscss.org/) |
 | `script` | [Script](#script-) based compiler. |
 | `typescript` | [TypeScript](https://www.typescriptlang.org/) |
+| `uglifyjs` | [UglifyJS](https://www.npmjs.com/package/uglify-js) |
 
 #### options [[&uarr;](#compile-)]
 
@@ -109,6 +110,15 @@ The `args` parameter uses the [ScriptCompilerArguments](https://mkloubert.github
 | `files` | Default: `/**/*.ts` |
 
 There also a lot of more options. Read [Using the Compiler API](https://github.com/Microsoft/TypeScript/wiki/Using-the-Compiler-API) to get more information.
+
+##### UglifyJS [[&uarr;](#options-)]
+
+| Name | Description |
+| ---- | --------- |
+| `extension` | Default: `min.js` |
+| `files` | Default: `/**/*.js` |
+
+There also a lot of more options. Read [API Reference](https://github.com/mishoo/UglifyJS2#api-reference) to get more information.
 
 ### open [[&uarr;](#table-of-contents)]
 
