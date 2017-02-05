@@ -115,7 +115,8 @@ There also a lot of more options. Read [Using the Compiler API](https://github.c
 
 | Name | Description |
 | ---- | --------- |
-| `extension` | Default: `min.js` |
+| `deleteSources` | Delete source files or not. Default: `(false)` |
+| `extension` | Custom extension for the output files. Default: `min.js` |
 | `files` | Default: `/**/*.js` |
 
 There also a lot of more options. Read [API Reference](https://github.com/mishoo/UglifyJS2#api-reference) to get more information.
