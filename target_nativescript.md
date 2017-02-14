@@ -4,6 +4,13 @@
 
 Deploys a [NativeScript](https://www.nativescript.org/) app.
 
+The following steps are done while a deployment:
+
+1. Cleanup (remove platform and readd it, by executing `tns platform remove/add`)
+2. Build (`tns build`)
+3. Deploy (`tns deploy`)
+4. Run (`tns run`)
+
 ```json
 {
     "deploy": {
