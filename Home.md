@@ -119,6 +119,7 @@ Add the subsection `packages` and add one or more entry:
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
+| `isHidden` | Hide package in GUI or not. Default: `(false)` |
 | `name` | The name of the package. |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
@@ -314,6 +315,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `description` | The description of the target. |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
+| `isHidden` | Hide target in GUI or not. Default: `(false)` |
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
