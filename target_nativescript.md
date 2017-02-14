@@ -43,6 +43,8 @@ The following steps are done while a deployment:
 | `deploy` | Run `tns deploy` or not. Default: `(false)` |
 | `deployArgs` | One or more additional argument for `tns deploy`. |
 | `platform` | The target platform. |
+| `release` | Deploy app in release mode or not. Default: `(false)` |
 | `run` | Run `tns run` or not. Default: `(false)` |
 | `runArgs` | One or more additional argument for `tns run`. |
 | `tns` | The custom path to `tns`. Default: `tns` |
+| `uglify` | A list of one or more [glob patterns](https://github.com/isaacs/node-glob) patterns, that define the files to uglify or `(true)` to uglify all files. Default: `(false)` |
