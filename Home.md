@@ -140,6 +140,7 @@ The extension supports the following target types:
 * [[Local or shared network folders inside a LAN|target_local]]
 * [[Mail (SMTP)|target_mail]]
 * [[Remote machines like other VS Code instances|target_remote]]
+* [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api)
 * [[SFTP|target_sftp]]
 * [[SQL|target_sql]]
 * [[ZIP files|target_zip]]
@@ -292,6 +293,14 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
                 "description": "Deploy to my DropBox folder",
 
                 "token": "<ACCESS-TOKEN>"
+            },
+            {
+                "type": "api",
+                "name": "My REST API",
+                "description": "Deploys to a vs-rest-api",
+
+                "host": "vscode.example.com",
+                "user": "rgrimes", "password": "lori"
             }
         ]
     }
