@@ -19,7 +19,7 @@ Deploys a [NativeScript](https://www.nativescript.org/) app.
             {
                 "type": "nativescript",
                 "name": "My Android device",
-                "description": "Deploys an Android device"
+                "description": "Deploys an Android device",
                 
                 "platform": "android"
             }
