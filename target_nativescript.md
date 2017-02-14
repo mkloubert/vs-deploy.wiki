@@ -26,7 +26,7 @@ The following steps are done while a deployment:
             {
                 "type": "nativescript",
                 "name": "My Android device",
-                "description": "Deploys an Android device",
+                "description": "Deploys to an Android device",
                 
                 "platform": "android"
             }
