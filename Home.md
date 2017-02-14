@@ -141,6 +141,7 @@ The extension supports the following target types:
 * [[HTTP(s)|target_http]]
 * [[Local or shared network folders inside a LAN|target_local]]
 * [[Mail (SMTP)|target_mail]]
+* [[NativeScript apps|target_nativescript]]
 * [[Remote machines like other VS Code instances|target_remote]]
 * [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api)
 * [[SFTP|target_sftp]]
