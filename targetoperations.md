@@ -52,6 +52,7 @@ Compiles files.
 | Name | Description |
 | ---- | --------- |
 | `less` | [LESS](http://lesscss.org/) |
+| `pug` | [Pug](https://pugjs.org/) |
 | `script` | [Script](#script-) based compiler. |
 | `typescript` | [TypeScript](https://www.typescriptlang.org/) |
 | `uglifyjs` | [UglifyJS](https://www.npmjs.com/package/uglify-js) |
@@ -71,6 +72,13 @@ Compiles files.
 | `extension` | The custom file extension for the output files to use. Default: `css` |
 | `files` | Default: `/**/*.less` |
 | `paths` | Search paths for @import directives. |
+
+##### Pug [[&uarr;](#options-)]
+
+| `compileDebug` | When `(false)` no debug instrumentation is compiled. Default: `(false)` |
+| `extension` | The custom file extension for the output files to use. Default: `html` |
+| `files` | Default: `/**/*.pug` |
+| `pretty` | Add pretty-indentation whitespace to output. Default: `(false)` |
 
 ##### Script [[&uarr;](#options-)]
 
