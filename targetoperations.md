@@ -75,6 +75,8 @@ Compiles files.
 
 ##### Pug [[&uarr;](#options-)]
 
+| Name | Description |
+| ---- | --------- |
 | `compileDebug` | When `(false)` no debug instrumentation is compiled. Default: `(false)` |
 | `extension` | The custom file extension for the output files to use. Default: `html` |
 | `files` | Default: `/**/*.pug` |
