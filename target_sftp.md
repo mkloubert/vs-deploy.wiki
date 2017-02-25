@@ -28,6 +28,8 @@ Deploys to a SFTP server.
 
 | Name | Description |
 | ---- | --------- |
+| `agent` | Name or path to ssh-agent for ssh-agent-based user authentication. |
+| `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. 'agent' property must also be set to use this feature. Default: `(false)` |
 | `dir` | The remote directory on the server. Default: `/` |
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
