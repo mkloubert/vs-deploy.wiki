@@ -38,6 +38,7 @@ Deploys to a SFTP server.
 | `port` | The TCP port of the server. Default: `22` |
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
+| `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
 | `user` | Username. Default: `anonymous` |
 | `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
 
