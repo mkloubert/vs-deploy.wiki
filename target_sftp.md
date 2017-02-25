@@ -28,7 +28,7 @@ Deploys to a SFTP server.
 
 | Name | Description |
 | ---- | --------- |
-| `agent` | Name or path to ssh-agent for ssh-agent-based user authentication. |
+| `agent` | Name or path to ssh-agent for ssh-agent-based user authentication. s. [ssh2 module](https://github.com/mscdex/ssh2#client-methods) |
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
 | `dir` | The remote directory on the server. Default: `/` |
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
