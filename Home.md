@@ -175,7 +175,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
-                "user": "tester", "password": "password",
+                "user": "tester", "password": "password"
             },
             {
                 "type": "ftp",
