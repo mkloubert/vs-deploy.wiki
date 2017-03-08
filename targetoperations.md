@@ -46,7 +46,7 @@ Compiles files.
 | ---- | --------- |
 | `compiler` | The compiler to use. |
 | `options` | [Options](#options-) for the compiler. |
-| `useFilesOfDeployment` | Use files that will be deployed / have been deployed as source or not. |
+| `useFilesOfDeployment` | Use files that will be deployed / have been deployed as source or not. Default: `(false)` |
 
 #### compiler [[&uarr;](#compile-)]
 
