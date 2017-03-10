@@ -147,7 +147,7 @@ The extension supports the following target types:
 | [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | :heavy_check_mark: |
 | [[SFTP|target_sftp]] | :heavy_check_mark: |
 | [[SQL|target_sql]] | |
-| [[ZIP files|target_zip]] | |
+| [[ZIP files|target_zip]] | :heavy_check_mark: |
 
 There also some special target types you can use:
 
