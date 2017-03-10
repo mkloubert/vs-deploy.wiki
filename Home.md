@@ -138,7 +138,7 @@ The extension supports the following target types:
 | [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | |
 | [[Azure blob storages|target_azureblob]] | X |
 | [[DropBox|target_dropbox]] | X |
-| [[External Node.js based scripts|target_script]] | |
+| [[External Node.js based scripts|target_script]] | X |
 | [[FTP|target_ftp]] | X |
 | [[HTTP(s)|target_http]] | |
 | [[Local or shared network folders inside a LAN|target_local]] | X |
