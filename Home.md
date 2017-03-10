@@ -136,7 +136,7 @@ The extension supports the following target types:
 | ---- |:--:|
 | [[Amazon AWS S3 buckets|target_s3bucket]] | X |
 | [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | |
-| [[Azure blob storages|target_azureblob]] | |
+| [[Azure blob storages|target_azureblob]] | X |
 | [[DropBox|target_dropbox]] | X |
 | [[External Node.js based scripts|target_script]] | |
 | [[FTP|target_ftp]] | X |
