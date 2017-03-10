@@ -134,7 +134,7 @@ The extension supports the following target types:
 
 | Type | Can pull / download files from target? |
 | ---- |:--:|
-| [[Amazon AWS S3 buckets|target_s3bucket]] | |
+| [[Amazon AWS S3 buckets|target_s3bucket]] | X |
 | [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | |
 | [[Azure blob storages|target_azureblob]] | |
 | [[DropBox|target_dropbox]] | X |
