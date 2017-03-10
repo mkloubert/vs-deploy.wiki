@@ -134,18 +134,18 @@ The extension supports the following target types:
 
 | Type | Can pull / download files from target? |
 | ---- |:--:|
-| [[Amazon AWS S3 buckets|target_s3bucket]] | X |
+| [[Amazon AWS S3 buckets|target_s3bucket]] | :heavy_check_mark: |
 | [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | |
-| [[Azure blob storages|target_azureblob]] | X |
-| [[DropBox|target_dropbox]] | X |
-| [[External Node.js based scripts|target_script]] | X |
-| [[FTP|target_ftp]] | X |
+| [[Azure blob storages|target_azureblob]] | :heavy_check_mark: |
+| [[DropBox|target_dropbox]] | :heavy_check_mark: |
+| [[External Node.js based scripts|target_script]] | :heavy_check_mark: |
+| [[FTP|target_ftp]] | :heavy_check_mark: |
 | [[HTTP(s)|target_http]] | |
-| [[Local or shared network folders inside a LAN|target_local]] | X |
+| [[Local or shared network folders inside a LAN|target_local]] | :heavy_check_mark: |
 | [[Mail (SMTP)|target_mail]] | |
 | [[Remote machines like other VS Code instances|target_remote]] | |
-| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | X |
-| [[SFTP|target_sftp]] | X |
+| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | :heavy_check_mark: |
+| [[SFTP|target_sftp]] | :heavy_check_mark: |
 | [[SQL|target_sql]] | |
 | [[ZIP files|target_zip]] | |
 
