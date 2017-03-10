@@ -144,7 +144,7 @@ The extension supports the following target types:
 | [[Local or shared network folders inside a LAN|target_local]] | X |
 | [[Mail (SMTP)|target_mail]] | |
 | [[Remote machines like other VS Code instances|target_remote]] | |
-| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | |
+| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | X |
 | [[SFTP|target_sftp]] | X |
 | [[SQL|target_sql]] | |
 | [[ZIP files|target_zip]] | |
