@@ -133,21 +133,21 @@ A target describes where a file or package should be transfered to.
 The extension supports the following target types:
 
 | Type | Can pull / download files? |
-| ---- | --------- |
-| [[Amazon AWS S3 buckets|target_s3bucket]] | No |
-| [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | No |
-| [[Azure blob storages|target_azureblob]] | No |
-| [[DropBox|target_dropbox]] | No |
-| [[External Node.js based scripts|target_script]] | No |
-| [[FTP|target_ftp]] | Yes |
-| [[HTTP(s)|target_http]] | No |
-| [[Local or shared network folders inside a LAN|target_local]] | Yes |
-| [[Mail (SMTP)|target_mail]] | No |
-| [[Remote machines like other VS Code instances|target_remote]] | No |
-| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | No |
-| [[SFTP|target_sftp]] | Yes |
-| [[SQL|target_sql]] | No |
-| [[ZIP files|target_zip]] | No |
+| ---- |:--:|
+| [[Amazon AWS S3 buckets|target_s3bucket]] | |
+| [[Apps / executables / scripts (bash, batch, e.g.)|target_app]] | |
+| [[Azure blob storages|target_azureblob]] | |
+| [[DropBox|target_dropbox]] | |
+| [[External Node.js based scripts|target_script]] | |
+| [[FTP|target_ftp]] | X |
+| [[HTTP(s)|target_http]] | |
+| [[Local or shared network folders inside a LAN|target_local]] | X |
+| [[Mail (SMTP)|target_mail]] | |
+| [[Remote machines like other VS Code instances|target_remote]] | |
+| [[REST APIs|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | |
+| [[SFTP|target_sftp]] | X |
+| [[SQL|target_sql]] | |
+| [[ZIP files|target_zip]] | |
 
 There also some special target types you can use:
 
