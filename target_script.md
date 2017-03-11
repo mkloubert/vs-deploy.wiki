@@ -35,7 +35,7 @@ A script file has the following skeleton (s. [ScriptModule](https://mkloubert.gi
 
 ```javascript
 // this function is REQUIRED
-function deployFile(args) {
+exports.deployFile = function(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
@@ -81,13 +81,12 @@ function deployFile(args) {
         }
     });
 }
-exports.deployFile = deployFile;
 
 // this function is OPTIONAL
 //
 // by default the 'deployFile' is called for
 // each file that is submitted to this function
-function deployWorkspace(args) {
+exports.deployWorkspace = function(args) {
     return new Promise(function(resolve, reject) {
         // tell extension that whole operation
         // has been completed
@@ -159,15 +158,36 @@ function deployWorkspace(args) {
         }
     });
 }
-exports.deployWorkspace = deployWorkspace;
+
+// [OPTIONAL]
+// this is for the logic of
+// PULLING A FILE
+// 
+// if not defined: deployFile() is used
+exports.pullFile = function(args) {
+    return new Promise(function(resolve, reject) {
+        // your code
+    });
+}
+
+// [OPTIONAL]
+// this is for the logic of
+// PULLING FILES OF A PACKAGE
+// 
+// if not defined: deployWorkspace() is used
+exports.pullWorkspace = function(args) {
+    return new Promise(function(resolve, reject) {
+        // your code
+    });
+}
 ```
 
 ### args parameters
 
-#### deployFile()
+#### deployFile(), pullFile()
 
 s. [DeployFileArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.deployfilearguments.html)
 
-#### deployWorkspace()
+#### deployWorkspace(), pullWorkspace()
 
 s. [DeployWorkspaceArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_script_.deployworkspacearguments.html)
