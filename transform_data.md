@@ -7,7 +7,7 @@ This is useful if you want to encrypt the data before it is send to a destinatio
 To do this, you have to create a JavaScript file that has the following skeleton:
 
 ```javascript
-// this function is used to RESTORED transformed
+// this function is used to RESTORE transformed
 // data back into its origin format
 // 
 // if not defined, the 'transformData()' function is used
