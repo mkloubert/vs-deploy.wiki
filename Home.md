@@ -316,6 +316,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations|targetoperations]] |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations|targetoperations]] |
 | `description` | The description of the target. |
+| `diffBeforeDeploy` | Start a diff before deploy file(s) or not. Default: `(false)` |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
