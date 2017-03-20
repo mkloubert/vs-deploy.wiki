@@ -409,6 +409,7 @@ This example represents the following execution from command line:
 | `replace` | Specifies items to replace during a synchronization operation. More than one `replace` argument can appear on the same command line. |
 | `retryAttempts` | Specifies the number of times the provider will retry after a failure. |
 | `retryInterval` | Specifies, in milliseconds, the interval between provider retry attempts. |
+| `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
 | `setParam` | Specifies values during a sync operation for the parameters that you specify. |
 | `setParamFile` | Applies parameter settings from an XML "answer" file during a sync operation. |
 | `showSecure` | When specified, displays encrypted configuration properties (such as passwords) in clear text when the output format is XML. Default: `(false)` |
