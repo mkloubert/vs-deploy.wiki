@@ -26,6 +26,8 @@ Deploys to a container of an Azure blob storage.
 | ---- | --------- |
 | `accessKey` | The access key from the [Azure portal](https://portal.azure.com). |
 | `account` | The name of the storage account. |
+| `contentType` | Defines the content type for all files explicit. |
+| `detectMime` | Detect MIME type or not. Default: `(true)` |
 | `dir` | The directory inside the container where to deploy to. Default: `/` |
 | `container` | The name of the container to deploy to. |
 | `host` | The optional custom hostname to use. |
