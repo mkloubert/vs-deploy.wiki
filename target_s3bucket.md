@@ -27,6 +27,7 @@ But you also have the chance to define a [custom credential provider](#credentia
 | ---- | --------- |
 | `acl` | The ACL for the files in bucket. Default: `public-read` |
 | `bucket` | The name of the bucket to deploy to. |
+| `contentType` | Defines the content type for all files explicit. |
 | `credentials` | The credentials to use. |
 | `detectMime` | Detect the MIME type for a file automatically or not. Default: `(true)` |
 | `dir` | The directory inside the bucket where to deploy to. Default: `/` |
