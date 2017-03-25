@@ -104,7 +104,7 @@ A value that accesses an environment variable.
         "values": [
             {
                 "name": "USERPROFILE",
-                "alias": "outputDir",
+                "alias": "myHomeDir",
                 "type": "env"
             }
         ],
@@ -114,7 +114,7 @@ A value that accesses an environment variable.
                 "name": "My local target",
                 "type": "local",
 
-                "dir": "${outputDir}/myOutputDir"
+                "dir": "${myHomeDir}/myOutputDir"
             }
         ]
     }
