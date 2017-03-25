@@ -122,6 +122,7 @@ Add the subsection `packages` and add one or more entry:
 | `isHidden` | Hide package in GUI or not. Default: `(false)` |
 | `name` | The name of the package. |
 | `noNodeModules` | Exclude `node_modules` directory by default or not. Default: `(false)` |
+| `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
@@ -322,6 +323,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
 | `mappings` | The optional list of one or more folder mappings. |
 | `name` | The name of the target. |
+| `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
 | `sortOrder` | An optional number or object to sort the target elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `type` | The type. |
