@@ -98,7 +98,7 @@ A static value.
         "values": [
             {
                 "name": "outputDir",
-                "code": "C:/Users/mkloubert/myOutputDir"
+                "value": "C:/Users/mkloubert/myOutputDir"
             }
         ],
 
