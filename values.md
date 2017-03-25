@@ -52,6 +52,7 @@ The extension provides the following pre-defined values:
 
 * [code](#code-)
 * [env](#env-)
+* [file](#file-)
 * [static](#static-)
 
 ### code [[&uarr;](#table-of-contents)]
@@ -125,6 +126,40 @@ A value that accesses an environment variable.
 | ---- | --------- |
 | `alias` | An optional, custom alias for the value name. If not define: `name` is used. |
 | `name` | The name of the environment variable. |
+
+### file [[&uarr;](#table-of-contents)]
+
+A value from a file.
+
+```json
+{
+    "deploy": {
+        "values": [
+            {
+                "name": "outputDir",
+                "type": "file",
+
+                "file": "${homeDir}/outdir.txt"
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My local target",
+                "type": "local",
+
+                "dir": "${outputDir}"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `asBinary` | Returns a s binary / buffer or not. Default: `(false)` |
+| `encoding` | The text encoding to use. Default: `utf8` |
+| `file` | The path to the file to load. |
 
 ### static [[&uarr;](#table-of-contents)]
 
