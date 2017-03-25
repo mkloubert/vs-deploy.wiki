@@ -109,7 +109,7 @@ A value that accesses an environment variable.
                 "name": "My local target",
                 "type": "local",
 
-                "dir": "${outputDir}"
+                "dir": "${outputDir}/myOutputDir"
             }
         ]
     }
