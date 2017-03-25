@@ -6,31 +6,8 @@ Defines one or more values that can be accessed via placeholders, e.g.
 
 ## Table of contents
 
-* [code](#compile-)
-* [static](#open-)
-
-```json
-{
-    "deploy": {
-        "values": [
-            {
-                "name": "outputDir",
-                "type": "code",
-                "code": "require('os').homedir() + '/' + 'myOutputDir'"
-            }
-        ],
-
-        "targets": [
-            {
-                "name": "My local target",
-                "type": "local",
-
-                "dir": "${outputDir}"
-            }
-        ]
-    }
-}
-```
+* [code](#code-)
+* [static](#static-)
 
 ### code [[&uarr;](#table-of-contents)]
 
