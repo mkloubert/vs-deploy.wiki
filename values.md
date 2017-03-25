@@ -4,6 +4,35 @@
 
 Defines one or more values that can be accessed via placeholders, e.g.
 
+```json
+{
+    "deploy": {
+        "values": [
+            {
+                "name": "outputDir",
+                "type": "code",
+                "code": "require('os').homedir() + '/' + 'myOutputDir'"
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My local target",
+                "type": "local",
+
+                "dir": "${outputDir}"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `description` | An optional description for the value. |
+| `name` | The name of the value. |
+| `type` | The type. Default: `static` |
+
 ## Table of contents
 
 * [code](#code-)
