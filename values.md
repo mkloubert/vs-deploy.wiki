@@ -98,7 +98,24 @@ A static value.
         "values": [
             {
                 "name": "outputDir",
-                "value": "C:/Users/mkloubert/myOutputDir"
+                "description": "Output directory for Microsoft Windows",
+
+                "value": "C:/Users/mkloubert/myOutputDir",
+                "platforms": "win32"
+            },
+            {
+                "name": "outputDir",
+                "description": "Output directory for MacOS",
+
+                "value": "/Applications/MyWebServer/etc/apps/MyApp",
+                "platforms": "darwin"
+            },
+            {
+                "name": "outputDir",
+                "description": "Output directory for Linux",
+
+                "value": "/home/mkloubert/myOutputDir",
+                "platforms": "linux"
             }
         ],
 
