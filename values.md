@@ -30,7 +30,9 @@ Defines one or more values that can be accessed via placeholders, e.g.
 | Name | Description |
 | ---- | --------- |
 | `description` | An optional description for the value. |
+| `isFor` | A list of one or more (host)names that value is for. |
 | `name` | The name of the value. |
+| `platforms` | One or more platform the value is for. |
 | `type` | The type. Default: `static` |
 
 ## Table of contents
