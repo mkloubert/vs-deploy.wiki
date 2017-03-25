@@ -46,6 +46,7 @@ The extension provides the following pre-defined values:
 ## Table of contents
 
 * [code](#code-)
+* [env](#env-)
 * [static](#static-)
 
 ### code [[&uarr;](#table-of-contents)]
@@ -87,6 +88,38 @@ Inside the code, you can access the following variables:
 | `$homeDir` | The home directory of the current user. |
 | `$me` | The value object. |
 | `$workspaceRoot` | The root directory of the workspace. |
+
+### static [[&uarr;](#table-of-contents)]
+
+A static value.
+
+```json
+{
+    "deploy": {
+        "values": [
+            {
+                "name": "USERPROFILE",
+                "alias": "outputDir",
+                "type": "env"
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My local target",
+                "type": "local",
+
+                "dir": "${outputDir}"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `alias` | An optional, custom alias for the value name. If not define: `name` is used. |
+| `name` | The name of the environment variable. |
 
 ### static [[&uarr;](#table-of-contents)]
 
