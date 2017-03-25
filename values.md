@@ -32,7 +32,7 @@ Defines one or more values that can be accessed via placeholders, e.g.
 | `description` | An optional description for the value. |
 | `isFor` | A list of one or more (host)names that value is for. |
 | `name` | The name of the value. |
-| `platforms` | One or more platform the value is for. |
+| `platforms` | One or more platform names the value is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `type` | The type. Default: `static` |
 
 The extension provides the following pre-defined values:
