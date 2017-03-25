@@ -79,6 +79,7 @@ Add a `deploy` section:
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
+| `values` | Defines one or more values that can be accessed via placeholders, e.g. s. [[Values|values]]) |
 
 ### Packages [[&uarr;](#settings--)]
 
