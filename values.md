@@ -184,7 +184,7 @@ A static value.
                 "description": "Output directory for MacOS",
 
                 "value": "/Applications/MyWebServer/etc/apps/MyApp",
-                "platforms": "darwin"
+                "platforms": [ "darwin" ]
             },
             {
                 "name": "outputDir",
