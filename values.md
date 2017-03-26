@@ -6,6 +6,8 @@ Defines one or more values that can be accessed via placeholders in things like
 
 * [app](https://github.com/mkloubert/vs-deploy/wiki/target_app) targets
 * [local](https://github.com/mkloubert/vs-deploy/wiki/target_local) targets
+* [pipline](https://github.com/mkloubert/vs-deploy/wiki/target_pipeline) targets
+* [script](https://github.com/mkloubert/vs-deploy/wiki/target_script) targets
 * [deploy operations](https://github.com/mkloubert/vs-deploy/wiki/targetoperations#open-)
 * [zip](https://github.com/mkloubert/vs-deploy/wiki/target_zip) targets
 
