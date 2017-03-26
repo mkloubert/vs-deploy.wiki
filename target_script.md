@@ -27,7 +27,9 @@ Deploys via a JS script.
 | Name | Description |
 | ---- | --------- |
 | `options` | Optional value for the execution. |
-| `script` | The script file to exeute. Default: `./deploy.js` |
+| `script`<sup>*</sup> | The script file to exeute. Default: `./deploy.js` |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## Implement own scripts
 
