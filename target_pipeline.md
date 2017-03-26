@@ -39,8 +39,10 @@ With a "pipe" script, you can encrypt them into a temporary directory and return
 | Name | Description |
 | ---- | --------- |
 | `options` | Optional value for the execution. |
-| `script` | The script file to exeute. Default: `./pipeline.js` |
+| `script`<sup>*</sup> | The script file to exeute. Default: `./pipeline.js` |
 | `target` | The name of the target that should be process the "piped" / new files. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## Implement a pipe
 
