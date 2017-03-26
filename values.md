@@ -97,7 +97,7 @@ Inside the code, you can access the following variables:
 | `$cwd` | The current directory of the process. |
 | `$homeDir` | The home directory of the current user. |
 | `$me` | The value object. |
-| `$others` | The object with the other defined values. |
+| `$others` | The object that can access the other values via properties with the same name(s). |
 | `$workspaceRoot` | The root directory of the workspace. |
 
 ### env [[&uarr;](#table-of-contents)]
