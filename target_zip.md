@@ -25,6 +25,8 @@ Deploys to a ZIP file.
 
 | Name | Description |
 | ---- | --------- |
-| `fileName` | The custom filename to use. Otherwise an automatic filename is generated. |
+| `fileName`<sup>*</sup> | The custom filename to use. Otherwise an automatic filename is generated. |
 | `open` | Open file after is been created or not. Default: `(true)` |
-| `target` | The target directory of the new ZIP file. Default: `./` |
+| `target`<sup>*</sup> | The target directory of the new ZIP file. Default: `./` |
+
+<sup>* supports [[placeholders|values]]</sup>
