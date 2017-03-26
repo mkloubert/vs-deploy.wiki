@@ -23,9 +23,11 @@ Deploys to an app, like a script or executable, on the local machine.
 
 | Name | Description |
 | ---- | --------- |
-| `app` | The path to the app. |
+| `app`<sup>*</sup> | The path to the app. |
 | `arguments` | One or more arguments for the execution which are added BEFORE the list of files are submitted to the app. |
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
 | `separator` | The separator for the file list. Default: ` ` |
 | `submitFileList` | Indicates if file list should be submitted to the app as arguments or not. Default: `(true)` |
 | `wait` | Wait for app has been executed or not. Default: `(false)` |
+
+<sup>* supports [[placeholders|values]]</sup>
