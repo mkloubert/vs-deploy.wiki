@@ -32,18 +32,22 @@ Defines one or more commands that should be available in VS Code.
 | `button` | Settings for optional button in the status bar. |
 | `command` | The ID of the command. |
 | `options` | Optional data for the execution. |
-| `script` | The path of the script that is executed when command is invoked. |
+| `script`<sup>*</sup> | The path of the script that is executed when command is invoked. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### button
 
 | Name | Description |
 | ---- | --------- |
-| `color` | The custom (text) color for the button. Default `#ffffff` |
+| `color`<sup>*</sup> | The custom (text) color for the button. Default `#ffffff` |
 | `isRight` | Set button on the right side or not. Default `(false)` |
 | `priority` | The custom priority. |
 | `show` | Show button on startup or not. Default `(true)` |
-| `text` | The caption for the button. |
-| `tooltip` | The tooltip for the button. |
+| `text`<sup>*</sup> | The caption for the button. |
+| `tooltip`<sup>*</sup> | The tooltip for the button. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## Example
 
