@@ -30,6 +30,7 @@ Defines one or more commands that should be available in VS Code.
 | Name | Description |
 | ---- | --------- |
 | `button` | Settings for optional button in the status bar. |
+| `command` | The ID of the command. |
 | `options` | Optional data for the execution. |
 | `script` | The path of the script that is executed when command is invoked. |
 
