@@ -98,6 +98,7 @@ Inside the code, you can access the following variables:
 | `$homeDir` | The home directory of the current user. |
 | `$me` | The value object. |
 | `$others` | The object that can access the other values via properties with the same name(s). |
+| `$require` | An extended [require](https://nodejs.org/api/modules.html#modules_module_require_id) function that can also access the modules inside that extension. |
 | `$workspaceRoot` | The root directory of the workspace. |
 
 ### env [[&uarr;](#table-of-contents)]
