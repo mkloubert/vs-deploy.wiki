@@ -7,7 +7,7 @@ Defines one or more values that can be accessed via placeholders in things like
 * [[app|target_app]] targets
 * [[commands|commands]]
 * [[deploy operations|targetoperations#open-]]
-* [[hosts|home#host]]
+* [[hosts|home##host-]]
 * [[local|target_local]] targets
 * [[pipline|target_pipeline]] targets
 * [[quick deploy buttons|home#quick-deployment-]]
