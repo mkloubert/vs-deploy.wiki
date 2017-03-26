@@ -160,8 +160,10 @@ Opens a target, like an executable or a website.
 | ---- | --------- |
 | `arguments` | A list of one or more optional arguments for the execution. |
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
-| `target` | The thing that should be opened. Can be a URL, file or executable. |
+| `target`<sup>*</sup> | The thing that should be opened. Can be a URL, file or executable. |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### script [[&uarr;](#table-of-contents)]
 
