@@ -31,18 +31,18 @@ Deploys to a FTP server.
 }
 ```
 
-| Name | Description | Supproted engine |
+| Name | Description | Supported engine(s) |
 | ---- | --------- | --------- |
-| `dir` | The remote directory on the server. Default: `/` | (all) |
+| `dir` | The remote directory on the server. Default: `/` | _(all)_ |
 | `connTimeout` | How long (in milliseconds) to wait for the control connection to be established. Default: `10000` | `ftp` |
-| `engine` | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `ftp` | (all) |
-| `host` | The host address of the server. Default: `127.0.0.1` | (all) |
+| `engine` | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `ftp` | _(all)_ |
+| `host` | The host address of the server. Default: `127.0.0.1` | _(all)_ |
 | `keepalive` | How often (in milliseconds) to send a 'dummy' (NOOP) command to keep the connection alive. Default: `10000` |`ftp` |
-| `password` | Password | (all) |
+| `password` | Password | _(all)_ |
 | `pasvTimeout` | How long (in milliseconds) to wait for a PASV data connection to be established. Default: `10000` |`ftp` |
-| `port` | The TCP port of the server. Default: `21` or `990` (`secure` = `(true)`) | (all) |
+| `port` | The TCP port of the server. Default: `21` or `990` (`secure` = `(true)`) | _(all)_ |
 | `secure` | Use secure connection or not. Default: `(false)` |`ftp` |
-| `user` | Username. Default: `anonymous` | (all) |
+| `user` | Username. Default: `anonymous` | _(all)_ |
 
 ## Examples  [[&uarr;](#table-of-contents)]
 
