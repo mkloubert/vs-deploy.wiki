@@ -27,5 +27,5 @@ Defines a list of files to open at startup.
 | `closeOthers` | Close other opened files or not. Default: `(false)` |
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | Files to open (s. [node-glob](https://github.com/isaacs/node-glob)). |
-| `if` | One or more conditions (as JavaScript code) that defines if file should be opened or not, similar to  [[values|values#code-]] |
+| `if` | One or more conditions (as JavaScript code) that defines if file should be opened or not, similar to  [[values|values#code-]]. |
 | `isFor` | An optional list of one or more (host)names that filter is visible for. |
