@@ -7,10 +7,11 @@ Deploys to a FTP server.
 ## Table of contents
 
 1. [Settings](#settings-)
-2. [Examples](#examples--)
-   * [Azure](#azure--)
+2. [Known issues](#known-issues-)
+3. [Examples](#examples-)
+   * [Azure](#azure-)
 
-## Settings  [[&uarr;](#table-of-contents)]
+## Settings [[&uarr;](#table-of-contents)]
 
 ```json
 {
@@ -44,9 +45,13 @@ Deploys to a FTP server.
 | `secure` | Use secure connection or not. Default: `(false)` |`ftp` |
 | `user` | Username. Default: `anonymous` | _(all)_ |
 
-## Examples  [[&uarr;](#table-of-contents)]
+## Known issues [[&uarr;](#table-of-contents)]
 
-### Azure  [[&uarr;](#examples--)]
+* In some cases, pulling files does not work with [ftp module](https://github.com/mscdex/node-ftp) module (s. [issue](https://github.com/mscdex/node-ftp/issues/180)). This is why you should try to set `engine` property to [jsftp](https://github.com/sergi/jsftp).
+
+## Examples [[&uarr;](#table-of-contents)]
+
+### Azure [[&uarr;](#examples--)]
 
 For an Azure website like `http://nameofyoursite.azurewebsites.net`:
 
