@@ -32,7 +32,7 @@ Deploys to a FTP server.
 ```
 
 | Name | Description | Supported engine(s) |
-| ---- | --------- | --------- |
+| ---- | --------- |:---------:|
 | `dir` | The remote directory on the server. Default: `/` | _(all)_ |
 | `connTimeout` | How long (in milliseconds) to wait for the control connection to be established. Default: `10000` | `ftp` |
 | `engine` | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `ftp` | _(all)_ |
