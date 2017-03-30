@@ -68,6 +68,7 @@ Add a `deploy` section:
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
+| `if` | One or more conditions (as JavaScript code) that defines if package is available or not. |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `open` | A list of files to open on startup. s. [[Open on startup|open_on_startup]] |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
@@ -320,6 +321,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `description` | The description of the target. |
 | `diffBeforeDeploy` | Start a diff before deploy file(s) or not. Default: `(false)` |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
+| `if` | One or more conditions (as JavaScript code) that defines if target is available or not. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
 | `mappings` | The optional list of one or more folder mappings. |
