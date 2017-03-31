@@ -117,6 +117,7 @@ Add the subsection `packages` and add one or more entry:
 | `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
 | `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
 | `description` | The description of the package. |
+| `detail`<sup>*</sup> | Additional information that should be shown in the GUI, e.g. |
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values|values#code-]]. |
@@ -128,6 +129,8 @@ Add the subsection `packages` and add one or more entry:
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### Targets [[&uarr;](#settings--)]
 
@@ -319,6 +322,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations|targetoperations]] |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations|targetoperations]] |
 | `description` | The description of the target. |
+| `detail`<sup>*</sup> | Additional information that should be shown in the GUI, e.g. |
 | `diffBeforeDeploy` | Start a diff before deploy file(s) or not. Default: `(false)` |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values|values#code-]]. |
@@ -330,6 +334,8 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
 | `sortOrder` | An optional number or object to sort the target elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `type` | The type. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 #### beforeDeploy [[&uarr;](#targets-)]
 
