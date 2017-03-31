@@ -216,7 +216,9 @@ exports.getValue = function(args) {
 | Name | Description |
 | ---- | --------- |
 | `options` | Additional data for the script. |
-| `script` | The path to the script. |
+| `script`<sup>*</sup> | The path to the script. |
+
+<sup>* supports placeholders</sup>
 
 ### static [[&uarr;](#table-of-contents)]
 
