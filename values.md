@@ -9,9 +9,11 @@ Defines one or more values that can be accessed via placeholders in things like
 * [[deploy operations|targetoperations#open-]]
 * [[hosts|home#host-]]
 * [[local|target_local]] targets
+* [[packages|Home#packages-]]
 * [[pipline|target_pipeline]] targets
 * [[quick deploy buttons|home#quick-deployment-]]
 * [[script|target_script]] targets
+* [[targets|Home#targets-]]
 * [[zip|target_zip]] targets
 
 ```json
