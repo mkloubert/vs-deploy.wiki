@@ -208,6 +208,8 @@ exports.getValue = function(args) {
 }
 ```
 
+`args` uses the [ScriptValueProviderArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.scriptvalueproviderarguments.html) interface.
+
 | Name | Description |
 | ---- | --------- |
 | `options` | Additional data for the script. |
