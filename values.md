@@ -96,6 +96,7 @@ Inside the code, you can access the following variables:
 | Name | Description |
 | ---- | --------- |
 | `$cwd` | The current directory of the process. |
+| `$globalState` | The object that shares data between code / script based values. |
 | `$homeDir` | The home directory of the current user. |
 | `$me` | The value object. |
 | `$others` | The object that can access the other values via properties with the same name(s). |
