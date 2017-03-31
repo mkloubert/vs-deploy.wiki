@@ -58,6 +58,7 @@ The extension provides the following pre-defined values:
 * [code](#code-)
 * [env](#env-)
 * [file](#file-)
+* [script](#script-)
 * [static](#static-)
 
 ### code [[&uarr;](#table-of-contents)]
@@ -171,6 +172,46 @@ A value from a file.
 | `usePlaceholders` | Also use placeholders for the (string) content or not. Default: `(false)` |
 
 <sup>* supports placeholders</sup>
+
+### script [[&uarr;](#table-of-contents)]
+
+A value from a script.
+
+```json
+{
+    "deploy": {
+        "values": [
+            {
+                "name": "outputDir",
+
+                "script": "./getOutputDir.js"
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My local target",
+                "type": "local",
+
+                "dir": "${outputDir}"
+            }
+        ]
+    }
+}
+```
+
+A script must contain a public / exported `getValue()` function:
+
+```javascript
+exports.getValue = function(args) {
+    // return the value at the end of the execution
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `options` | Additional data for the script. |
+| `script` | The path to the script. |
 
 ### static [[&uarr;](#table-of-contents)]
 
