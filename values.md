@@ -186,6 +186,7 @@ A value from a script.
             {
                 "name": "outputDir",
 
+                "type": "script",
                 "script": "./getOutputDir.js"
             }
         ],
