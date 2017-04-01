@@ -68,6 +68,7 @@ Add a `deploy` section:
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
+| `imports` | One or more settings to import (s. [[Imports|imports]]). |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `open` | A list of files to open on startup. s. [[Open on startup|open_on_startup]] |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
