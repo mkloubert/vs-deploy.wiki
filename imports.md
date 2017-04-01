@@ -26,3 +26,4 @@ Defines one or more setting files to import.
 | `isFor` | A list of one or more (host)names that entry is for. |
 | `merge` | Merge with parent settings or not. Default: `(true)` |
 | `platforms` | One or more platform names the entry is for. s. [process.platform]
+| `sortOrder` | An optional number or object to sort the target elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
