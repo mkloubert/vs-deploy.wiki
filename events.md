@@ -25,6 +25,8 @@ exports.raiseEvent = function(args) {
 }
 ```
 
+`args` uses the [EventModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.eventmoduleexecutorarguments.html) interface.
+
 You can return a number (sync execution), a [Promise](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Promise) or nothing (default exit code `0`).
 
 | Name | Description |
