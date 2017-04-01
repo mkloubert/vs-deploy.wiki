@@ -17,7 +17,7 @@ Defines one or more global events.
 }
 ```
 
-A script must have an public / exported `raiseEvent()` function:
+A script must have a public / exported `raiseEvent()` function:
 
 ```javascript
 exports.raiseEvent = function(args) {
