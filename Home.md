@@ -70,6 +70,7 @@ Add a `deploy` section:
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `imports` | One or more settings to import (s. [[Imports|imports]]). |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
+| `name` | A custom machine name. |
 | `open` | A list of files to open on startup. s. [[Open on startup|open_on_startup]] |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
