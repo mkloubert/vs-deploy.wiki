@@ -66,6 +66,7 @@ Add a `deploy` section:
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
+| `events` | Defines one or more global events. (s. [[Events|events]]) |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `imports` | One or more settings to import (s. [[Imports|imports]]). |
