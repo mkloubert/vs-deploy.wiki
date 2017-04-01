@@ -35,7 +35,7 @@ You can return a number (sync execution), a [Promise](https://developer.mozilla.
 | `name` | The name of the event. |
 | `once` | Execute once or not. Default: `(false)` |
 | `options` | Options / data for the execution. |
-| `platforms` | One or more platform names the event is for. s. [process.platform]
+| `platforms` | One or more platform names the event is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform)
 | `sortOrder` | An optional number or object to sort the elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `script` | The path to the script to execute. |
 | `state` | The initial value for the state. |
