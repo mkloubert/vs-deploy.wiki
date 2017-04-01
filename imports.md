@@ -22,6 +22,7 @@ Defines one or more setting files to import.
 | Name | Description |
 | ---- | --------- |
 | `description` | A description for the entry. |
+| `from` | The source (file) with the settings to import. |
 | `if` | One or more conditions (as JavaScript code) that defines if entry is available or not, similar to  [[values|values#code-]]. |
 | `isFor` | A list of one or more (host)names that entry is for. |
 | `merge` | Merge with parent settings or not. Default: `(true)` |
