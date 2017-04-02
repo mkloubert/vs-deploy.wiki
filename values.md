@@ -10,8 +10,7 @@ Defines one or more values that can be accessed via placeholders in things like
 * [[events|events]]
 * [[hosts|home#host-]]
 * [[local|target_local]] targets
-* [[package buttons|home#buttons-]]
-* [[packages|Home#packages-]]
+* [[packages|Home#packages-]] and [[buttons|home#buttons-]]
 * [[pipline|target_pipeline]] targets
 * [[quick deploy buttons|home#quick-deployment-]]
 * [[script|target_script]] targets
