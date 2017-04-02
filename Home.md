@@ -454,7 +454,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `messageTransformer`<sup>*</sup> | The path to a module that UNtransforms received message data. s. [[Transform data|transform_data]] |
 | `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `password` | An optional password to use. |
-| `passwordAlgorithm` | The algorithm for the password to use. Default: `aes-256-ctr` |
+| `passwordAlgorithm` | The algorithm for the password to use (s. [crypto.createDecipher](https://nodejs.org/api/crypto.html#crypto_crypto_createdecipher_algorithm_password)). Default: `aes-256-ctr` |
 | `port` | The TCP port the host should be listen on. Default: `23979` |
 | `showPopupOnSuccess` | Show popup if host has been started or stopped successfully. Default: `(true)` |
 | `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
