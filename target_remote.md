@@ -189,4 +189,4 @@ the whole JSON data, by using `aes-256-ctr` algorithm as default.
 
 Data is send uncrypted by default!
 
-If you have sensitive code that is being to be transfered, you should use things like a proxy, a VPN connection, a [[data transformer|transform_data]] (s. `messageTransformer` and `transformer` target settings) or a password.
+If you have sensitive code that is being to be transfered, you should use things like a proxy, a VPN connection, a [[data transformer|transform_data]] (s. `messageTransformer` and `transformer` target settings) or, what is the easiest way, a (strong) password.
