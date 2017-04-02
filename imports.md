@@ -19,6 +19,29 @@ Defines one or more setting files to import.
 }
 ```
 
+A child MUST NOT start with the `deploy` property, you must define the [sub-settings](https://github.com/mkloubert/vs-deploy/wiki#settings--) in the root:
+
+```json
+{
+    "packages": [
+        {
+            "name": "Version 2.3.5 (anything)",
+            "description": "Package version 2.3.5"
+        }
+    ],
+
+    "targets": [
+        {
+            "type": "sftp",
+            "name": "My SFTP folder",
+            "description": "A SFTP folder"
+        }
+    ]
+}
+```
+
+You are also able to define imports in the children.
+
 | Name | Description |
 | ---- | --------- |
 | `description` | A description for the entry. |
