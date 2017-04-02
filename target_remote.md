@@ -147,6 +147,44 @@ if (receivedFile.isCompressed) {
 }
 ```
 
+### Passwords
+
+If the `password` setting is defined, the extension uses [crypto library]() to encrypt
+
+```typescript
+// store data to send in 'jsonToSend'
+// store 'password' setting in 'pwd'
+// store 'passwordAlgorithm' setting in 'pwdAlgo'
+
+import * as Crypto from 'crypto';
+
+let cipher = Crypto.createCipher(pwdAlgo, pwd);
+
+let a = cipher.update(jsonToSend);
+let b = cipher.final();
+
+let encryptedJson = Buffer.concat([a, b]);
+```
+
+and decrypt
+
+```typescript
+// store received data in 'encryptedJson'
+// store 'password' setting in 'pwd'
+// store 'passwordAlgorithm' setting in 'pwdAlgo'
+
+import * as Crypto from 'crypto';
+
+let decipher = Crypto.createDecipher(pwdAlgo, pwd);
+
+let a = decipher.update(encryptedJson);
+let b = decipher.final();
+
+let receivedFile = Buffer.concat([a, b]);
+```
+
+the whole JSON data, by using 'aes-256-ctr' algorithm by default.
+
 ### Security hint
 
 Data is send uncrypted by default!
