@@ -11,7 +11,7 @@ Defines one or more setting files to import.
             "${homeDir}/mySettings.json",
 
             {
-                "from": "\\\\MyCompany\\MyProject\\teamSettngs.js",
+                "from": "\\\\MyCompany\\MyProject\\teamSettngs.json",
                 "description": "Settings from a shared folder"
             }
         ]
