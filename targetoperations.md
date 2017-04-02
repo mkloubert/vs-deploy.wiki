@@ -324,7 +324,7 @@ Executes a Visual Studio Code command.
 | `arguments` | One or more optional argument for the execution. |
 | `command` | The ID of the command to execute. |
 | `contextOptions` | Options for the operation context object (s. `submitContext`). |
-| `submitContext` | Submit an operation context object as first argument or not (s. [DeployVSCommandOperationContext](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.deployvscommandoperationcontext.html)). |
+| `submitContext` | Submit an operation context object as first argument or not (s. [DeployVSCommandOperationContext](https://mkloubert.github.io/vs-deploy/interfaces/_contracts_.deployvscommandoperationcontext.html)). Default: `(false)` |
 
 ### wait [[&uarr;](#table-of-contents)]
 
