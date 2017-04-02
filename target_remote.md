@@ -149,7 +149,7 @@ if (receivedFile.isCompressed) {
 
 ### Passwords
 
-If the `password` setting is defined, the extension uses [crypto library]() to encrypt
+If the `password` setting is defined, the extension uses [crypto library](https://nodejs.org/api/crypto.html) to encrypt
 
 ```typescript
 // store data to send in 'jsonToSend'
@@ -183,7 +183,7 @@ let b = decipher.final();
 let receivedFile = Buffer.concat([a, b]);
 ```
 
-the whole JSON data, by using 'aes-256-ctr' algorithm by default.
+the whole JSON data, by using `aes-256-ctr` algorithm as default.
 
 ### Security hint
 
