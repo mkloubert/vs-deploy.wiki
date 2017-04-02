@@ -140,6 +140,45 @@ Add the subsection `packages` and add one or more entry:
 
 #### Buttons [[&uarr;](#packages-)]
 
+You are able to define status bar buttons for each of your packages by setting up the `button` property:
+
+```json
+{
+    "deploy": {
+        "packages": [
+            {
+                "name": "My package",
+                
+                "button": {
+                    "text": "Deploy to 'My target'",
+                    "tooltip": "Click here to deploy to the target...",
+
+                    "targets": [ "My target" ]
+                }
+            }
+        ],
+
+        "targets": [
+            {
+                "name": "My target"
+            }
+        ]
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `command` | The custom ID for the underlying command. |
+| `enabled` | Enable button or not. Default: `(true)` |
+| `isRight` | Put button on the right side or not. Default: `(false)` |
+| `priority` | The priority. |
+| `targets` | A list of one or more explicit [target names](#targets-) to deploy to. If not defined, the target list from the underlying package is used. |
+| `text`<sup>*</sup> | The custom display text. |
+| `tooltip`<sup>*</sup> | The custom tooltip text. |
+
+<sup>* supports [[placeholders|values]]</sup>
+
 ### Targets [[&uarr;](#settings--)]
 
 A target describes where a file or package should be transfered to.
