@@ -120,6 +120,7 @@ Add the subsection `packages` and add one or more entry:
 
 | Name | Description |
 | ---- | --------- |
+| `button` | If defined, a [button](#buttons-) is shown in the status bar. |
 | `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
 | `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
 | `description` | The description of the package. |
