@@ -4,6 +4,7 @@
 
 1. [Settings](#settings--)
    * [Packages](#packages-)
+     * [Buttons](#buttons-)
    * [Targets](#targets-)
    * [Host](#host-)
    * [Quick deployment](#quick-deployment-)
@@ -136,6 +137,8 @@ Add the subsection `packages` and add one or more entry:
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+#### Buttons [[&uarr;](#packages-)]
 
 ### Targets [[&uarr;](#settings--)]
 
