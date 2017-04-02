@@ -79,6 +79,8 @@ Add a `deploy` section:
 | `showDeployResultInStatusBar` | Show an item in the status bar after deployment or not. Default: `(false)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
 | `showWarningsForNonExistingTargets` | Indicates if a warning popup / notification should be displayed if targets do not exist. Default: `(false)` |
+| `startApi` | Starts the REST API or not (s. [vs-rest-api](https://github.com/mkloubert/vs-rest-api)). Default: `(false)` |
+| `startCronJobs` | Starts the cron jobs or not (s. [vs-cron](https://github.com/mkloubert/vs-cron)). Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
