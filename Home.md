@@ -449,6 +449,7 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 
 | Name | Description |
 | ---- | --------- |
+| `autoStart` | Run on startup or not. Default: `(false)` |
 | `dir`<sup>*</sup> | The directory where incoming files should be stored. Default: `./` |
 | `maxMessageSize` | Maximum size of one remote file message. Default: `16777215` |
 | `messageTransformer`<sup>*</sup> | The path to a module that UNtransforms received message data. s. [[Transform data|transform_data]] |
