@@ -169,7 +169,7 @@ A value from a file.
 
 | Name | Description |
 | ---- | --------- |
-| `asBinary` | Returns a s binary / buffer or not. Default: `(false)` |
+| `asBinary` | Returns as binary / buffer or not. Default: `(false)` |
 | `encoding` | The text encoding to use. Default: `utf8` |
 | `file`<sup>*</sup> | The path to the file to load. |
 | `usePlaceholders` | Also use placeholders for the (string) content or not. Default: `(false)` |
