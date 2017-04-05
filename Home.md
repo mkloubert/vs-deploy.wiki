@@ -68,8 +68,8 @@ Add a `deploy` section:
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `events` | Defines one or more global events. (s. [[Events|events]]) |
-| `fastCheckOnChange` | Indicates if a 'fast' file check should be used for 'deploy on change' for packages by default or not. Default: `(false)` |
-| `fastCheckOnSave` | Indicates if a 'fast' file check should be used for 'deploy on save' for packages by default or not. Default: `(false)` |
+| `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for packages by default. Default: `(false)` |
+| `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for packages by default. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `imports` | One or more settings to import (s. [[Imports|imports]]). |
@@ -128,8 +128,8 @@ Add the subsection `packages` and add one or more entry:
 | `description` | The description of the package. |
 | `detail`<sup>*</sup> | Additional information that should be shown in the GUI, e.g. |
 | `exclude` | Files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
-| `fastCheckOnChange` | Indicates if a 'fast' file check should be used for 'deploy on change' for this packages or not. Default: `(false)` |
-| `fastCheckOnSave` | Indicates if a 'fast' file check should be used for 'deploy on save' for this packages or not. Default: `(false)` |
+| `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for this package. Default: `(false)` |
+| `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for this package. Default: `(false)` |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values|values#code-]]. |
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
