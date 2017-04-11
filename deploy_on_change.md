@@ -54,4 +54,4 @@ In that example, all `.css` and `.js` files will be deployed to `My test target`
 
 You also can set `deployOnChange` to `(true)`, what means, that you have to setup `deployOnSave` property.
 
-If you do not set `useTargetList` to `(true)`, you have to setup `deployOnSave` property.
+If you DO NOT set `useTargetList` to `(true)`, you have to setup `deployOnSave` property.
