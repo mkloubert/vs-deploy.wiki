@@ -27,7 +27,7 @@ Uploads files to a DropBox folder.
 | `dir` | The target directory inside the folder. Default: `/` |
 | `empty` | Empty target directory BEFORE upload files or not. Default: `(false)` |
 | `token` | The generated access token from [App Console](https://www.dropbox.com/developers/apps). |
-| `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
-| `transformerOptions` | The data for the "file data transformation", if needed. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformerOptions` | Optional data for the transformer script. |
 
 <sup>* supports [[placeholders|values]]</sup>
