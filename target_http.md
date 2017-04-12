@@ -44,10 +44,12 @@ The content of the file will be submitted via the request body.
 | `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
 | `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
 | `submitFileHeader` | Submit the `X-vsdeploy-file` request header that contains the path of the file that is submitted. Default: `(false)` |
-| `transformer` | The optional path to the script that transforms the data of the file BEFORE it is send. s. [[Transform data|transform_data]] |
-| `transformerOptions` | The data for the "data transformation", if needed. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformerOptions` | Optional data for the transformer script. |
 | `url` | The request URL. |
 | `user` | The optional username for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## Placeholders
 
