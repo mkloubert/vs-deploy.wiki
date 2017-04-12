@@ -39,9 +39,13 @@ Deploys to a SFTP server.
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout` | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformerOptions` | Optional data for the transformer script. |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
 | `user` | Username. Default: `anonymous` |
 | `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## Using key file
 
