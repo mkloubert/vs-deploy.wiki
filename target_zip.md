@@ -28,5 +28,7 @@ Deploys to a ZIP file.
 | `fileName`<sup>*</sup> | The custom filename to use. Otherwise an automatic filename is generated. |
 | `open` | Open file after is been created or not. Default: `(true)` |
 | `target`<sup>*</sup> | The target directory of the new ZIP file. Default: `./` |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is saved / after it has been extracted. |
+| `transformerOptions` | Optional data for the transformer script. |
 
 <sup>* supports [[placeholders|values]]</sup>
