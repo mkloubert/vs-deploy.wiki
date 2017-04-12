@@ -11,28 +11,19 @@ To do this, you have to create a JavaScript file that has the following skeleton
 // data back into its origin format
 // 
 // if not defined, the 'transformData()' function is used
-function restoreData(ctx) {
-    return new Promise(function(resolve, reject) {
-        try {
-            // we except Base64 encoded data here
-            var base64 = ctx.data.toString('ascii');
+exports.restoreData = function(ctx) {
+    var base64 = ctx.data.toString('ascii');
 
-            // return decoded data
-            resolve(new Buffer(base64, 'base64'));
-        }
-        catch (e) {
-            reject(e);  // some one has send us
-                        // invalid data
-        }
-    });
+    return new Buffer(base64, 'base64');
 }
-exports.restoreData = restoreData;
 
 // this function is used to TRANSFORM unhandled
 // data into a new format
 // 
 // if not defined, the 'restoreData()' function is used
-function transformData(ctx) {
+exports.transformData = function(ctx) {
+    // return a Promise, if your
+    // operation is done async
     return new Promise(function(resolve, reject) {
         try {
             // we simply encode the "original" data
@@ -47,7 +38,6 @@ function transformData(ctx) {
         }
     });
 }
-exports.transformData = transformData;
 ```
 
 In plugins, like [[DropBox|target_dropbox]], [[HTTP|target_http]] or [[Remote|target_remote]], you can define now the path to your new script and give it additional data, if needed:
