@@ -19,3 +19,10 @@ This is a good tool to check package configuration.
     }
 }
 ```
+
+| Name | Description |
+| ---- | --------- |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is handled. |
+| `transformerOptions` | Optional data for the transformer script. |
+
+<sup>* supports [[placeholders|values]]</sup>
