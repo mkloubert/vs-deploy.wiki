@@ -31,6 +31,10 @@ But you also have the chance to define a [custom credential provider](#credentia
 | `credentials` | The credentials to use. |
 | `detectMime` | Detect the MIME type for a file automatically or not. Default: `(true)` |
 | `dir` | The directory inside the bucket where to deploy to. Default: `/` |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformerOptions` | Optional data for the transformer script. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## credentials
 
