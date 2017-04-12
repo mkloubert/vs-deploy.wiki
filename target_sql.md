@@ -32,6 +32,10 @@ Executes SQL scripts.
 | `engine` | The [[engine|target_sql#engine]] to use. Default: `mysql` |
 | `options` | The [[options|target_sql#options]] for the connection. |
 | `sqlFilesOnly` | Use `.sql` files only or not. Default: `(true)` |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is executed. |
+| `transformerOptions` | Optional data for the transformer script. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ## engine
 
