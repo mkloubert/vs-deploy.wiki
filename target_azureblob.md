@@ -32,3 +32,7 @@ Deploys to a container of an Azure blob storage.
 | `container` | The name of the container to deploy to. |
 | `host` | The optional custom hostname to use. |
 | `publicAccessLevel` | The public access level. Default: `blob`. See [How to use Blob storage from Node.js / Container security](https://docs.microsoft.com/en-us/azure/storage/storage-nodejs-how-to-use-blob-storage#create-a-container) for more information. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformerOptions` | Optional data for the transformer script. |
+
+<sup>* supports [[placeholders|values]]</sup>
