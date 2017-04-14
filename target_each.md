@@ -2,7 +2,7 @@
 
 # Each / loop
 
-Iterates over a list of values and writes them to properties of one or more target, by deploying to them for each of that values.
+Iterates over a list of values and deploys for each of them.
 
 The following examples iterates over the 3 values of `My SFTP server` (s. `from`).
 
