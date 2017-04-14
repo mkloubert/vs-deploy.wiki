@@ -7,12 +7,12 @@ Defines settings for handling templates and examples.
 ```json
 {
     "deploy": {
-        "templates": [
+        "templates": {
             "sources": [
                 "https://example.com/vs-deploy/my-templates-from-web.json",
                 "E:/vs-deploy/my-local-templates.json"
             ]
-        ]
+        }
     }
 }
 ```
