@@ -13,8 +13,8 @@ The target writes its values to the `dir` property (s. `to`) of `A SFTP folder t
     "deploy": {
         "targets": [
             {
-                "type": "each",
                 "name": "My SFTP server",
+                "type": "each",
 
                 "description": "Deploys to 'A SFTP folder template' for each of its values.",
 
@@ -30,8 +30,8 @@ The target writes its values to the `dir` property (s. `to`) of `A SFTP folder t
             },
 
             {
-                "type": "sftp",
                 "name": "A SFTP folder template",
+                "type": "sftp",
                 
                 "description": "All values of 'My SFTP server' will be written to the 'dir' property of this target.",
                 
