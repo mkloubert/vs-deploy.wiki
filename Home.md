@@ -86,6 +86,7 @@ Add a `deploy` section:
 | `startCronJobs` | Starts the cron jobs or not (requires [vs-cron](https://github.com/mkloubert/vs-cron)). Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
+| `templates` | Settings for defining custom [[template / example|templates]] repositories. |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 | `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values|values]]) |
 
