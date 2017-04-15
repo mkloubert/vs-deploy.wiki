@@ -32,3 +32,44 @@ Defines settings for handling templates and examples.
 ## Sources
 
 Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-deploy.json) and [targets.json](https://mkloubert.github.io/templates/vs-deploy/targets.json) files, to get an idea about the structure of an repository.
+
+### Categories
+
+```json
+{
+    "Category 1": {
+        "children": {
+            "Category 1.1": {
+                "children": {
+                    "Link 1.1.a": {
+                        "type": "link",
+                        "source": "https://github.com/mkloubert/vs-deploy",
+
+                        "description": "This category is deplayed AFTER 'Category 2.1'",
+
+                        "sortOrder": 2000
+                    }
+                }
+            },
+
+            "Category 2.1": {
+                "children": {
+                    "Link 2.1.a": {
+                        "type": "link",
+                        "source": "https://mkloubert.github.io/vs-deploy",
+
+                        "description": "This category is deplayed BEFORE 'Category 1.1'",
+
+                        "sortOrder": 1000
+                    }
+                }
+            },
+
+            "Link 1.a": {
+                "type": "link",
+                "source": "https://github.com/mkloubert/vs-deploy/wiki"
+            }
+        }
+    }
+}
+```
