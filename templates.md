@@ -87,6 +87,7 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
 ```json
 {
     "File 1": {
+        "type": "file",
         "source": "https://github.com/mkloubert/vs-deploy/blob/master/LICENSE",
 
         "description": "This file will be displayed AFTER 'File 2'",
