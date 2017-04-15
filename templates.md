@@ -106,7 +106,7 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
         "sortOrder": 1000
     },
 
-    "Link 3": {
+    "File 3": {
         "type": "file",
         "source": "./path/to/a/file/inside/workspace.ts"
     }
