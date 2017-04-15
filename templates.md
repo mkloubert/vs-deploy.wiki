@@ -45,13 +45,14 @@ Defines a category that contains child elements.
                 "type": "category",
 
                 "children": {
-                    "Link 1.1.a": {
+                    "Link 1.1": {
                         "type": "link",
-                        "source": "https://github.com/mkloubert/vs-deploy",
+                        "source": "https://github.com/mkloubert/vs-deploy"
+                    },
 
-                        "description": "This category will be displayed AFTER 'Category 2.1'",
-
-                        "sortOrder": 2000
+                    "File 1.1": {
+                        "type": "file",
+                        "source": "https://mkloubert.github.io/templates/vs-deploy/targets/ftp/azure.md"
                     }
                 }
             },
@@ -62,11 +63,12 @@ Defines a category that contains child elements.
                 "children": {
                     "Link 2.1.a": {
                         "type": "link",
-                        "source": "https://mkloubert.github.io/vs-deploy",
+                        "source": "https://mkloubert.github.io/vs-deploy"
+                    },
 
-                        "description": "This category will be displayed BEFORE 'Category 1.1'",
-
-                        "sortOrder": 1000
+                    "Respository 2.1.b": {
+                        "type": "repository",
+                        "source": "https://mkloubert.github.io/templates/vs-deploy/targets.json"
                     }
                 }
             },
