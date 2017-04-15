@@ -199,23 +199,16 @@ Runs a script from a file.
 A script looks like that:
 
 ```javascript
-function execute(args) {
-    return new Promise(function(resolve, reject) {
-        try {
-            // do the MAGIC here
+exports.execute = function(args) {
+    // do the MAGIC here
 
-            // from the configuration example
-            // above 'args.options' would contain
-            // 5979 as value
+    // from the configuration example
+    // above 'args.options' would contain
+    // 5979 as value
 
-            resolve();  // tell that anything went fine
-        }
-        catch (e) {
-            reject(e); // Oops, an error!
-        }
-    });
+    // return NOTHING to indicatea Promise
+    // to indicate an ASYNC execution
 }
-exports.execute = execute;
 ```
 
 #### args
