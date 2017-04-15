@@ -35,6 +35,8 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
 
 ### Categories
 
+Defines a category that contains child elements.
+
 ```json
 {
     "Category 1": {
@@ -74,8 +76,9 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
 }
 ```
 
+### Files
 
-### Links
+Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [Markdown document](https://guides.github.com/features/mastering-markdown/), from a (local / network) path or URL and displays it in the editor.
 
 ```json
 {
@@ -99,6 +102,8 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
 ```
 
 ### Links
+
+Opens a file or URL.
 
 ```json
 {
