@@ -38,29 +38,22 @@ A script file has the following skeleton (s. [ScriptModule](https://mkloubert.gi
 ```javascript
 // this function is REQUIRED
 exports.deployFile = function(args) {
-    return new Promise(function(resolve, reject) {
-        args.context.once('deploy.cancel', function() {
-            args.canceled = true;
-        });
+    if (args.canceled) {
+        return;
+    }
 
-        if (args.context.isCancelling()) {
-            onCompleted();  // cancellation request
-            return;
-        }
+    // use this to tell the extension that
+    // we begin to deploy the file
+    args.onBeforeDeploy('Name of the destination, like a path or URL');
 
-        try {
-            // use this to tell the extension that
-            // we begin to deploy the file
-            args.onBeforeDeploy('Name of the destination, like a path or URL');
+    //TODO: do the MAGIC here
+    // 
+    //      check for 'args.canceled' == (true)
+    //      in each of your "important" code parts
+    //      where deployment can be cancelled
 
-            //TODO: do the MAGIC here
-
-            resolve();
-        }
-        catch (e) {
-            reject(e);
-        }
-    });
+    // return NOTHING to indicate that
+    // this is a SYNC execution
 }
 
 // this function is OPTIONAL
