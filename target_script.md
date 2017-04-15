@@ -44,7 +44,7 @@ exports.deployFile = function(args) {
 
     // use this to tell the extension that
     // we begin to deploy the file
-    args.onBeforeDeploy('Name of the destination, like a path or URL');
+    args.onBeforeDeploy('Optional name of the destination, like a path or URL of the current file');
 
     //TODO: do the MAGIC here
     // 
@@ -62,7 +62,8 @@ exports.deployFile = function(args) {
 // each file that is submitted to this function
 exports.deployWorkspace = function(args) {
     // you can return a Promise to
-    // execute the logic ASYNC
+    // indicate that this is
+    // an ASYNC execution
     return new Promise(function(resolve, reject) {
         if (args.canceled) {
             resolve();
