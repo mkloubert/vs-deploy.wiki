@@ -82,6 +82,13 @@ Defines a category that contains child elements.
 }
 ```
 
+| Name | Description |
+| ---- | --------- |
+| `children` | One or more child. |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `sortOrder` | A value to sort that category. Default: `0` |
+| `type` | Possible values: `category`, `cat`, `c` |
+
 ### Files
 
 Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [Markdown document](https://guides.github.com/features/mastering-markdown/), from a (local / network) path or URL and displays it in the editor.
@@ -112,6 +119,15 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
     }
 }
 ```
+
+| Name | Description |
+| ---- | --------- |
+| `description` | An optional description for the file. |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `isDocument` | Gets if the file in an (HTML) document, that should be displayed in browser directly. Default: `(false)` |
+| `source` | The URL or path to the file. |
+| `sortOrder` | A value to sort that category. Default: `0` |
+| `type` | Possible values: `file`, `f` |
 
 ### Links
 
@@ -144,6 +160,14 @@ Opens a file or URL.
 }
 ```
 
+| Name | Description |
+| ---- | --------- |
+| `description` | An optional description for the link. |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `source` | The URL or path of the link. |
+| `sortOrder` | A value to sort that category. Default: `0` |
+| `type` | Possible values: `link`, `l`, `url`, `u` |
+
 ### (External) Repositories
 
 Loads an external repository and handles it like a [category](#categories).
@@ -174,3 +198,11 @@ Loads an external repository and handles it like a [category](#categories).
     }
 }
 ```
+
+| Name | Description |
+| ---- | --------- |
+| `description` | An optional description for the repository. |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `source` | The URL or path of the link. |
+| `sortOrder` | A value to sort that category. Default: `0` |
+| `type` | Possible values: `repository`, `repo`, `r` |
