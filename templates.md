@@ -45,7 +45,7 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
                         "type": "link",
                         "source": "https://github.com/mkloubert/vs-deploy",
 
-                        "description": "This category is deplayed AFTER 'Category 2.1'",
+                        "description": "This category will be displayed AFTER 'Category 2.1'",
 
                         "sortOrder": 2000
                     }
@@ -58,7 +58,7 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
                         "type": "link",
                         "source": "https://mkloubert.github.io/vs-deploy",
 
-                        "description": "This category is deplayed BEFORE 'Category 1.1'",
+                        "description": "This category will be displayed BEFORE 'Category 1.1'",
 
                         "sortOrder": 1000
                     }
@@ -73,3 +73,52 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
     }
 }
 ```
+
+
+### Links
+
+```json
+{
+    "File 1": {
+        "source": "https://github.com/mkloubert/vs-deploy/blob/master/LICENSE",
+
+        "description": "This file will be displayed AFTER 'File 2'",
+
+        "sortOrder": 2000
+    },
+
+    "File 2": {
+        "type": "file",
+        "source": "https://github.com/mkloubert",
+
+        "description": "This file will be displayed BEFORE 'File 1'",
+
+        "sortOrder": 1000
+    }
+}
+```
+
+### Links
+
+```json
+{
+    "Link 1": {
+        "type": "link",
+        "source": "https://twitter.com/mjkloubert",
+
+        "description": "This link will be displayed AFTER 'Link 2'",
+
+        "sortOrder": 2000
+    },
+
+    "Link 2": {
+        "type": "link",
+        "source": "https://github.com/mkloubert",
+
+        "description": "This link will be displayed BEFORE 'Link 1'",
+
+        "sortOrder": 1000
+    }
+}
+```
+
