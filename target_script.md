@@ -92,7 +92,7 @@ exports.deployWorkspace = function(args) {
                     args.onFileCompleted(fileIndex);
                 }
                 catch (err) {
-                    // tel that deployment of file failed
+                    // tell that deployment of file failed
                     args.onFileCompleted(fileIndex, err);
                 }
             }
