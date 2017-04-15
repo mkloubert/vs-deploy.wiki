@@ -178,7 +178,7 @@ Loads an external repository and handles it like a [category](#categories).
         "type": "repository",
         "source": "https://mkloubert.github.io/templates/vs-deploy.json",
 
-        "description": "This link will be displayed AFTER 'Repository 2'",
+        "description": "This repository will be displayed AFTER 'Repository 2'",
 
         "sortOrder": 2000
     },
@@ -187,7 +187,7 @@ Loads an external repository and handles it like a [category](#categories).
         "type": "repository",
         "source": "/path/to/a/local/repository/file.json",
 
-        "description": "This link will be displayed BEFORE 'Repository 1'",
+        "description": "This repository will be displayed BEFORE 'Repository 1'",
 
         "sortOrder": 1000
     },
