@@ -16,7 +16,7 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
                 "name": "My SFTP server",
                 "type": "each",
 
-                "description": "Deploys to 'A SFTP folder template' for each of its values.",
+                "description": "Deploys to 'Template for My SFTP server' for each of its values.",
 
                 "from": [
                     "/home/myApp/dev_envs/dev1",
