@@ -113,7 +113,7 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
 
     "Link 2": {
         "type": "link",
-        "source": "https://github.com/mkloubert",
+        "source": "/path/to/a/local/file",
 
         "description": "This link will be displayed BEFORE 'Link 1'",
 
@@ -121,4 +121,3 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
     }
 }
 ```
-
