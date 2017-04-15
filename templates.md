@@ -89,7 +89,7 @@ Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-dep
 
     "File 2": {
         "type": "file",
-        "source": "https://github.com/mkloubert",
+        "source": "/path/to/a/local/file.md",
 
         "description": "This file will be displayed BEFORE 'File 1'",
 
