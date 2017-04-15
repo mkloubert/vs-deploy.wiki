@@ -42,6 +42,8 @@ Defines a category that contains child elements.
     "Category 1": {
         "children": {
             "Category 1.1": {
+                "type": "category",
+
                 "children": {
                     "Link 1.1.a": {
                         "type": "link",
@@ -55,6 +57,8 @@ Defines a category that contains child elements.
             },
 
             "Category 2.1": {
+                "type": "category",
+
                 "children": {
                     "Link 2.1.a": {
                         "type": "link",
