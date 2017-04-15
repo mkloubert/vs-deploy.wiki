@@ -1,4 +1,4 @@
-[[Home]] >> [[Settings|Home#settings--]] >> Events
+[[Home]] >> [[Settings|Home#settings--]] >> Templates
 
 # Templates
 
