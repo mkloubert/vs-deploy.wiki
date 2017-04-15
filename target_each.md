@@ -46,6 +46,8 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
                 "user": "mkloubert",
                 "privateKey": "/users/admin/.ssh/id_rsa",
 
+                "dir": "<<< 'My SFTP server' overwrites this setting by each its values >>>",
+
                 "isHidden": true
             }
         ]
