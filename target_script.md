@@ -139,9 +139,8 @@ exports.deployWorkspace = function(args) {
 // 
 // if not defined: deployFile() is used
 exports.pullFile = function(args) {
-    return new Promise(function(resolve, reject) {
-        // your code
-    });
+    // your code to pull file
+    // similar to 'deployFile()'
 }
 
 // [OPTIONAL]
@@ -150,9 +149,8 @@ exports.pullFile = function(args) {
 // 
 // if not defined: deployWorkspace() is used
 exports.pullWorkspace = function(args) {
-    return new Promise(function(resolve, reject) {
-        // your code
-    });
+    // your code to pull package
+    // similar to 'deployWorkspace()'
 }
 ```
 
