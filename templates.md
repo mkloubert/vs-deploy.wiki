@@ -4,6 +4,8 @@
 
 Defines settings for handling templates and examples.
 
+![Screenshot Template example](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo8.gif)
+
 ```json
 {
     "deploy": {
@@ -30,5 +32,3 @@ Defines settings for handling templates and examples.
 ## Sources
 
 Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-deploy.json) file, to get idea about the structure of an repository.
-
-
