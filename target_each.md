@@ -21,7 +21,14 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
                 "from": [
                     "/home/myApp/dev_envs/dev1",
                     "/home/myApp/dev_envs/dev2",
-                    "/home/myApp/dev_envs/dev3"
+                    "/home/myApp/dev_envs/dev3",
+                    "/home/myApp/dev_envs/dev4",
+                    "/home/myApp/dev_envs/dev5",
+                    "/home/myApp/dev_envs/dev6",
+                    "/home/myApp/dev_envs/dev7",
+                    "/home/myApp/dev_envs/dev8",
+                    "/home/myApp/dev_envs/dev9",
+                    "/home/myApp/dev_envs/dev10"
                 ],
 
                 "to": [ "dir" ],
