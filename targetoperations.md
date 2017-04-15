@@ -93,23 +93,17 @@ Compiles files.
 Example of a compiler script:
 
 ```javascript
-function compile(args) {
-    return new Promise(function(resolve, reject) {
-        try {
-            // do the MAGIC here
+exports.compile = function(args) {
+    // do the MAGIC here
 
-            // if errors where occurred, fill
-            // the args.result.errors array with the
-            // error data
+    // if errors where occurred, fill
+    // the args.result.errors array with the
+    // error data
 
-            resolve();  // tell, that we haved finished
-        }
-        catch (e) {
-            reject(e);  // unhandled error
-        }
-    });
+    // return a Promise
+    // to indicate an
+    // ASYNC execution
 }
-exports.compile = compile;
 ```
 
 The `args` parameter uses the [ScriptCompilerArguments](https://mkloubert.github.io/vs-deploy/interfaces/_compilers_.scriptcompilerarguments.html) interface.
