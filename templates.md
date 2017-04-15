@@ -85,7 +85,7 @@ Defines a category that contains child elements.
 | Name | Description |
 | ---- | --------- |
 | `children` | One or more child. |
-| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css), example: `rocket` |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `category`, `cat`, `c` |
 
@@ -123,7 +123,7 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
 | Name | Description |
 | ---- | --------- |
 | `description` | An optional description for the file. |
-| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css), example: `rocket` |
 | `isDocument` | Gets if the file in an (HTML) document, that should be displayed in browser directly. Default: `(false)` |
 | `source` | The URL or path to the file. |
 | `sortOrder` | A value to sort that category. Default: `0` |
@@ -163,7 +163,7 @@ Opens a file or URL.
 | Name | Description |
 | ---- | --------- |
 | `description` | An optional description for the link. |
-| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css), example: `rocket` |
 | `source` | The URL or path of the link. |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `link`, `l`, `url`, `u` |
@@ -202,7 +202,7 @@ Loads an external repository and handles it like a [category](#categories).
 | Name | Description |
 | ---- | --------- |
 | `description` | An optional description for the repository. |
-| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css) |
+| `icon` | A custon icon. s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css), example: `rocket` |
 | `source` | The URL or path of the link. |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `repository`, `repo`, `r` |
