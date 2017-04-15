@@ -6,7 +6,7 @@ Iterates over a list of values and deploys for each of them.
 
 The following examples iterates over the 3 values of `My SFTP server` (s. `from`).
 
-The target writes its values to the `dir` property (s. `to`) of `A SFTP folder template` and starts a deployment for each of them.
+The target writes its values to the `dir` property (s. `to`) of `Template for My SFTP server` and starts a deployment for each of them.
 
 ```json
 {
@@ -26,11 +26,11 @@ The target writes its values to the `dir` property (s. `to`) of `A SFTP folder t
 
                 "to": [ "dir" ],
 
-                "targets": [ "A SFTP folder template" ]
+                "targets": [ "Template for My SFTP server" ]
             },
 
             {
-                "name": "A SFTP folder template",
+                "name": "Template for My SFTP server",
                 "type": "sftp",
                 
                 "description": "All values of 'My SFTP server' will be written to the 'dir' property of this target.",
