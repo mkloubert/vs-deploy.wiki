@@ -4,7 +4,7 @@
 
 Iterates over a list of values and deploys for each of them.
 
-The following examples iterates over the 10 values of `My SFTP server` (s. `from`).
+The following example iterates over the 10 values of `My SFTP server` (s. `from`).
 
 The target writes its values to the `dir` property (s. `to`) of `Template for My SFTP server` and starts a deployment for each of them.
 
