@@ -39,7 +39,7 @@ A script file has the following skeleton (s. [ScriptModule](https://mkloubert.gi
 // this function is REQUIRED
 exports.deployFile = function(args) {
     if (args.canceled) {
-        return;
+        return;  // cancellation requested
     }
 
     // use this to tell the extension that
@@ -61,74 +61,50 @@ exports.deployFile = function(args) {
 // by default the 'deployFile' is called for
 // each file that is submitted to this function
 exports.deployWorkspace = function(args) {
+    // you can return a Promise to
+    // execute the logic ASYNC
     return new Promise(function(resolve, reject) {
-        // tell extension that whole operation
-        // has been completed
-        var onCompleted = function(err) {
-            if (err) {
-                reject(err);
-            }
-            else {
-                resolve(args);  // send input arguments
-                                // back to the extension
-            }
-        };
-
-        args.context.once('deploy.cancel', function() {
-            args.canceled = true;
-        });
-
-        // use this to tell the extension that
-        // we begin to deploy a file
-        // from the 
-        var onBeforeDeployFile = function(fileToDeploy) {
-            if (args.deployOptions.onBeforeDeployFile) {
-                args.deployOptions.onBeforeDeployFile(args.sender, {
-                    file: fileToDeploy,
-                    target: args.target
-                });
-            }
-        };
-
-        // tell extension that a file operation
-        // has been completed
-        var onFileCompleted = function(deployedFile, err) {
-            if (args.deployOptions.onFileCompleted) {
-                args.deployOptions.onFileCompleted(args.sender, {
-                    error: err,
-                    file: deployedFile,
-                    target: args.target
-                });
-            }
-        };
+        if (args.canceled) {
+            resolve();
+            return;  // cancellation requested
+        }
 
         try {
             // iterate over the file list
             // of 'args.files' property...
-            for (var i = 0; i < args.files.length; i++) {
+            for (var fileIndex = 0; fileIndex < args.files.length; fileIndex++) {
                 if (args.canceled) {
-                    onCompleted();  // cancellation request
-                    return;
+                    resolve();  // cancellation request
+                    break;
                 }
 
-                var fileToDeploy = args.files[i];
+                var fileToDeploy = args.files[fileIndex];
 
                 try {
-                    onBeforeDeployFile(fileToDeploy);
+                    // use this to tell the extension that
+                    // we begin to deploy the current file
+                    args.onBeforeDeployFile(fileIndex);
 
                     //TODO: do the MAGIC here
+                    // 
+                    //      check for 'args.canceled' == (true)
+                    //      in each of your "important" code parts
+                    //      where deployment can be cancelled
 
-                    onFileCompleted(fileToDeploy);
+                    // tell extension that a file operation
+                    // has been completed
+                    args.onFileCompleted(fileIndex);
                 }
-                catch (e) {
-                    onFileCompleted(fileToDeploy, e);
+                catch (err) {
+                    // tel that deployment of file failed
+                    args.onFileCompleted(fileIndex, err);
                 }
             }
 
-            onCompleted();
+            resolve();  // no unhandled errors
         }
         catch (e) {
-            onCompleted(e);
+            reject(e);  // deployment failed
         }
     });
 }
