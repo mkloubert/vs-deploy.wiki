@@ -39,18 +39,6 @@ A script file has the following skeleton (s. [ScriptModule](https://mkloubert.gi
 // this function is REQUIRED
 exports.deployFile = function(args) {
     return new Promise(function(resolve, reject) {
-        // tell extension that whole operation
-        // has been completed
-        var onCompleted = function(err) {
-            if (err) {
-                reject(err);
-            }
-            else {
-                resolve(args);  // send input arguments
-                                // back to the extension
-            }
-        };
-
         args.context.once('deploy.cancel', function() {
             args.canceled = true;
         });
@@ -60,26 +48,17 @@ exports.deployFile = function(args) {
             return;
         }
 
-        // use this to tell the extension that
-        // we begin to deploy the file
-        var onBeforeDeploy = function() {
-            if (args.deployOptions.onBeforeDeploy) {
-                args.deployOptions.onBeforeDeploy(args.sender, {
-                    file: args.file,
-                    target: args.target
-                });
-            }
-        };
-
         try {
-            onBeforeDeploy();
+            // use this to tell the extension that
+            // we begin to deploy the file
+            args.onBeforeDeploy('Name of the destination, like a path or URL');
 
             //TODO: do the MAGIC here
 
-            onCompleted();
+            resolve();
         }
         catch (e) {
-            onCompleted(e);
+            reject(e);
         }
     });
 }
