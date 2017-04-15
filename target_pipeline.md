@@ -53,58 +53,40 @@ A script file has the following skeleton (s. [PipelineModule](https://mkloubert.
 // 
 // do pipe the original files, you got from pipeline,
 // to a new location, like a temporary directory, e.g.
-function pipe(args) {
-    return new Promise((resolve, reject) => {
-        // tell the "pipeline"
-        // that we have finished here
-        var completed = function(err, canceled) {
-            args.canceled = canceled;
+exports.pipe = function(args) {
+    // update "args.baseDirectory" with the new
+    // target root directory, like a temporary folder
+    // so the target will be able to resolve
+    // relative file paths, e.g.
 
-            if (err) {
-                reject(err);
-            }
-            else {
-                resolve(args);
-            }
-        };
+    var newFileList = [];
+    for (var i = 0; i < args.files.length; i++) {
+        if (args.context.isCancelling()) {
+            // user started a "cancellation request"
+            // so we stop here and tell that we
+            // have canceled 
 
-        try {
-            // update "args.baseDirectory" with the new
-            // target root directory, like a temporary folder
-            // so the target will be able to resolve
-            // relative file paths, e.g.
-
-            var newFileList = [];
-            for (var i = 0; i < args.files.length; i++) {
-                if (args.context.isCancelling()) {
-                    // user started a "cancellation request"
-                    // so we stop here and tell that we
-                    // have canceled 
-                    completed(null, true);
-                    return;
-                }
-
-                var originalFile = args.files[i];
-
-                // do the MAGIC here
-                // and process 'originalFile'
-                // to a new file and
-                // write its full path, that is inside "args.baseDirectory",
-                // to 'newFileList'
-            }
-
-            // update the file list that will be
-            // send by pipeline to defined target
-            args.files = newFileList;
-
-            completed();  // all fine
+            return;
         }
-        catch (e) {
-            completed(e);  // oops, an error!
-        }
-    });
+
+        var originalFile = args.files[i];
+
+        // do the MAGIC here
+        // and process 'originalFile'
+        // to a new file and
+        // write its full path, that is inside "args.baseDirectory",
+        // to 'newFileList'
+    }
+
+    // update the file list that will be
+    // send by pipeline to defined target
+    args.files = newFileList;
+
+    // return a Promise
+    // if you do the job
+    // ASYNC
+    // instead of nothing
 }
-exports.pipe = pipe;
 
 // [OPTIONAL]
 // 
@@ -112,19 +94,13 @@ exports.pipe = pipe;
 // were processed by target
 // 
 // here you can do things like cleanups, e.g.
-function onPipeCompleted(args, err) {
-    return new Promise((resolve, reject) => {
-        try {
-            // do the MAGIC here
+exports.onPipeCompleted = function(args, err) {
+    // do the MAGIC here
 
-            resolve(args);  // all fine
-        }
-        catch (e) {
-            reject(e);  // oops, an error!
-        }
-    });
+    // return a Promise for
+    // an ASYNC execution
+    // instead of nothing
 }
-exports.onPipeCompleted = onPipeCompleted;
 ```
 
 ### args parameters
