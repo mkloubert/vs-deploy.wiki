@@ -29,7 +29,7 @@ Defines settings for handling templates and examples.
 
 <sup>* supports [[placeholders|values]]</sup>
 
-## Sources
+## Sources / repositories
 
 Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-deploy.json) and [targets.json](https://mkloubert.github.io/templates/vs-deploy/targets.json) files, to get an idea about the structure of an repository.
 
@@ -140,6 +140,37 @@ Opens a file or URL.
     "Link 3": {
         "type": "link",
         "source": "./path/to/a/file/inside/workspace.json"
+    }
+}
+```
+
+### (External) Repositories
+
+Loads an external repository and handles it like a [category](#categories).
+
+```json
+{
+    "Repository 1": {
+        "type": "repository",
+        "source": "https://mkloubert.github.io/templates/vs-deploy.json",
+
+        "description": "This link will be displayed AFTER 'Repository 2'",
+
+        "sortOrder": 2000
+    },
+
+    "Repository 2": {
+        "type": "repository",
+        "source": "/path/to/a/local/repository/file.json",
+
+        "description": "This link will be displayed BEFORE 'Repository 1'",
+
+        "sortOrder": 1000
+    },
+
+    "Repository 3": {
+        "type": "repository",
+        "source": "./path/to/a/repository/file/inside/workspace.json"
     }
 }
 ```
