@@ -104,6 +104,11 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
         "description": "This file will be displayed BEFORE 'File 1'",
 
         "sortOrder": 1000
+    },
+
+    "Link 3": {
+        "type": "file",
+        "source": "./path/to/a/file/inside/workspace.ts"
     }
 }
 ```
@@ -130,6 +135,11 @@ Opens a file or URL.
         "description": "This link will be displayed BEFORE 'Link 1'",
 
         "sortOrder": 1000
+    },
+
+    "Link 3": {
+        "type": "link",
+        "source": "./path/to/a/file/inside/workspace.json"
     }
 }
 ```
