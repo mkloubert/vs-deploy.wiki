@@ -139,7 +139,7 @@ Opens a file or URL.
 
     "Link 3": {
         "type": "link",
-        "source": "./path/to/a/file/inside/workspace.json"
+        "source": "./path/to/a/file/inside/workspace.html"
     }
 }
 ```
