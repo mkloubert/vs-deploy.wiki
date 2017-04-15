@@ -65,11 +65,6 @@ exports.deployWorkspace = function(args) {
     // indicate that this is
     // an ASYNC execution
     return new Promise(function(resolve, reject) {
-        if (args.canceled) {
-            resolve();
-            return;  // cancellation requested
-        }
-
         try {
             // iterate over the file list
             // of 'args.files' property...
