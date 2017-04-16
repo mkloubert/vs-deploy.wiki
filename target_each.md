@@ -85,7 +85,7 @@ Instead of defining an array for the `from` property, you can define a string wi
 }
 ```
 
-You can load data from local or shared network folder, a HTTP(s) (`http://` / `https://`), FTP (`ftp://`) or SFTP (`sftp://`) server.
+You can load data from local or shared network folder, a HTTP(s) (`http://` / `https://`), FTP (`ftp://`) or SFTP (`sftp://`) server. URLs also supports credentials (if required).
 
 ## How it works
 
