@@ -16,8 +16,6 @@ The target writes the values of its objects to the `host`, `user` and `password`
                 "name": "My SFTP server",
                 "type": "each",
 
-                "description": "Deploys to 'Template for My SFTP server' for each of its values.",
-
                 "from": [
                     {
                         "host": "host1.example.com",
