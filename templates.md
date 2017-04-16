@@ -86,9 +86,9 @@ Defines a category that contains child elements.
 | ---- | --------- |
 | `children` | One or more child. |
 | `icon` | A custon icon (s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css)). Default: `file-directory` |
-| `requires` | An optional value that defines the minimum version of the extension, which is required to display that category. Example: `8.0.0` |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `category`, `cat`, `c` |
+| `$requires$` | An optional value that defines the minimum version of the extension, which is required to display that category. Example: `8.0.0` |
 
 ### Files
 
@@ -126,10 +126,10 @@ Loads a file, like a text file, [HTML](https://en.wikipedia.org/wiki/HTML) or [M
 | `description` | An optional description for the file. |
 | `icon` | A custon icon (s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css)). Default: `file-code` |
 | `isDocument` | Gets if the file in an (HTML) document, that should be displayed in browser directly. Default: `(false)` |
-| `requires` | An optional value that defines the minimum version of the extension, which is required to display that file. Example: `8.0.0` |
 | `source` | The URL or path to the file. |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `file`, `f` |
+| `$requires$` | An optional value that defines the minimum version of the extension, which is required to display that file. Example: `8.0.0` |
 
 ### Links
 
@@ -166,10 +166,10 @@ Opens a file or URL.
 | ---- | --------- |
 | `description` | An optional description for the link. |
 | `icon` | A custon icon (s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css)). Default: `link-external` |
-| `requires` | An optional value that defines the minimum version of the extension, which is required to display that link. Example: `8.0.0` |
 | `source` | The URL or path of the link. |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `link`, `l`, `url`, `u` |
+| `$requires$` | An optional value that defines the minimum version of the extension, which is required to display that link. Example: `8.0.0` |
 
 ### (External) Repositories
 
@@ -206,7 +206,7 @@ Loads an external repository and handles it like a [category](#categories).
 | ---- | --------- |
 | `description` | An optional description for the repository. |
 | `icon` | A custon icon (s. [octicons.css](https://github.com/Microsoft/vscode/blob/master/src/vs/base/browser/ui/octiconLabel/octicons/octicons.css)). Default: `database` |
-| `requires` | An optional value that defines the minimum version of the extension, which is required to display that repository. Example: `8.0.0` |
 | `source` | The URL or path of the link. |
 | `sortOrder` | A value to sort that category. Default: `0` |
 | `type` | Possible values: `repository`, `repo`, `r` |
+| `$requires$` | An optional value that defines the minimum version of the extension, which is required to display that repository. Example: `8.0.0` |
