@@ -13,36 +13,36 @@ The target writes the values of its objects to the `host`, `user` and `password`
     "deploy": {
         "targets": [
             {
-                "name": "My SFTP server",
-                "type": "each",
+                "name": "My FTP server",
+                "type": "map",
 
                 "from": [
                     {
-                        "host": "host1.example.com",
+                        "host": "ftp1.example.com",
                         
                         "user": "user1",
                         "password": "password1" 
                     },
 
                     {
-                        "host": "host2.example.com",
+                        "host": "ftp2.example.com",
                         
                         "user": "user2",
                         "password": "password2" 
                     }
                 ],
 
-                "targets": [ "Template for My SFTP server" ]
+                "targets": [ "Template for My FTP server" ]
             },
 
             {
-                "name": "Template for My SFTP server",
-                "type": "sftp",
+                "name": "Template for My FTP server",
+                "type": "ftp",
                 "dir": "/home/myApp",
 
-                "host": "NO NEED TO SET, because it is done by 'My SFTP server'",
-                "user": "NO NEED TO SET, because it is done by 'My SFTP server'",
-                "password": "NO NEED TO SET, because it is done by 'My SFTP server'",
+                "host": "NO NEED TO SET, because it is done by 'My FTP server'",
+                "user": "NO NEED TO SET, because it is done by 'My FTP server'",
+                "password": "NO NEED TO SET, because it is done by 'My FTP server'",
 
                 "isHidden": true
             }
