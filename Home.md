@@ -68,10 +68,12 @@ Add a `deploy` section:
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `events` | Defines one or more global events. (s. [[Events|events]]) |
+| `fastCheckForIgnores` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for patterns defined in `ignore` property. Default: `(false)` |
 | `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for packages by default. Default: `(false)` |
 | `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for packages by default. Default: `(false)` |
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
+| `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
 | `imports` | One or more settings to import (s. [[Imports|imports]]). |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `name` | A custom machine name. |
@@ -81,6 +83,7 @@ Add a `deploy` section:
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
 | `showDeployResultInStatusBar` | Show an item in the status bar after deployment or not. Default: `(false)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
+| `showWarningIfIgnored` | If `(true)`, this will show a warning message for each file that is trying to be deployed. Default: `(true)` |
 | `showWarningsForNonExistingTargets` | Indicates if a warning popup / notification should be displayed if targets do not exist. Default: `(false)` |
 | `startApi` | Starts the REST API or not (requires [vs-rest-api](https://github.com/mkloubert/vs-rest-api)). Default: `(false)` |
 | `startCronJobs` | Starts the cron jobs or not (requires [vs-cron](https://github.com/mkloubert/vs-cron)). Default: `(false)` |
