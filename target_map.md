@@ -61,10 +61,7 @@ An external file must have the following format:
 
 ```json
 {
-    "host": "ftp7.example.com",
-                        
-     "user": "user7",
-     "password": "password7" 
+    //... properties with their values
 }
 ```
 
