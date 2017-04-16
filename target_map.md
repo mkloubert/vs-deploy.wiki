@@ -26,7 +26,7 @@ The target writes the values of this objects to the `host`, `user` and `password
 
                     "E:/data/for/ftp2/from/a/file.json",
                     "./data/for/ftp3/from/a/file/inside/workspace.json",
-                    "https://cdn.example.com@user:password/data/for/ftp4/from/http/server.json",
+                    "https://cdn.example.com/data/for/ftp4/from/http/server.json",
                     "ftp://cdn.example.com@user:password/data/for/ftp5/from/ftp/server.json",
                     "sftp://cdn.example.com@user:password/data/for/ftp6/from/sftp/server.json",
 
