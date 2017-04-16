@@ -64,7 +64,7 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 
 <sup>* supports [[placeholders|values]]</sup>
 
-## External source
+## External sources
 
 Instead of defining an array for in the `from` property, you can define a string with path or URL to an external JSON file with data to iterate over.
 
