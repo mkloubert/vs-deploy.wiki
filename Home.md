@@ -217,7 +217,7 @@ There also some special target types you can use:
 | ---- | --------- |:--:|
 | [batch](target_batch) | Deploys to one or more other target. |
 | [each](target_each) | Iterates over a list of values and deploys for each of them. |
-| [map](target_map) | Iterates over a list of objects that contains properties (and their values) and deploys for each of them. |
+| [map](target_map) | Iterates over a list of object that contains properties (and their values) and deploys for each of them. |
 | [pipeline](target_pipeline) | Pipes a list of sources files to a new destination, by using a script and sends the new file list to a target. |
 | [test](target_test) | A mock deployer, which is a good tool to check package configuration(s). | :heavy_check_mark: |
 
