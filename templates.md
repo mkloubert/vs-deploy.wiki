@@ -31,7 +31,7 @@ Defines settings for handling templates and examples.
 
 ## Sources / repositories
 
-Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-deploy.json) and [targets.json](https://mkloubert.github.io/templates/vs-deploy/targets.json) files, to get an idea about the structure of an repository.
+Have a look at the [vs-deploy.json](https://mkloubert.github.io/templates/vs-deploy.json) and [targets.json](https://mkloubert.github.io/templates/vs-deploy/targets.json) files, to get an idea about the structure of a repository.
 
 ### Categories
 
