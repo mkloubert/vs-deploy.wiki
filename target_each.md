@@ -64,6 +64,29 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 
 <sup>* supports [[placeholders|values]]</sup>
 
+## External source
+
+Instead of defining an array for the `from` property, you can define a string with path or URL to an external JSON file with data to iterate over.
+
+```
+{
+    "deploy": {
+        "targets": [
+            {
+                // ...
+
+                "from": "<PATH OR URL TO EXTERNAL JSON FILE>",
+
+                // ...
+            },
+
+            // ...
+    }
+}
+```
+
+You can load data from local or shared network folder, a HTTP(s) (`http://` / `https://`), FTP (`ftp://`) or SFTP (`sftp://`) server.
+
 ## How it works
 
 The following [TypeScript](https://www.typescriptlang.org) code demonstrates how the target works in general:
