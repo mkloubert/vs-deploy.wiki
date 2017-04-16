@@ -24,11 +24,17 @@ The target writes the values of this objects to the `host`, `user` and `password
                         "password": "password1" 
                     },
 
+                    "E:/data/for/ftp2/from/a/file.json",
+                    "./data/for/ftp3/from/a/file/inside/workspace.json",
+                    "https://cdn.example.com@user:password/data/for/ftp4/from/http/server.json",
+                    "ftp://cdn.example.com@user:password/data/for/ftp5/from/ftp/server.json",
+                    "sftp://cdn.example.com@user:password/data/for/ftp6/from/sftp/server.json",
+
                     {
-                        "host": "ftp2.example.com",
+                        "host": "ftp7.example.com",
                         
-                        "user": "user2",
-                        "password": "password2" 
+                        "user": "user7",
+                        "password": "password7" 
                     }
                 ],
 
@@ -53,7 +59,7 @@ The target writes the values of this objects to the `host`, `user` and `password
 
 | Name | Description |
 | ---- | --------- |
-| `from` | A list of objects with properties and their values which should be written to the targets defined in `targets`. |
+| `from` | A list of objects (and/or paths / URLs to JSON files) with properties and their values which should be written to the targets defined in `targets`. |
 | `targets` | One or more target (name) to deploy. |
 | `usePlaceholders` | Use [[placeholders|values]] for the source values or not. |
 
