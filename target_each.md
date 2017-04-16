@@ -63,3 +63,32 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 | `usePlaceholders` | Use [[placeholders|values]] for the source values or not. |
 
 <sup>* supports [[placeholders|values]]</sup>
+
+## How it works
+
+The following [TypeScript](https://www.typescriptlang.org) code demonstrates how the target works in general:
+
+```typescript
+// iterate over "real" targets
+// as defined in 'targets'
+targets.forEach(currentTarget => {
+    // set values
+    // as defined in 'from'
+    from.forEach(value => {
+        // clone 'currentTarget'
+        // to 'clonedTarget'
+
+        // fill properties of 'clonedTarget'
+        // as defined in 'to'
+        // with 'value'
+        to.forEach(property => {
+            clonedTarget[property] = value;
+        });
+
+        // deploy 'clonedTarget'
+    });
+});
+
+let numberOfExecutions = targets.length *
+                         from.length;
+```
