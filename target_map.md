@@ -2,7 +2,7 @@
 
 # map
 
-Iterates over a list of objects that contains properties (and their values) and deploys for each of them (similar to [[each|target_each]]).
+Iterates over a list of objects that contain properties (and their values) and deploys for each of them (similar to [[each|target_each]]).
 
 The following example iterates over the 2 objects of `My SFTP server` (s. `from`).
 
