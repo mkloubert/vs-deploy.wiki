@@ -57,6 +57,14 @@ The target writes the values of this objects to the `host`, `user` and `password
 }
 ```
 
+| Name | Description |
+| ---- | --------- |
+| `from` | A list of objects (and/or paths / URLs to JSON files) with properties and their values which should be written to the targets defined in `targets`. |
+| `targets` | One or more target (name) to deploy. |
+| `usePlaceholders` | Use [[placeholders|values]] for the source values or not. |
+
+## External sources
+
 An external file must have the following format:
 
 ```json
@@ -70,13 +78,6 @@ or
 ```json
 "<SOURCE OF A NESTED FILE WITH DATA>"
 ```
-
-| Name | Description |
-| ---- | --------- |
-| `from` | A list of objects (and/or paths / URLs to JSON files) with properties and their values which should be written to the targets defined in `targets`. |
-| `targets` | One or more target (name) to deploy. |
-| `usePlaceholders` | Use [[placeholders|values]] for the source values or not. |
-
 
 ## How it works
 
