@@ -68,7 +68,7 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 
 Instead of defining an array in the `from` property, you can define a string with path or URL to an external JSON file with data to iterate over.
 
-```
+```json
 {
     "deploy": {
         "targets": [
