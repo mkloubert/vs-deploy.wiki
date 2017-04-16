@@ -57,6 +57,23 @@ The target writes the values of this objects to the `host`, `user` and `password
 }
 ```
 
+An external file must have the following format:
+
+```json
+{
+    "host": "ftp7.example.com",
+                        
+     "user": "user7",
+     "password": "password7" 
+}
+```
+
+or
+
+```json
+"<SOURCE OF A NESTED FILE WITH DATA>"
+```
+
 | Name | Description |
 | ---- | --------- |
 | `from` | A list of objects (and/or paths / URLs to JSON files) with properties and their values which should be written to the targets defined in `targets`. |
