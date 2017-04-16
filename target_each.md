@@ -2,7 +2,7 @@
 
 # Each / loop
 
-Iterates over a list of values and deploys for each of them.
+Iterates over a list of values and deploys for each of them (similar to [[map|target_map]]).
 
 The following example iterates over the 10 values of `My SFTP server` (s. `from`).
 
