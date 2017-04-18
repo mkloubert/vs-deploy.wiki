@@ -46,7 +46,8 @@ exports.deployFile = function(args) {
     // we begin to deploy the file
     args.onBeforeDeploy('Optional name of the destination, like a path or URL of the current file');
 
-    //TODO: do the MAGIC here
+    //TODO: deploy the file in
+    //      'args.file'
     // 
     //      check for 'args.canceled' == (true)
     //      in each of your "important" code parts
