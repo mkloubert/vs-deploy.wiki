@@ -12,7 +12,10 @@ Defines settings for handling templates and examples.
         "templates": {
             "sources": [
                 "https://example.com/vs-deploy/my-templates-from-web.json",
-                "E:/vs-deploy/my-local-templates.json"
+                "E:/vs-deploy/my-local-templates.json",
+                "sftp://example.com@user:password/vs-deploy/my-templates-from-sftp-server.json",
+                "./a/project/repository/inside/workspace.json",
+                "ftp://example.com@user:password/vs-deploy/my-templates-from-FTP-server.json"
             ]
         }
     }
