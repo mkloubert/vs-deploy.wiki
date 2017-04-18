@@ -16,7 +16,9 @@ Defines settings for handling templates and examples.
                 "sftp://example.com@user:password/vs-deploy/my-templates-from-sftp-server.json",
                 "./a/project/repository/inside/workspace.json",
                 "ftp://example.com@user:password/vs-deploy/my-templates-from-FTP-server.json"
-            ]
+            ],
+
+            "allowUnparsedDocuments": true
         }
     }
 }
