@@ -78,11 +78,11 @@ or
 ```json
 [
     {
-        //... properties of FIRST
+        //... properties of FIRST object
     },
 
     {
-        //... properties of SECOND
+        //... properties of SECOND object
     },
 
     "<SOURCE OF A NESTED FILE WITH DATA>"
