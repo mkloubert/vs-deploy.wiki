@@ -200,7 +200,7 @@ exports.execute = function(args) {
     // above 'args.options' would contain
     // 5979 as value
 
-    // return NOTHING to indicatea Promise
+    // return NOTHING or a Promise
     // to indicate an ASYNC execution
 }
 ```
