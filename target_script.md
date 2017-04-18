@@ -70,7 +70,7 @@ exports.deployWorkspace = function(args) {
             // of 'args.files' property...
             for (var fileIndex = 0; fileIndex < args.files.length; fileIndex++) {
                 if (args.canceled) {
-                    resolve();  // cancellation request
+                    // cancellation request
                     break;
                 }
 
