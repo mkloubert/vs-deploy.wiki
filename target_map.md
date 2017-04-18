@@ -76,6 +76,22 @@ An external file must have the following format:
 or
 
 ```json
+[
+    {
+        //... properties of FIRST
+    },
+
+    {
+        //... properties of SECOND
+    },
+
+    "<SOURCE OF A NESTED FILE WITH DATA>"
+]
+```
+
+or
+
+```json
 "<SOURCE OF A NESTED FILE WITH DATA>"
 ```
 
