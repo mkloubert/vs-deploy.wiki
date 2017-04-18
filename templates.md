@@ -25,7 +25,7 @@ Defines settings for handling templates and examples.
 | `footer`<sup>*</sup> | Path or URL to a HTML footer that should be inserted at the beginning inside the BODY tag of each (default) HTML document. |
 | `header`<sup>*</sup> | Path or URL to a HTML header that should be inserted at the beginning inside the BODY tag of each (default) HTML document. |
 | `showDefaults` | Show default sources or not. Default: `(true)` |
-| `sources` | A list of one or more additional [source](#sources). |
+| `sources` | A list of one or more additional [source](#sources--repositories). |
 
 <sup>* supports [[placeholders|values]]</sup>
 
