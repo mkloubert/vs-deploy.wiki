@@ -44,8 +44,8 @@ Deploys to a FTP server.
 | `pasvTimeout` | How long (in milliseconds) to wait for a PASV data connection to be established. Default: `10000` |`ftp` |
 | `port` | The TCP port of the server. Default: `21` or `990` (`secure` = `(true)`) | _(all)_ |
 | `secure` | Use secure connection or not. Default: `(false)` |`ftp` |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
-| `transformerOptions` | Optional data for the transformer script. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. | _(all)_ |
+| `transformerOptions` | Optional data for the transformer script. | _(all)_ |
 | `user` | Username. Default: `anonymous` | _(all)_ |
 
 <sup>* supports [[placeholders|values]]</sup>
