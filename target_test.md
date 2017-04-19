@@ -22,6 +22,7 @@ This is a good tool to check package configuration.
 
 | Name | Description |
 | ---- | --------- |
+| `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is handled. |
 | `transformerOptions` | Optional data for the transformer script. |
 
