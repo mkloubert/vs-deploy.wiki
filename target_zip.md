@@ -25,6 +25,7 @@ Deploys to a ZIP file.
 
 | Name | Description |
 | ---- | --------- |
+| `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `fileName`<sup>*</sup> | The custom filename to use. Otherwise an automatic filename is generated. |
 | `open` | Open file after is been created or not. Default: `(true)` |
 | `target`<sup>*</sup> | The target directory of the new ZIP file. Default: `./` |
