@@ -29,6 +29,7 @@ Deploys to a local folder or a shared folder (like SMB) inside your LAN.
 
 | Name | Description |
 | ---- | --------- |
+| `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `dir`<sup>*</sup> | The target directory. |
 | `empty` | Empty target directory BEFORE deploy or not. Default: `(false)` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is saved / after it has been loaded. |
