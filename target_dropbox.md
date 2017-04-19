@@ -24,6 +24,7 @@ Uploads files to a DropBox folder.
 
 | Name | Description |
 | ---- | --------- |
+| `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `dir` | The target directory inside the folder. Default: `/` |
 | `empty` | Empty target directory BEFORE upload files or not. Default: `(false)` |
 | `token` | The generated access token from [App Console](https://www.dropbox.com/developers/apps). |
