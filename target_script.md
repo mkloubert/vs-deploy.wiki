@@ -26,6 +26,7 @@ Deploys via a JS script.
 
 | Name | Description |
 | ---- | --------- |
+| `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `options` | Optional value for the execution. |
 | `script`<sup>*</sup> | The script file to exeute. Default: `./deploy.js` |
 
