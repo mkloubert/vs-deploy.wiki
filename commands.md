@@ -52,7 +52,7 @@ Defines one or more commands that should be available in VS Code.
 ## Example
 
 ```javascript
-function execute(args) {
+exports.execute = function(args) {
     return new Promise(function(resolve, reject) {
         try {
             // s. https://code.visualstudio.com/Docs/extensionAPI/vscode-api
@@ -78,14 +78,18 @@ function execute(args) {
             // HINT: the 'globalState' itself cannot be changed, but its properties!
             args.globalState.mycommand = 171081; 
 
-            resolve();
+            resolve(666);  // 666 is the optional
+                           // result of the command
         }
         catch (e) {
             reject(e);
         }
     });
+
+    // you also can return the result
+    // directly instead of using a Promise
+    // if your command runs SYNC
 }
-exports.execute = execute;
 ```
 
 ### args
