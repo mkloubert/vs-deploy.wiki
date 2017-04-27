@@ -484,7 +484,7 @@ Each received file can be validated before it is saved, by using a script.
 An example of a "validator script":
 
 ```javascript
-function validate(args) {
+exports.validate = function(args) {
     return new Promise(function(resolve, reject) {
         // take all, but "wwwroot/lib/jquery/LICENSE.txt"
         resolve('wwwroot/lib/jquery/LICENSE.txt' != args.value.name);
@@ -494,7 +494,6 @@ function validate(args) {
         //      for the file
     });
 }
-exports.validate = validate;
 ```
 
 ##### args
