@@ -113,8 +113,8 @@ Settings for Linux/UNIX based targets.
 The following example will execute commands on a [Linux](https://en.wikipedia.org/wiki/Linux) server:
 
 1. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command BEFORE a file is uploaded
-2. Executes [touch](http://linuxcommand.org/man_pages/touch1.html) command AFTER a file has been uploaded uploaded
-3. Executes [chmod](http://linuxcommand.org/man_pages/chmod1.html) command AFTER a file has been uploaded uploaded
+2. Executes [touch](http://linuxcommand.org/man_pages/touch1.html) command AFTER a file has been uploaded
+3. Then executes [chmod](http://linuxcommand.org/man_pages/chmod1.html) command
 
 ```json
 {
