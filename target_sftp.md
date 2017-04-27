@@ -99,7 +99,7 @@ Settings for Linux/UNIX based targets.
 
                 "modes": {
                     "(\\.html)$": 777,
-                    "(\\.php)$": 777,
+                    "(\\.php)$": 666,
                 }
             }
         ]
