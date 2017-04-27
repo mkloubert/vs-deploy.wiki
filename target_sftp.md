@@ -30,6 +30,7 @@ Deploys to a SFTP server.
 | ---- | --------- |
 | `agent`<sup>*</sup> | Name or path to ssh-agent for ssh-agent-based user authentication. s. [ssh2 module](https://github.com/mscdex/ssh2#client-methods) |
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
+| `beforeUpload` | One or more [command to execute](#execute-commands-on-server) BEFORE a file is going to be uploaded. |
 | `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `dir` | The remote directory on the server. Default: `/` |
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
@@ -44,8 +45,9 @@ Deploys to a SFTP server.
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
 | `transformerOptions` | Optional data for the transformer script. |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
-| `user` | Username. Default: `anonymous` |
 | `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
+| `uploaded` | One or more [command to execute](#execute-commands-on-server) AFTERa file has been uploaded. |
+| `user` | Username. Default: `anonymous` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
