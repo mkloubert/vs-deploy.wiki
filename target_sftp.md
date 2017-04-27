@@ -105,3 +105,65 @@ Settings for Linux/UNIX based targets.
     }
 }
 ```
+
+### Execute commands on server
+
+The following example will execute commands on a [Linux](https://en.wikipedia.org/wiki/Linux) server:
+
+1. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command BEFORE a file is uploaded
+2. Executes [touch](http://linuxcommand.org/man_pages/touch1.html) command AFTER a file has been uploaded uploaded
+3. Executes [chmod](http://linuxcommand.org/man_pages/chmod1.html) command AFTER a file has been uploaded uploaded
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+
+                "host": "myhost.examples.com",
+                "dir": "/my_package_files",
+
+                "user": "tester", "password": "P@ssword123!",
+
+                "beforeUpload": [
+                    "rm ${remote_file}"
+                ],
+                "uploaded": [
+                    "touch -t ${mtime_touch} ${remote_file}",
+                    "chmod ${mode} ${remote_file}"
+                ]
+            }
+        ]
+    }
+}
+```
+
+The following placeholder / variables are supported:
+
+| Name | Description | Example |
+| ---- | --------- | --------- |
+| `atime_iso` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `atime_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `atime_touch` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `atime_touch_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `atime_unix` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `atime_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `birthtime_iso` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `birthtime_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `birthtime_touch` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `birthtime_touch_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `birthtime_unix` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `birthtime_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `ctime_iso` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `ctime_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `ctime_touch` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `ctime_touch_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `ctime_unix` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `ctime_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `mtime_iso` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `mtime_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `mtime_touch` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `mtime_touch_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `mtime_unix` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `mtime_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
