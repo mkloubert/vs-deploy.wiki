@@ -129,6 +129,7 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 "beforeUpload": [
                     "rm ${remote_file}"
                 ],
+
                 "uploaded": [
                     "touch -t ${mtime_touch} ${remote_file}",
                     "chmod ${mode} ${remote_file}"
