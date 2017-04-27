@@ -90,10 +90,9 @@ Settings for Linux/UNIX based targets.
         "targets": [
             {
                 "type": "sftp",
-                "name": "My SFTP folder",
 
+                "host": "myhost.examples.com",
                 "dir": "/my_package_files",
-                "host": "localhost",
 
                 "user": "tester", "password": "P@ssword123!",
 
