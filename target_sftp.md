@@ -35,6 +35,7 @@ Deploys to a SFTP server.
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host` | The host address of the server. Default: `127.0.0.1` |
+| `modes` | An octal value that defines the [chmod](https://en.wikipedia.org/wiki/Chmod) access permission value for the targets files on server. This can also be an object: The properties are [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) that checks the target file path and if matching, the value of a matching property will be used as access value (s. [Modes for specific files](#modes-for-specific-files)). |
 | `password` | Password |
 | `port` | The TCP port of the server. Default: `22` |
 | `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
@@ -48,7 +49,18 @@ Deploys to a SFTP server.
 
 <sup>* supports [[placeholders|values]]</sup>
 
-## Using key file
+## unix
+
+Settings for Linux/UNIX based targets.
+
+| Name | Description |
+| ---- | --------- |
+| `convertCRLF` | Convert CR+LF (`\r\n`) to LF (`\n`) in text files for target or not. Default: `(false)` |
+| `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use (s. [Buffer.toString()](https://nodejs.org/api/buffer.html#buffer_buf_tostring_encoding_start_end) for more information). Default: `ascii` |
+
+## Examples
+
+### Using key file
 
 ```json
 {
@@ -70,11 +82,27 @@ Deploys to a SFTP server.
 }
 ```
 
-## unix
+### Modes for specific files
 
-Settings for Linux/UNIX based targets.
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My SFTP folder",
 
-| Name | Description |
-| ---- | --------- |
-| `convertCRLF` | Convert CR+LF (`\r\n`) to LF (`\n`) in text files for target or not. Default: `(false)` |
-| `encoding` | The encoding (like `ascii` or `utf8`) for the conversion to use (s. [Buffer.toString()](https://nodejs.org/api/buffer.html#buffer_buf_tostring_encoding_start_end) for more information). Default: `ascii` |
+                "dir": "/my_package_files",
+                "host": "localhost",
+
+                "user": "tester", "password": "P@ssword123!",
+
+                "modes": {
+                    "(\\.html)$": 777,
+                    "(\\.php)$": 777,
+                }
+            }
+        ]
+    }
+}
+```
