@@ -39,7 +39,7 @@ Deploys to a SFTP server.
 | `modes` | An octal value that defines the [chmod](https://en.wikipedia.org/wiki/Chmod) access permission value for the targets files on server. This can also be an object: The properties are [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) that checks the target file path and if matching, the value of a matching property will be used as access value (s. [Modes for specific files](#modes-for-specific-files)). |
 | `password` | Password |
 | `port` | The TCP port of the server. Default: `22` |
-| `privateKey` | The path to the private key file, if authentification should be done via SSH key. |
+| `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
 | `readyTimeout` | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
