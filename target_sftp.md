@@ -32,6 +32,8 @@ Deploys to a SFTP server.
 | `agentForward` | Set to `(true)` to use OpenSSH agent forwarding (`auth-agent@openssh.com`) for the life of the connection. `agent` property must also be set to use this feature. Default: `(false)` |
 | `beforeUpload` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a file is going to be uploaded. |
 | `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
+| `closing` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a connection is going to be closed. |
+| `connected` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a connection has been established. |
 | `dir` | The remote directory on the server. Default: `/` |
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
