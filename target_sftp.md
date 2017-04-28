@@ -192,3 +192,4 @@ The following placeholder / variables are supported:
 | `remote_file` | The path of the remote file. | `/wwwroot/docs/test.html` |
 | `remote_name` | The (base) name of the remote file. | `test.html` |
 | `uid` | The owner's user ID of the local file. | `85` |
+| `user` | The name of the user as defined in the settings. | `tester` |
