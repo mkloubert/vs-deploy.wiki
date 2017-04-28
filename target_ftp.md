@@ -84,6 +84,8 @@ You can find more information in [this article](https://weblogs.asp.net/bleroy/a
 
 ### Execute commands on server
 
+This example shows how to execute [FTP commands](https://en.wikipedia.org/wiki/List_of_FTP_commands):
+
 ```json
 {
     "deploy": {
