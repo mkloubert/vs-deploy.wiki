@@ -126,6 +126,7 @@ Add the subsection `packages` and add one or more entry:
 
 | Name | Description |
 | ---- | --------- |
+| `applyValuesTo` | An object with a list of property names and their values that should be applied to that package. |
 | `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
 | `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
 | `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
@@ -379,6 +380,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
+| `applyValuesTo` | An object with a list of property names and their values that should be applied to that target. |
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations|targetoperations]] |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations|targetoperations]] |
 | `description` | The description of the target. |
