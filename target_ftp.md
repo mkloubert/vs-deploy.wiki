@@ -116,20 +116,20 @@ The following placeholder / variables are supported:
 | Name | Description | Example |
 | ---- | --------- | --------- |
 | `atime` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
-| `atime_full` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
-| `atime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
+| `atime_full` | The [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
+| `atime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
 | `atime_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [access time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
 | `birthtime` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
-| `birthtime_full` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
-| `birthtime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
+| `birthtime_full` | The [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
+| `birthtime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
 | `birthtime_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [birth time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
 | `ctime` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
-| `ctime_full` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
-| `ctime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
+| `ctime_full` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
+| `ctime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
 | `ctime_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
 | `mtime` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
-| `mtime_full` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
-| `mtime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552.356` |
+| `mtime_full` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
+| `mtime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) with milliseconds. | `20170419125552.356` |
 | `mtime_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values). | `20170419125552` |
 | `remote_dir` | The path of the remote directory. | `/wwwroot/docs` |
 | `remote_file` | The path of the remote file. | `/wwwroot/docs/test.html` |
