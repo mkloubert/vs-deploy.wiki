@@ -114,11 +114,11 @@ Settings for Linux/UNIX based targets.
 
 The following example will execute commands on a [Linux](https://en.wikipedia.org/wiki/Linux) server:
 
-1. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command AFTER connection has been established
-2. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command BEFORE a file is uploaded
-3. Executes [touch](http://linuxcommand.org/man_pages/touch1.html) command AFTER a file has been uploaded
-4. Then executes [chmod](http://linuxcommand.org/man_pages/chmod1.html) command
-5. Executes [chown](http://linuxcommand.org/man_pages/chown1.html) command BEFORE connection is going to be closed
+1. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command AFTER connection has been established (`connected`)
+2. Executes [rm](http://linuxcommand.org/man_pages/rm1.html) command BEFORE a file is uploaded (`beforeUpload`)
+3. Executes [touch](http://linuxcommand.org/man_pages/touch1.html) command AFTER a file has been uploaded (`uploaded`)
+4. Then executes [chmod](http://linuxcommand.org/man_pages/chmod1.html) command (`uploaded`)
+5. Executes [chown](http://linuxcommand.org/man_pages/chown1.html) command BEFORE connection is going to be closed (`closing`)
 
 ```json
 {
