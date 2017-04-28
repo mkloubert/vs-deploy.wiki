@@ -135,3 +135,21 @@ The following placeholder / variables are supported:
 | `remote_file` | The path of the remote file. | `/wwwroot/docs/test.html` |
 | `remote_name` | The (base) name of the remote file. | `test.html` |
 | `user` | The name of the user as defined in the settings. | `tester` |
+
+#### closing / connected
+
+The following placeholder / variables are supported:
+
+| Name | Description | Example |
+| ---- | --------- | --------- |
+| `close_time`<sup>1</sup> | The close time. | `20170419125552` |
+| `close_time_full`<sup>1</sup> | The close time with milliseconds. | `20170419125552.356` |
+| `close_time_full_utc`<sup>1</sup> | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time with milliseconds. | `20170419125552` |
+| `close_time_utc`<sup>1</sup> | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time with milliseconds. | `20170419125552.356` |
+| `connection_time` | The connection time. | `20170419125552` |
+| `connection_time_full` | The connection time with milliseconds. | `20170419125552.356` |
+| `connection_time_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) connection time with milliseconds. | `20170419125552` |
+| `connection_time_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) connection time with milliseconds. | `20170419125552.356` |
+| `user` | The name of the user as defined in the settings. | `tester` |
+
+<sup>1: only available for `closing`</sup>
