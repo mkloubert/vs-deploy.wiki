@@ -127,6 +127,9 @@ The following placeholder / variables are supported:
 | `ctime_full` | The [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file with milliseconds. | `20170419125552.356` |
 | `ctime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file with milliseconds. | `20170419125552.356` |
 | `ctime_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [change time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file. | `20170419125552` |
+| `mode` | The file mode (octal) of the local file. | `666` |
+| `mode_full` | The full file mode (octal) of the local file. | `100666` |
+| `mode_decimal` | The file mode (decimal) of the local file. | `33206` |
 | `mtime` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file. | `20170419125552` |
 | `mtime_full` | The [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file with milliseconds. | `20170419125552.356` |
 | `mtime_full_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) [modified time](https://nodejs.org/api/fs.html#fs_stat_time_values) of the local file with milliseconds. | `20170419125552.356` |
