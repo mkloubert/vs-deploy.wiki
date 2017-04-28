@@ -200,7 +200,6 @@ The following placeholder / variables are supported:
 
 | Name | Description | Example |
 | ---- | --------- | --------- |
-
 | `close_time_iso` | The close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
 | `close_time_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
 | `close_time_touch` | The connection time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
