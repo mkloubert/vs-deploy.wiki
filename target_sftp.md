@@ -146,7 +146,7 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 ],
 
                 "closing": [
-                    "chown -R www-data:www-data /var/www/my_package_files/*"
+                    "chown -R ${user} /var/www/my_package_files/*"
                 ]
             }
         ]
