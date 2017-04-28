@@ -144,6 +144,8 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
 }
 ```
 
+#### beforeUpload / uploaded
+
 The following placeholder / variables are supported:
 
 | Name | Description | Example |
