@@ -126,9 +126,13 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 "type": "sftp",
 
                 "host": "myhost.examples.com",
-                "dir": "/my_package_files",
+                "dir": "/var/www/my_package_files",
 
                 "user": "tester", "password": "P@ssword123!",
+
+                "connected": [
+                    "rm -r /var/www/my_package_files/*"
+                ],
 
                 "beforeUpload": [
                     "rm ${remote_file}"
@@ -137,6 +141,10 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 "uploaded": [
                     "touch -t ${mtime_touch} ${remote_file}",
                     "chmod ${mode} ${remote_file}"
+                ],
+
+                "closing": [
+                    "chown -R www-data:www-data /var/www/my_package_files/*"
                 ]
             }
         ]
