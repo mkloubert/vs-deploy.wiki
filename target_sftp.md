@@ -200,12 +200,12 @@ The following placeholder / variables are supported:
 
 | Name | Description | Example |
 | ---- | --------- | --------- |
-| `close_time_iso` | The close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
-| `close_time_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
-| `close_time_touch` | The connection time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
-| `close_time_touch_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close  time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
-| `close_time_unix` | The connection time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
-| `close_time_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `close_time_iso`<sup>*</sup> | The close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `close_time_iso_utc`<sup>*</sup> | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
+| `close_time_touch`<sup>*</sup> | The connection time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `close_time_touch_utc`<sup>*</sup> | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close  time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
+| `close_time_unix`<sup>*</sup> | The connection time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
+| `close_time_unix_utc`<sup>*</sup> | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) close time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
 | `connected_time_iso` | The connection time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
 | `connected_time_iso_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) connection time in [ISO format](https://momentjs.com/docs/#/displaying/as-iso-string/). | `2017-04-19T12:55:52.356Z` |
 | `connected_time_touch` | The connection time in [touch format](http://linuxcommand.org/man_pages/touch1.html). | `201704191255.52` |
@@ -213,3 +213,5 @@ The following placeholder / variables are supported:
 | `connected_time_unix` | The connection time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
 | `connected_time_unix_utc` | The [UTC](https://en.wikipedia.org/wiki/Coordinated_Universal_Time) connection time in [UNIX format](https://en.wikipedia.org/wiki/Unix_time). | `1492606552` |
 | `user` | The name of the user as defined in the settings. | `tester` |
+
+<sup>* only available for `closing`</sup>
