@@ -81,6 +81,7 @@ Instead of defining an array in the `from` property, you can define a string wit
             },
 
             // ...
+        ]
     }
 }
 ```
