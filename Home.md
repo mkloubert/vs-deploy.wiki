@@ -380,7 +380,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
-| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders|values]]) that should be applied to that target. |
+| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders|values]]), that should be applied to that target. |
 | `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations|targetoperations]] |
 | `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations|targetoperations]] |
 | `description` | The description of the target. |
