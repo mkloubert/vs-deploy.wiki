@@ -8,8 +8,11 @@ Defines settings for the environment of the current process.
 {
     "deploy": {
         "env": {
+            "importVarsAsPlaceholders": true,
+
             "vars": {
-                "ANDROID_HOME": "${homeDir}/android/sdk"
+                "ANDROID_HOME": "${homeDir}/android/sdk",
+                "PATH": "${PATH};E:\\ant\\bin"
             }
         }
     }
