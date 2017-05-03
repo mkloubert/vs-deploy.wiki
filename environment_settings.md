@@ -1,0 +1,38 @@
+[[Home]] >> [[Settings|Home#settings--]] >> Environment settings
+
+# Environment settings
+
+Defines settings for the environment of the current process.
+
+```json
+{
+    "deploy": {
+        "env": {
+            "vars": {
+                "ANDROID_HOME": "${homeDir}/android/sdk"
+            }
+        }
+    }
+}
+```
+
+| Name | Description |
+| ---- | --------- |
+| `noPlaceholdersForTheseVars` | Defines a list of one or more variables that should NOT use [[placeholders|values]]. You also can define `(true)` to deactivate the feature for all variables. |
+| `vars` | Defines one or more additional [environment variable](#variables) for the current process. |
+
+## Variables
+
+Defines one or more envronment variable for the current process.
+
+```json
+{
+    "deploy": {
+        "env": {
+            "vars": {
+                "JAVA_HOME": "C:\\Program Files\\Java\\jdk1.8.0_51"
+            }
+        }
+    }
+}
+```
