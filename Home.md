@@ -67,6 +67,7 @@ Add a `deploy` section:
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
+| `env` | [[Settings|environment_settings]] for the environment of the current process. |
 | `events` | Defines one or more global events. (s. [[Events|events]]) |
 | `fastCheckForIgnores` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for patterns defined in `ignore` property. Default: `(false)` |
 | `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for packages by default. Default: `(false)` |
