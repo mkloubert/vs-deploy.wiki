@@ -12,7 +12,7 @@ Defines settings for the environment of the current process.
 
             "vars": {
                 "ANDROID_HOME": "${homeDir}/android/sdk",
-                "Path": "${Path};E:\\ant\\bin"
+                "Path": "E:\\ant\\bin;${Path}"
             }
         }
     }
