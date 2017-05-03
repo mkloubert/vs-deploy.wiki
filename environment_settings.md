@@ -23,7 +23,7 @@ Defines settings for the environment of the current process.
 
 ## Variables
 
-Defines one or more envronment variable for the current process.
+Defines one or more environment variable for the current process.
 
 ```json
 {
