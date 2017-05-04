@@ -34,10 +34,10 @@ Deploys to a FTP server.
 
 | Name | Description | Supported engine(s) |
 | ---- | --------- |:---------:|
-| `beforeUpload` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a file is going to be uploaded. |
+| `beforeUpload` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a file is going to be uploaded. | _(all)_ |
 | `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` | _(all)_ |
-| `closing` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a connection is going to be closed. |
-| `connected` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a connection has been established. |
+| `closing` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a connection is going to be closed. | _(all)_ |
+| `connected` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a connection has been established. | _(all)_ |
 | `dir` | The remote directory on the server. Default: `/` | _(all)_ |
 | `connTimeout` | How long (in milliseconds) to wait for the control connection to be established. Default: `10000` | `ftp` |
 | `engine` | Engine to use. Possible values are [ftp](https://github.com/mscdex/node-ftp) or [jsftp](https://github.com/sergi/jsftp). Default: `ftp` | _(all)_ |
@@ -49,7 +49,7 @@ Deploys to a FTP server.
 | `secure` | Use secure connection or not. Default: `(false)` |`ftp` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. | _(all)_ |
 | `transformerOptions` | Optional data for the transformer script. | _(all)_ |
-| `uploaded` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a file has been uploaded. |
+| `uploaded` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a file has been uploaded. | _(all)_ |
 | `user` | Username. Default: `anonymous` | _(all)_ |
 
 <sup>* supports [[placeholders|values]]</sup>
