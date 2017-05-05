@@ -426,3 +426,5 @@ function normalizePath(ctx, p) {
 That's all.
 
 Now all of your `.php` files will be encoded, except the ones defined by the [glob patterns](https://github.com/isaacs/node-glob) in the `transformerOptions.exclude` property of the upper target.
+
+**It also works for single files.**
