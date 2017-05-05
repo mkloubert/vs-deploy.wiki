@@ -10,14 +10,14 @@ The following example shows how to use a [[data transformer|transform_data]] scr
 
 The example is also compatible with all other [[targets|Home#targets-]] that support `transformer` setting.
 
-First define the path(s) of the ionCube command line tool in your `settings.json` file inside your `.vscode` folder:
+First define the path(s) of the ionCube command line tool in your `settings.json` file inside your `.vscode` folder, by using [[placeholders|values]]:
 
 ```json
 {
     "deploy": {
         // ...
 
-        values: [
+        "values": [
             {
                 "name": "ionCubePath",
                 "type": "static",
