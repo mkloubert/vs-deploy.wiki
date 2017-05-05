@@ -54,7 +54,7 @@ Then define the target to deploy to:
                     ]
                 }
             }
-        ]
+        ],
 
         // ...
     }
