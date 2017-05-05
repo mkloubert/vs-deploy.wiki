@@ -6,7 +6,7 @@
 
 ### Uglify files BEFORE deploy
 
-The following example shows how to use a [[data transformer|transform_data]] script to uglify JavaScript files with [UglifyJS](https://github.com/mishoo/UglifyJS2) BEFORE they are uploaded to a [[SFTP|target_sftp]] server.
+The following example shows how to use a [[data transformer|transform_data]] script to uglify JavaScript files with build-in [UglifyJS](https://github.com/mishoo/UglifyJS2) BEFORE they are uploaded to a [[SFTP|target_sftp]] server.
 
 The example is also compatible with all other [[targets|Home#targets-]] that support `transformer` setting.
 
