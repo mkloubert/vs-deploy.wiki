@@ -1,8 +1,8 @@
-[[Home]] >> [[Examples|Home#examples-]] >> JavaScript
+[[Home]] >> [[Examples|Home#examples-]] >> PHP
 
-# JavaScript
+# PHP
 
-## PHP
+## ionCube
 
 ### Encode files with ionCube BEFORE deploy
 
