@@ -1,4 +1,4 @@
-[[Home]] >> [[Targets|Home#examples-]] >> JavaScript
+[[Home]] >> [[Examples|Home#examples-]] >> JavaScript
 
 # JavaScript
 
