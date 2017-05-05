@@ -15,6 +15,8 @@ First setup your `settings.json` file inside your `.vscode` folder with a [[pack
 ```json
 {
     "deploy": {
+        // ...
+
         "packages": [
             {
                 "name": "My JavaScript files to uglify",
@@ -53,6 +55,8 @@ Then define the target to deploy to:
                 }
             }
         ]
+
+        // ...
     }
 }
 ```
