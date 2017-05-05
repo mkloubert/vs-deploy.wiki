@@ -8,7 +8,8 @@
    * [Targets](#targets-)
    * [Host](#host-)
    * [Quick deployment](#quick-deployment-)
-2. [Translations](#translations--)
+2. [Examples](#examples-)
+3. [Translations](#translations--)
 
 ## Settings  [[&uarr;](#table-of-contents)]
 
@@ -543,6 +544,10 @@ You can enable a button in the status bar at the bottom for "quick deployments".
     }
 }
 ```
+
+## Examples [[&uarr;](#table-of-contents)]
+
+* [[JavaScript|examples_javascript]]
 
 ## Translations  [[&uarr;](#table-of-contents)]
 
