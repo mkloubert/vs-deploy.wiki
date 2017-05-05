@@ -353,3 +353,5 @@ function normalizePath(ctx, p) {
 That's all.
 
 Now all of your `.js` files will be uglified, except the ones defined by the [glob patterns](https://github.com/isaacs/node-glob) in the `transformerOptions.exclude` property of the upper target.
+
+**It also work for single files.**
