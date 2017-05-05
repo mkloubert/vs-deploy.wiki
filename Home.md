@@ -548,6 +548,7 @@ You can enable a button in the status bar at the bottom for "quick deployments".
 ## Examples [[&uarr;](#table-of-contents)]
 
 * [[JavaScript|examples_javascript]]
+* [[PHP|examples_php]]
 
 ## Translations  [[&uarr;](#table-of-contents)]
 
