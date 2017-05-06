@@ -271,7 +271,7 @@ exports.transformData = function(ctx) {
                 tmp.tmpName({
                     keep: true,
                     prefix: 'vsd-ioncube-src-',
-                    postfix: '.js',
+                    postfix: '.php',
                 }, function(err, tempFile) {
                     if (err) {
                         rej(err);  // could not define temp
@@ -292,7 +292,7 @@ exports.transformData = function(ctx) {
                 tmp.tmpName({
                     keep: true,
                     prefix: 'vsd-ioncube-out-',
-                    postfix: '.js',
+                    postfix: '.php',
                 }, function(err, tempFile) {
                     if (err) {
                         rej(err);  // could not define temp
