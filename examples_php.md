@@ -8,7 +8,7 @@
 
 The following example shows how to use a [[data transformer|transform_data]] script to encode files with [ionCube](http://www.ioncube.com/) BEFORE they are uploaded to a [[FTP|target_ftp]] server.
 
-The example is also compatible with all other [[targets|Home#targets-]] that support `transformer` setting.
+**The example is also compatible with all other [[targets|Home#targets-]] that support `transformer` setting.**
 
 First define the path(s) of the ionCube command line tool in your `settings.json` file inside your `.vscode` folder, by using [[placeholders|values]]:
 
