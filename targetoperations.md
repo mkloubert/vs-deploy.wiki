@@ -52,6 +52,7 @@ Compiles files.
 
 | Name | Description |
 | ---- | --------- |
+| `htmlminifier` | [html-minifier](https://www.npmjs.com/package/html-minifier) |
 | `less` | [LESS](http://lesscss.org/) |
 | `pug` | [Pug](https://pugjs.org/) |
 | `script` | [Script](#script-) based compiler. |
@@ -64,6 +65,10 @@ Compiles files.
 | ---- | --------- |
 | `exclude` | A list of files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | A list of files to compile (s. [node-glob](https://github.com/isaacs/node-glob)). |
+
+##### html-minifier [[&uarr;](#options-)]
+
+s. [Options Quick Reference](https://www.npmjs.com/package/html-minifier#options-quick-reference)
 
 ##### LESS [[&uarr;](#options-)]
 
