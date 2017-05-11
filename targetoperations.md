@@ -68,7 +68,11 @@ Compiles files.
 
 ##### html-minifier [[&uarr;](#options-)]
 
-s. [Options Quick Reference](https://www.npmjs.com/package/html-minifier#options-quick-reference)
+| Name | Description |
+| ---- | --------- |
+| `files` | Default: `/**/*.html` |
+
+For more options visit [Options Quick Reference](https://www.npmjs.com/package/html-minifier#options-quick-reference).
 
 ##### LESS [[&uarr;](#options-)]
 
