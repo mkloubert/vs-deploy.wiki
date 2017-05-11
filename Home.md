@@ -92,6 +92,7 @@ Add a `deploy` section:
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `templates` | Settings for defining custom [[template / example|templates]] repositories. |
+| `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 | `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values|values]]) |
 
@@ -146,6 +147,7 @@ Add the subsection `packages` and add one or more entry:
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
+| `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in that package or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
