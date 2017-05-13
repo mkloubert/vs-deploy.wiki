@@ -37,14 +37,14 @@ The content of the file will be submitted via the request body.
 
 | Name | Description |
 | ---- | --------- |
-| `encodeUrlValues` | Encode url values with [encodeURIComponent](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) or not. Default: `(true)` |
+| `encodeUrlValues` | Encode URL values with [encodeURIComponent](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) or not. Default: `(true)` |
 | `headers` | The optional list of additional request headers to send. |
 | `method` | The HTTP method to use. Default `PUT` |
 | `password` | The optional password for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 | `submitContentType` | Submit the `Content-type` request header or not. Default: `(true)` |
 | `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
 | `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
-| `submitFile` | Submit the content of the file or not. Default: `(true)` |
+| `submitFile` | Submit the content of a file or not. Default: `(true)` |
 | `submitFileHeader` | Submit the `X-vsdeploy-file` request header that contains the path of the file that is submitted. Default: `(false)` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send. |
 | `transformerOptions` | Optional data for the transformer script. |
