@@ -55,7 +55,9 @@ The content of the file will be submitted via the request body.
 
 ## Placeholders
 
-As you can see in the setting example, `headers` and `url` can use placeholders:
+As you can see in the setting example, `headers` and `url` can use [[placeholders|values]] from your settings.
+
+The following values are also available:
 
 | Name | Description | Example |
 | ---- | --------- | --------- |
@@ -66,5 +68,3 @@ As you can see in the setting example, `headers` and `url` can use placeholders:
 | `VSDeploy-File-Size` | The size of the file that is submitted. | `5979` |
 | `VSDeploy-File-Time-Changed` | The time the file that is submitted has been changed. | `Fri, 23 Sep 2016 05:09:00 GMT` |
 | `VSDeploy-File-Time-Created` | The time the file that is submitted has been created. | `Mon, 05 Sep 2016 23:09:00 GMT` |
-
-All **placeholders are case insensitive**.
