@@ -35,6 +35,28 @@ The content of the file will be submitted via the request body.
 }
 ```
 
+Instead of submitting the file contents in the request body, a GET request can supply file metadata to a locally running server.
+
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "http",
+                "name": "My Local Webserver",
+                "description": "A HTTP service that is running locally, e.g.",
+
+                "url": "http://localhost/webdav/?file=file:${workspaceRoot}${VSDeploy-File}&path=/${VSDeploy-File-Root}",
+                "method": "GET",
+                "encodeUrlValues": false,
+                "submitFile": false,
+                "user": "mkloubert", "password": "P@ssword123!"
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `encodeUrlValues` | Encode URL values with [encodeURIComponent](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) or not. Default: `(true)` |
