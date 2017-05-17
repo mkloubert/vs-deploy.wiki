@@ -145,6 +145,8 @@ Add the subsection `packages` and add one or more entry:
 | `name` | The name of the package. |
 | `noNodeModules` | Exclude `node_modules` directory by default or not. Default: `(false)` |
 | `platforms` | One or more platform names the package is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
+| `showForDeploy` | Show this package for deploying or not. Default: `(true)` |
+| `showForPull` | Show this package for pulling or not. Default: `(true)` |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in that package or not. Default: `(true)` |
