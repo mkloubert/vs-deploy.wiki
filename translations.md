@@ -61,15 +61,4 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
-| Property |
-| ---- |
-| `deploy.file.isIgnored` |
-| `deploy.newerFiles` |
-| `deploy.startQuestion` |
-| `extension` |
-| `extensions` |
-| `format` |
-| `install` |
-| `plugins.each` |
-| `plugins.map` |
-| `templates` |
+Up-to-date
