@@ -8,7 +8,7 @@ s. [Issue #18](https://github.com/mkloubert/vs-deploy/issues/18)
 
 ## Progress
 
-The following sub chapters lists all translation properties which are part of [en.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts), but not implemented in the underlying language file.
+The following sub chapters lists all translation properties which are part of [en.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts), but **missing** in the underlying language file.
 
 ### French
 
