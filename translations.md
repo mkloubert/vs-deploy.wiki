@@ -59,7 +59,7 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 ### Russian
 
-Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
+Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
 | Property |
 | ---- |
