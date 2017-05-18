@@ -140,6 +140,7 @@ Add the subsection `packages` and add one or more entry:
 | `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for this package. Default: `(false)` |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
 | `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values|values#code-]]. |
+| `inheritFrom` | One or more package name from where to inherit settings from. |
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `isHidden` | Hide package in GUI or not. Default: `(false)` |
 | `name` | The name of the package. |
@@ -394,6 +395,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `diffBeforeDeploy` | Start a diff before deploy file(s) or not. Default: `(false)` |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
 | `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values|values#code-]]. |
+| `inheritFrom` | One or more target name from where to inherit settings from. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
 | `mappings` | The optional list of one or more folder mappings. |
