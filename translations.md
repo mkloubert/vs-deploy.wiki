@@ -4,7 +4,7 @@
 
 ## Submit or update a translation
 
-s. [Issue #18](https://github.com/mkloubert/vs-deploy/issues/18)
+s. [Issue #18](https://github.com/mkloubert/vs-deploy/issues/18#issue-198044394)
 
 ## Progress
 
