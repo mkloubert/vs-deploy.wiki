@@ -2,20 +2,7 @@
 
 # Values
 
-Defines one or more values that can be accessed via placeholders in things like
-
-* [[app|target_app]] targets
-* [[commands|commands]]
-* [[deploy operations|targetoperations#open-]]
-* [[events|events]]
-* [[hosts|home#host-]]
-* [[local|target_local]] targets
-* [[packages|Home#packages-]] and [[buttons|home#buttons-]]
-* [[pipline|target_pipeline]] targets
-* [[quick deploy buttons|home#quick-deployment-]]
-* [[script|target_script]] targets
-* [[targets|Home#targets-]]
-* [[zip|target_zip]] targets
+Defines one or more values that can be accessed via placeholders.
 
 ```json
 {
