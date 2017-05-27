@@ -31,6 +31,6 @@ Deploys to an app, like a script or executable, on the local machine.
 | `separator` | The separator for the file list. Default: ` ` |
 | `submitFileList` | Indicates if file list should be submitted to the app as arguments or not. Default: `(true)` |
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
-| `useEnvVarsOfWorkspace` | Also use environment variables of the process of current workspace or not.. Default: `(false)` |
+| `useEnvVarsOfWorkspace` | Also use environment variables of the process of current workspace or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
