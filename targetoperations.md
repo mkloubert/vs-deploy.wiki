@@ -162,8 +162,11 @@ Opens a target, like an executable or a website.
 | Name | Description |
 | ---- | --------- |
 | `arguments` | A list of one or more optional arguments for the execution. |
+| `envVars` | An object that defines environment variables for the new process by properties. |
+| `noPlaceholdersForTheseVars` | Defines a list of one or more environment variables that should NOT use [[placeholders|values]]. You also can define `(true)` to deactivate the feature for all variables. |
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
 | `target`<sup>*</sup> | The thing that should be opened. Can be a URL, file or executable. |
+| `useEnvVarsOfWorkspace` | Also use environment variables of the process of current workspace or not. Default: `(false)` |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
@@ -400,7 +403,9 @@ This example represents the following execution from command line:
 | `disableSkipDirective` | Disables the specified skip directive. |
 | `enableLink` | Enables one or more specified link extensions during a synchronization operation. The link extensions are specified after `enableLink` in a comma-delimited list. You can specify the link extension names directly, or use regular expressions that resolve to valid Web Deploy link extension names. |
 | `enableRule` | Enables one or more synchronization rules during a synchronization operation. The rules are specified after `enableRule` in a comma-delimited list. You can specify the rule names directly, or use a regular expression that resolves to valid Web Deploy rules. The specified rule name can also be followed by an asterisk wildcard character. |
+| `envVars` | An object that defines environment variables for the new process by properties. |
 | `exec` | The path of the executable. Default: `msdeploy.exe` |
+| `noPlaceholdersForTheseVars` | Defines a list of one or more environment variables that should NOT use [[placeholders|values]]. You also can define `(true)` to deactivate the feature for all variables. |
 | `postSync` | Runs the specified command or batch file on the destination after a synchronization completes. |
 | `preSync` | Runs the specified command or batch file on the destination before a synchronization starts. |
 | `removeParam` | Removes a parameter definition from the list of declared parameters. |
@@ -415,6 +420,7 @@ This example represents the following execution from command line:
 | `source` | Specifies the source of the data for the operation that the `verb` argument specifies. |
 | `unicode` | Specifies that the string values for the username and password provider settings will be encoded in UTF-8. Default: `(false)` |
 | `useCheckSum` | Specifies that files will be compared by using their CRC (Cyclic Redundancy Check) checksum and ignoring their last write time. Default: `(false)` |
+| `useEnvVarsOfWorkspace` | Also use environment variables of the process of current workspace or not. Default: `(false)` |
 | `verb` | Specifies the action that the operation will perform. |
 | `verbose` | Specifies that the Informational verbosity level will be included in the output of the operation. Default: `(false)` |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
