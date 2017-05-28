@@ -161,6 +161,8 @@ exports.getBody = function(args) {
 }
 ```
 
+The `args` parameter uses the [HttpBodyModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_operations_.httpbodymoduleexecutorarguments.html) interface.
+
 ### open [[&uarr;](#table-of-contents)]
 
 Opens a target, like an executable or a website.
