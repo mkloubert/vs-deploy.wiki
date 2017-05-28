@@ -140,6 +140,33 @@ There also a lot of more options. Read [API Reference](https://github.com/mishoo
 
 Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request.
 
+```json
+{
+    "deploy": {
+        "targets": [
+            {
+                "type": "sftp",
+                "name": "My site",
+
+                "host": "mysite.example.com",
+                "user": "mkloubert", password: "P@assword123!",
+
+                "deployed": [
+                    {
+                        "type": "http",
+                        
+                        "https://mysite.example.com/flush_cache.php",
+                        "headers": {
+                            "Authorization": "Basic bWtsb3ViZXJ0OlBhdWxpbmFaU3V4"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
+```
+
 | Name | Description |
 | ---- | --------- |
 | `body` | The body or the path to [a script](#body-scripts-) that returns the body to send. |
