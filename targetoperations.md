@@ -155,7 +155,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
                     {
                         "type": "http",
                         
-                        "https://mysite.example.com/flush_cache.php",
+                        "url": "https://mysite.example.com/flush_cache.php",
                         "headers": {
                             "Authorization": "Basic bWtsb3ViZXJ0OlBhdWxpbmFaU3V4"
                         }
