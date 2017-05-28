@@ -143,7 +143,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 | Name | Description |
 | ---- | --------- |
 
-| `body` | The body or the path to a script that returns the body to send. |
+| `body` | The body or the path to [a script](#body-scripts-) that returns the body to send. |
 | `headers` | The object that contains the request headers and their values by properties. |
 | `isBodyBase64` | Is value in `body` property [Base64](https://en.wikipedia.org/wiki/Base64) encoded or not. Default: `(false)` |
 | `isBodyScript` | Is value in `body` property the path to a script that returns the body to send or not. Default: `(false)` |
@@ -151,7 +151,16 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 | `options` | The value or object for the body script. |
 | `url` | The value or object for the body script. |
 
-#### Body script [[&uarr;](#http-)]
+#### Body scripts [[&uarr;](#http-)]
+
+A script file must have a public / exported `getBody()` function:
+
+```javascript
+exports.getBody(args) {
+    // return a string or Buffer
+    // directly or as Promise (if async)
+}
+```
 
 ### open [[&uarr;](#table-of-contents)]
 
