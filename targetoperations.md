@@ -7,6 +7,7 @@ This page describes the supported operation types, which can be defined with `be
 ## Table of contents
 
 * [compile](#compile-)
+* [http](#http-)
 * [open](#open-)
 * [script](#script--1)
 * [sql](#sql-)
@@ -134,6 +135,23 @@ There also a lot of more options. Read [Using the Compiler API](https://github.c
 | `files` | Default: `/**/*.js` |
 
 There also a lot of more options. Read [API Reference](https://github.com/mishoo/UglifyJS2#api-reference) to get more information.
+
+### http [[&uarr;](#table-of-contents)]
+
+Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request.
+
+| Name | Description |
+| ---- | --------- |
+
+| `body` | The body or the path to a script that returns the body to send. |
+| `headers` | The object that contains the request headers and their values by properties. |
+| `isBodyBase64` | Is value in `body` property [Base64](https://en.wikipedia.org/wiki/Base64) encoded or not. Default: `(false)` |
+| `isBodyScript` | Is value in `body` property the path to a script that returns the body to send or not. Default: `(false)` |
+| `method` | The HTTP request method. Default: `GET` |
+| `options` | The value or object for the body script. |
+| `url` | The value or object for the body script. |
+
+#### Body script [[&uarr;](#http-)]
 
 ### open [[&uarr;](#table-of-contents)]
 
