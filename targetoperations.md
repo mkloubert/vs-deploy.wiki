@@ -149,7 +149,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
                 "name": "My site",
 
                 "host": "mysite.example.com",
-                "user": "mkloubert", password: "P@assword123!",
+                "user": "mkloubert", "password": "P@assword123!",
 
                 "deployed": [
                     {
