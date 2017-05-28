@@ -178,6 +178,7 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 | `url` | The value or object for the body script. |
 
 <sup>* supports [[placeholders|values]], but only if script (`isBodyScript` = `(true)`)</sup>
+
 <sup>** supports [[placeholders|values]]</sup>
 
 #### Body scripts [[&uarr;](#http-)]
