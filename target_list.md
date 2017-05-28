@@ -4,7 +4,7 @@
 
 Lets the user select an entry that contains settings for one or more other target.
 
-The following example opens a list of entries (`Directory 1` to `Directory 3`) and will use the `settings` of the selected one for `Template for My SFTP server` target:
+The following example opens a list of entries (`Directory 1` to `Directory 3`) and will use the `settings` of the selected one for `Template for My FTP server` target:
 
 ```json
 {
