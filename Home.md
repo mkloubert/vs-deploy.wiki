@@ -61,6 +61,8 @@ Add a `deploy` section:
 
 | Name | Description |
 | ---- | --------- |
+| `alwaysShowPackageList` | Indicates if package list is shown, even if there is only one entry. Default: `(false)` |
+| `alwaysShowTargetList` | Indicates if target list is shown, even if there is only one entry. Default: `(false)` |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands|commands]]).  |
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
