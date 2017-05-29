@@ -85,6 +85,8 @@ Add a `deploy` section:
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
+| `runBuildTaskOnStartup` | Run build task on startup or define the wait time, in milliseconds, after the build task should be run after startup. Default: `(false)` |
+| `runGitPullOnStartup` | Run Git pull on startup or define the wait time, in milliseconds, after Git pull should be run after startup. Default: `(false)` |
 | `showDeployResultInStatusBar` | Show an item in the status bar after deployment or not. Default: `(false)` |
 | `showPopupOnSuccess` | Indicates if an info popup / notification should be displayed after a successful deployment or not. Default: `(true)` |
 | `showWarningIfIgnored` | If `(true)`, this will show a warning message for each file that is trying to be deployed. Default: `(true)` |
