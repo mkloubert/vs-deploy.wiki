@@ -109,7 +109,8 @@ exports.deployWorkspace = function(args) {
 
 // [OPTIONAL]
 // this is for the logic of
-// PULLING A FILE
+// PULLING A FILE --or--
+// REQUEST FILE INFORMATION
 // 
 // if not defined: deployFile() is used
 exports.pullFile = function(args) {
