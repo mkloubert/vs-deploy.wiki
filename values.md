@@ -40,8 +40,12 @@ The extension provides the following pre-defined values:
 | Name | Description |
 | ---- | --------- |
 | `cwd` | The current directory of the process. |
+| `EOL` | The string that represents an End-Of-Line. |
 | `homeDir` | The home directory of the current user. |
+| `hostName` | The hostname of the running machine. |
+| `tempDir` | The path to the directory for the temporary files. |
 | `workspaceRoot` | The root directory of the workspace. |
+| `userName` | The name of the current logged in user. |
 
 ## Table of contents
 
