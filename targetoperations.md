@@ -175,7 +175,9 @@ Does a [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) request
 | `isBodyScript` | Is value in `body` property the path to a script that returns the body to send or not. Default: `(false)` |
 | `method` | The HTTP request method. Default: `GET` |
 | `options` | The value or object for the body script. |
+| `password` | The password for [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 | `url` | The value or object for the body script. |
+| `username` | The username for [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
 
 <sup>* supports [[placeholders|values]], but only if script (`isBodyScript` = `(true)`)</sup><br />
 <sup>** supports [[placeholders|values]]</sup>
