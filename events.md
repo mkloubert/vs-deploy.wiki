@@ -2,7 +2,7 @@
 
 # Events
 
-Defines one or more global events.
+Defines one or more global events, as used in [[commands|commands]], e.g.
 
 ```json
 {
