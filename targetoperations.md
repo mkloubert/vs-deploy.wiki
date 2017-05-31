@@ -72,7 +72,7 @@ Compiles files.
 
 | Name | Description |
 | ---- | --------- |
-| `extension` | The custom file extension for the output files to use. Default: `.js` |
+| `extension` | The custom file extension for the output files to use. Default: `js` |
 | `files` | Default: `/**/*.coffee` |
 | `sourceMap` | Generate source map files or not. Default: `(false)` |
 
