@@ -53,6 +53,7 @@ Compiles files.
 
 | Name | Description |
 | ---- | --------- |
+| `coffeescript` | [CoffeeScript](http://coffeescript.org/) |
 | `htmlminifier` | [html-minifier](https://www.npmjs.com/package/html-minifier) |
 | `less` | [LESS](http://lesscss.org/) |
 | `pug` | [Pug](https://pugjs.org/) |
@@ -66,6 +67,14 @@ Compiles files.
 | ---- | --------- |
 | `exclude` | A list of files to exclude (s. [node-glob](https://github.com/isaacs/node-glob)). |
 | `files` | A list of files to compile (s. [node-glob](https://github.com/isaacs/node-glob)). |
+
+##### CoffeeScript [[&uarr;](#options-)]
+
+| Name | Description |
+| ---- | --------- |
+| `extension` | The custom file extension for the output files to use. Default: `.js` |
+| `files` | Default: `/**/*.coffee` |
+| `sourceMap` | Generate source map files or not. Default: `(false)` |
 
 ##### html-minifier [[&uarr;](#options-)]
 
