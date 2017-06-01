@@ -14,11 +14,7 @@ The following sub chapters lists all translation properties which are part of [e
 
 Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts)
 
-| Property |
-| ---- |
-| `load.from.failed` |
-| `plugins.list.description` |
-| `plugins.list.selectEntry` |
+Up-to-date
 
 ### Russian
 
