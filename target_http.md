@@ -63,6 +63,7 @@ Instead of submitting the file contents in the request body, a GET request can s
 | `headers` | The optional list of additional request headers to send. |
 | `method` | The HTTP method to use. Default `PUT` |
 | `password` | The optional password for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
+| `promptForPassword` | Prompt for a password if not defined. Default: `(true)` |
 | `submitContentType` | Submit the `Content-type` request header or not. Default: `(true)` |
 | `submitContentLength` | Submit the `Content-length` request header or not. Default: `(true)` |
 | `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
