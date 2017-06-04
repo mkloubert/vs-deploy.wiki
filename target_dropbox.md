@@ -29,6 +29,7 @@ Uploads files to a DropBox folder.
 | `empty` | Empty target directory BEFORE upload files or not. Default: `(false)` |
 | `password` | An optional password to use for encrypting/decrypting files. |
 | `passwordAlgorithm` | The algorithm for the password to use (s. [crypto.createCipher](https://nodejs.org/api/crypto.html#crypto_crypto_createcipher_algorithm_password)). Default: `aes-256-ctr` |
+| `promptForToken` | Prompt for an access token if not defined. Default: `(true)` |
 | `token` | The generated access token from [App Console](https://www.dropbox.com/developers/apps). |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
 | `transformerOptions` | Optional data for the transformer script. |
