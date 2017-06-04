@@ -33,6 +33,7 @@ Deploys to a ZIP file and sends it as attachment by mail via SMTP.
 | `ignoreTLS` | Ignore TLS or not. Default: `(false)` |
 | `password` | Password |
 | `port` | The TCP port of the server. Default: `25`, `465`, `587` (based on the security settings) |
+| `promptForPassword` | Prompt for a password if not defined. Default: `(true)` |
 | `rejectUnauthorized` | s. [tls module](https://nodejs.org/api/tls.html). Default: `(true)` |
 | `requireTLS` | Requires TLS or not. Default: `(false)` |
 | `secure` | Use secure connection or not. Default: `(true)` |
