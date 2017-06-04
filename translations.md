@@ -16,6 +16,8 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 | Property |
 | ---- |
+| `prompts.inputAccessKey` |
+| `prompts.inputAccessToken` |
 | `prompts.inputPassword` |
 
 ### Russian
@@ -27,4 +29,6 @@ Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 | `load.from.failed` |
 | `plugins.list.description` |
 | `plugins.list.selectEntry` |
+| `prompts.inputAccessKey` |
+| `prompts.inputAccessToken` |
 | `prompts.inputPassword` |
