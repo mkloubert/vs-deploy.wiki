@@ -43,7 +43,7 @@ Deploys to a SFTP server.
 | `port` | The TCP port of the server. Default: `22` |
 | `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. |
 | `privateKeyPassphrase` | The passphrase for the key file, if needed. |
-| `promptForPassword` | Prompt for a password if not defined. Default: `(true)` |
+| `promptForPassword` | Prompt for a password if not defined (or for `privateKeyPassphrase`, if `privateKey` is set). Default: `(true)` |
 | `readyTimeout` | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
 | `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
 | `transformerOptions` | Optional data for the transformer script. |
