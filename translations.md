@@ -14,7 +14,9 @@ The following sub chapters lists all translation properties which are part of [e
 
 Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `prompts.inputPassword` |
 
 ### Russian
 
@@ -22,6 +24,7 @@ Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 | Property |
 | ---- |
-| `load.from.failed` |	
+| `load.from.failed` |
 | `plugins.list.description` |
 | `plugins.list.selectEntry` |
+| `prompts.inputPassword` |
