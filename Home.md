@@ -8,8 +8,9 @@
    * [Targets](#targets-)
    * [Host](#host-)
    * [Quick deployment](#quick-deployment-)
-2. [Examples](#examples-)
-3. [Translations](#translations--)
+2. [Relative paths](#relative-paths-)
+3. [Examples](#examples-)
+4. [Translations](#translations--)
 
 ## Settings  [[&uarr;](#table-of-contents)]
 
@@ -557,6 +558,10 @@ You can enable a button in the status bar at the bottom for "quick deployments".
     }
 }
 ```
+
+## Relative paths [[&uarr;](#table-of-contents)]
+
+By default, relative paths are relative to the workspace directory.
 
 ## Examples [[&uarr;](#table-of-contents)]
 
