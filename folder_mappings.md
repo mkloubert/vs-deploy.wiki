@@ -30,5 +30,9 @@ In the following example, all files inside `/dist` folder of the workspace will 
 
 | Name | Description |
 | ---- | --------- |
-| `source` | The source directory. |
-| `target` | The directory on the target machine. |
+| `isRegEx` | Indicates if `source` contains a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) instead of a static value. Default: `(false)` |
+| `source`<sup>*</sup> | The source directory. |
+| `target`<sup>**</sup> | The directory on the target machine. |
+
+<sup>* supports [[placeholders|values]]</sup><br />
+<sup>** supports [[placeholders|values]], but only if `isRegEx` = `(true)`</sup>
