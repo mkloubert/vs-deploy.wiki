@@ -7,7 +7,12 @@
     "deploy": {
         "targets": [
             {
-                // ...
+                "type": "ftp",
+
+                "host": "ftp.example.com", "port": 21,
+                "user": "mkloubert", "password": "P@assword123!",
+
+                "dir": "/my_package_files",
 
                 "mappings": [
                     {
