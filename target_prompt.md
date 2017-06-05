@@ -89,7 +89,7 @@ The following example lets the user input an username and password and writes th
 
 ### Validator script
 
-A script must have a public / exported `validate` function:
+A script must have a public / exported `validate()` function:
 
 ```javascript
 exports.validate = function(args) {
