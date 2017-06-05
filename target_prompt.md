@@ -100,3 +100,5 @@ exports.validate = function(args) {
     // (true) is the default value
 }
 ```
+
+The `args` parameter uses the [ValueValidatorModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_prompt_.valuevalidatormoduleexecutorarguments.html) interface.
