@@ -73,3 +73,30 @@ The following example lets the user input an username and password and writes th
 | `validator` | The path to a script that validates an user input. |
 | `validatorOptions` | The options for the validator script. |
 | `valuePlaceHolder` | The placeholder for the input box. |
+
+### Types
+
+| Name | Description |
+| ---- | --------- |
+| ``, `string` | Does no conversion. |
+| `bool`, `boolean` | Convert to a boolean value. |
+| `file` | Loads data from a file and parses it as JSON string. |
+| `float`, `number` | Convert to a number / float value. |
+| `int`, `integer` | Convert to an integer value. |
+| `json`, `object`, `obj` | Parses a value as JSON string. |
+
+### Validator script
+
+A script must have a public / exported `validate` function:
+
+```javascript
+exports.validate = function(args) {
+    // check for value in
+    // args.value
+
+    // return (true) for valid
+    // or (false) for invalid
+
+    // (true) is the default value
+}
+```
