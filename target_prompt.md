@@ -69,8 +69,8 @@ The following example lets the user input an username and password and writes th
 | `properties` | A list of one or more property names inside the target where to write the value to. |
 | `showAlways` | Always show input box even if cached. Default: `(false)` |
 | `text` | The text for the input box. |
-| `type` | The value type. Default: `string` |
-| `validator` | The path to a script that validates an user input. |
+| `type` | The [value type](#types). Default: `string` |
+| `validator` | The path to [a script](#validator-script) that validates an user input. |
 | `validatorOptions` | The options for the validator script. |
 | `valuePlaceHolder` | The placeholder for the input box. |
 
