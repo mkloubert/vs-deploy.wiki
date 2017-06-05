@@ -2,9 +2,7 @@
 
 # Folder mappings
 
-In the following example, all files inside `/dist` folder of the workspace will be deployed to `/` of the FTP server.
-
-All other files will be deployed to `/my_package_files`.
+In the following example, all files inside `/dist` folder of the workspace will be deployed to `/my_package_files` of the FTP server instead of `/my_package_files/dist`.
 
 ```json
 {
