@@ -234,6 +234,7 @@ There also some special target types you can use:
 | [list](target_list) | Lets the user select an entry with settings for one or more targets. |
 | [map](target_map) | Iterates over a list of object that contains properties (and their values) and deploys for each of them. |
 | [pipeline](target_pipeline) | Pipes a list of sources files to a new destination, by using a script and sends the new file list to a target. |
+| [prompt](target_prompt) | Asks the user for a list of settings that will be applied to one or more other targets. |
 | [test](target_test) | A mock deployer, which is a good tool to check package configuration(s). | :heavy_check_mark: |
 
 Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
