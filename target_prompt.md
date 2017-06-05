@@ -93,6 +93,7 @@ A script must have a public / exported `validate` function:
 
 ```javascript
 exports.validate = function(args) {
+    // s. https://mkloubert.github.io/vs-deploy/modules/_helpers_.html
     var helpers = args.require('./helpers');
 
     if (helpers.isEmptyString(args.value)) {
