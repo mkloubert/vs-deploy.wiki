@@ -78,12 +78,12 @@ The following example lets the user input an username and password and writes th
 
 | Name | Description |
 | ---- | --------- |
-| ``, `string` | Does no conversion. |
 | `bool`, `boolean` | Convert to a boolean value. |
 | `file` | Loads data from a file and parses it as JSON string. |
 | `float`, `number` | Convert to a number / float value. |
 | `int`, `integer` | Convert to an integer value. |
 | `json`, `object`, `obj` | Parses a value as JSON string. |
+| `string` | Does no conversion. |
 
 ### Validator script
 
