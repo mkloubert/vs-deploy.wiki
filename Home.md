@@ -561,7 +561,7 @@ You can enable a button in the status bar at the bottom for "quick deployments".
 
 ## Relative paths [[&uarr;](#table-of-contents)]
 
-By default, relative paths are relative to the workspace directory.
+Unless otherwise stated: Relative paths are relative to the workspace directory.
 
 ## Examples [[&uarr;](#table-of-contents)]
 
