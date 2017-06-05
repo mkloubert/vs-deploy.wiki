@@ -25,7 +25,7 @@ Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 | Property |
 | ---- |
-| `load.from.failed` |
+| `load` |
 | `plugins.list` |
 | `plugins.prompt` |
 | `prompts` |
