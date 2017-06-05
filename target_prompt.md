@@ -4,6 +4,8 @@
 
 Asks the user for a list of settings that will be applied to one or more other targets.
 
+The following example asks the user for an username and password and writes these values to `user` and `password` settings of `FTP server template` target.
+
 ```json
 {
     "deploy": {
