@@ -80,7 +80,7 @@ The following example lets the user input an username and password and writes th
 
 | Name | Description |
 | ---- | --------- |
-| `bool`, `boolean` | Convert to a boolean value. |
+| `bool`, `boolean` | Convert to a boolean value. Possible value for `(true)` are: `1`, `true`, `yes` or `y`. All other values, expect of an empty string, will be handled as `(false)`. |
 | `file` | Loads data from a file and parses it as JSON string. |
 | `float`, `number` | Convert to a number / float value. |
 | `int`, `integer` | Convert to an integer value. |
