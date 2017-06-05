@@ -2,6 +2,10 @@
 
 # Folder mappings
 
+In the following example, all files inside `/dist` folder of the workspace will deployed to `/` of the FTP server.
+
+All other files will be deployed to `/my_package_files`.
+
 ```json
 {
     "deploy": {
@@ -30,4 +34,3 @@
 | ---- | --------- |
 | `source` | The source directory. |
 | `target` | The directory on the target machine. |
-| `isRegEx` | Indicates if `source` contains a regular expression nstead of a static string. Default: `(false)` |
