@@ -93,11 +93,12 @@ A script must have a public / exported `validate` function:
 
 ```javascript
 exports.validate = function(args) {
-    // check for value in
-    // args.value
+    var helpers = args.require('./helpers');
 
-    // return (true) for valid
-    // or (false) for invalid
+    if (helpers.isEmptyString(args.value)) {
+        args.message = 'Value cannot be empty!';
+        return false;
+    }
 
     // (true) is the default value
 }
