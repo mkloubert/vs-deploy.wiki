@@ -68,11 +68,13 @@ The following example lets the user input an username and password and writes th
 | `isPassword` | Input value is secret / a password. Default: `(false)` |
 | `properties` | A list of one or more property names inside the target where to write the value to. |
 | `showAlways` | Always show input box even if cached. Default: `(false)` |
-| `text` | The text for the input box. |
+| `text`<sup>*</sup> | The text for the input box. |
 | `type` | The [value type](#types). Default: `string` |
 | `validator` | The path to [a script](#validator-script) that validates an user input. |
 | `validatorOptions` | The options for the validator script. |
-| `valuePlaceHolder` | The placeholder for the input box. |
+| `valuePlaceHolder`<sup>*</sup> | The placeholder for the input box. |
+
+<sup>* supports [[placeholders|values]]</sup>
 
 ### Types
 
