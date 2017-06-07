@@ -44,8 +44,8 @@ The extension provides the following pre-defined values:
 | `homeDir` | The home directory of the current user. |
 | `hostName` | The hostname of the running machine. |
 | `tempDir` | The path to the directory for the temporary files. |
-| `workspaceRoot` | The root directory of the workspace. |
 | `userName` | The name of the current logged in user. |
+| `workspaceRoot` | The root directory of the workspace. |
 
 ## Table of contents
 
