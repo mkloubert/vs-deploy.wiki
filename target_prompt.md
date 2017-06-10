@@ -62,6 +62,8 @@ The following example lets the user input an username and password and writes th
 | Name | Description |
 | ---- | --------- |
 | `cache` | Save value in cache or not. Default: `(false)` |
+| `converter` | The path to [a script](#converter-script) that converts an user input. |
+| `converterOptions` | The options for the converter script. |
 | `defaultValue` | The initial value. |
 | `description` | A description for the entry. |
 | `ignoreFocusOut` | Set to `(true)` to keep the input box open when focus moves to another part of the editor or to another window. Default: `(true)` |
@@ -86,6 +88,23 @@ The following example lets the user input an username and password and writes th
 | `int`, `integer` | Convert to an integer value. |
 | `json`, `object`, `obj` | Parses a value as JSON string. |
 | `string` | Does no conversion. |
+
+### Converter script
+
+A script must have a public / exported `convert()` function:
+
+```javascript
+exports.convert = function(args) {
+    // convert value in
+    // args.value
+    // and
+    // return the converted value
+    // as Promise
+    // or directly
+};
+```
+
+The `args` parameter uses the [ValueValidatorModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_prompt_.valuevalidatormoduleexecutorarguments.html) interface.
 
 ### Validator script
 
