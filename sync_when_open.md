@@ -42,6 +42,10 @@
 
 ### As string (target name)
 
+You can define the name of the [target](https://github.com/mkloubert/vs-deploy/wiki#targets-), that is used to sync files from.
+
+In that case the [patterns](https://github.com/isaacs/node-glob) of the underlying [package](https://github.com/mkloubert/vs-deploy/wiki#packages-) are used.
+
 ```json
 {
     "deploy": {
@@ -68,6 +72,10 @@
 ```
 
 ### As boolean value
+
+You can define if the feature is activated for all files of the underlying [package](https://github.com/mkloubert/vs-deploy/wiki#packages-) or not.
+
+In that case the [target list](https://github.com/isaacs/node-glob) (`targets`) of the underlying package is used.
 
 ```json
 {
