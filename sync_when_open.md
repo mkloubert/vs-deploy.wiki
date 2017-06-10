@@ -4,6 +4,8 @@
 
 This feature synchronizes files from a remote [target](https://github.com/mkloubert/vs-deploy/wiki#targets-) when opening in the editor automatically.
 
+![Demo sync when open](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo10.gif)
+
 The will happen:
 
 * when the file exists on the remote side
