@@ -6,7 +6,7 @@ This feature synchronizes files from a remote [target](https://github.com/mkloub
 
 ![Demo sync when open](https://raw.githubusercontent.com/mkloubert/vs-deploy/master/img/demo10.gif)
 
-The will happen:
+This happens:
 
 * when the file exists on the remote side
 * the remote file is newer
