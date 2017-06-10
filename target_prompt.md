@@ -62,7 +62,7 @@ The following example lets the user input an username and password and writes th
 | Name | Description |
 | ---- | --------- |
 | `cache` | Save value in cache or not. Default: `(false)` |
-| `converter` | The path to [a script](#converter-script) that converts an user input. |
+| `converter`<sup>*</sup> | The path to [a script](#converter-script) that converts an user input. |
 | `converterOptions` | The options for the converter script. |
 | `defaultValue` | The initial value. |
 | `description` | A description for the entry. |
@@ -72,7 +72,7 @@ The following example lets the user input an username and password and writes th
 | `showAlways` | Always show input box even if cached. Default: `(false)` |
 | `text`<sup>*</sup> | The text for the input box. |
 | `type` | The [value type](#types). Default: `string` |
-| `validator` | The path to [a script](#validator-script) that validates an user input. |
+| `validator`<sup>*</sup> | The path to [a script](#validator-script) that validates an user input. |
 | `validatorOptions` | The options for the validator script. |
 | `valuePlaceHolder`<sup>*</sup> | The placeholder for the input box. |
 
