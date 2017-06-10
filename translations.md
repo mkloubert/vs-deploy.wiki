@@ -23,9 +23,4 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
-| Property |
-| ---- |
-| `load` |
-| `plugins.list` |
-| `plugins.prompt` |
-| `prompts` |
+Up-to-date
