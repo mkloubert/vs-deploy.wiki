@@ -2,6 +2,14 @@
 
 # Sync when open
 
+This feature synchronizes files from a remote [target](https://github.com/mkloubert/vs-deploy/wiki#targets-) when opening a matching file in the editor.
+
+The will happen:
+
+* when the file exists on the remote side
+* the remote file is newer
+* the local file has NOT been changed while the current editor session
+
 ## Settings
 
 ### As object
