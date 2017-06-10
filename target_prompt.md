@@ -104,7 +104,7 @@ exports.convert = function(args) {
 };
 ```
 
-The `args` parameter uses the [ValueValidatorModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_prompt_.valuevalidatormoduleexecutorarguments.html) interface.
+The `args` parameter uses the [ValueConverterModuleExecutorArguments](https://mkloubert.github.io/vs-deploy/interfaces/_plugins_prompt_.valueconvertermoduleexecutorarguments.html) interface.
 
 ### Validator script
 
