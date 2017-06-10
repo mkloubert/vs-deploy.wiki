@@ -99,6 +99,7 @@ Add a `deploy` section:
 | `templates` | Settings for defining custom [[template / example|templates]] repositories. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
+| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open|sync_when_open]] for all packages by default or not. Default: `(false)` |
 | `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values|values]]) |
 
 ### Packages [[&uarr;](#settings--)]
@@ -155,9 +156,11 @@ Add the subsection `packages` and add one or more entry:
 | `showForDeploy` | Show this package for deploying or not. Default: `(true)` |
 | `showForPull` | Show this package for pulling or not. Default: `(true)` |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
+| `syncWhenOpen` | [[Sync files when open|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. Default: `(false)` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in that package or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
+| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open|sync_when_open]] for that package or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
