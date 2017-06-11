@@ -64,6 +64,7 @@ Add a `deploy` section:
 | ---- | --------- |
 | `alwaysShowPackageList` | Indicates if package list is shown, even if there is only one entry. Default: `(false)` |
 | `alwaysShowTargetList` | Indicates if target list is shown, even if there is only one entry. Default: `(false)` |
+| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open|sync_when_open]] in a package. Default: `(false)` |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands|commands]]).  |
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
@@ -136,6 +137,7 @@ Add the subsection `packages` and add one or more entry:
 
 | Name | Description |
 | ---- | --------- |
+| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open|sync_when_open]] in that package. Default: `(false)` |
 | `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders|values]]), that should be applied to that package. |
 | `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
 | `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
