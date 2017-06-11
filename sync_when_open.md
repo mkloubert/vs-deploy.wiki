@@ -10,7 +10,7 @@ This happens:
 
 * when the file exists on the remote side
 * the remote file is newer
-* the local file has NOT been changed while the current editor session
+* the local file has NOT been changed while the current editor session (or `alwaysSyncIfNewer` is set to `(true)`)
 * the target supports downloads
 
 ## Settings
