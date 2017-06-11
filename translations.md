@@ -18,9 +18,12 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 | ---- |
 | `plugins.prompt` |
 | `prompts` |
+| `sync` |
 
 ### Russian
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `sync` |
