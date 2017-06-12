@@ -24,6 +24,4 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
-| Property |
-| ---- |
-| `sync` |
+Up-to-date
