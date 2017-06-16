@@ -17,9 +17,7 @@ Deploys to a SFTP server.
 
                 "dir": "/my_package_files",
                 "host": "localhost", "port": 22,
-                "user": "tester", "password": "password",
-                "hashes": ["0123456789abcdef0123456789abcdef01234567"],
-                "hashAlgorithm": "sha1"
+                "user": "tester", "password": "password"
             }
         ]
     }
