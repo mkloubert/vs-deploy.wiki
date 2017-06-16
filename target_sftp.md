@@ -50,7 +50,7 @@ Deploys to a SFTP server.
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
 | `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
 | `uploaded` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a file has been uploaded. |
-| `updateModesOfDirectories` | Also execute 'chmod' for the directory of a file. Default: `(false)` |
+| `updateModesOfDirectories` | Also execute 'chmod' for the directory of a file (s. `modes`). Default: `(false)` |
 | `user` | Username. Default: `anonymous` |
 
 <sup>* supports [[placeholders|values]]</sup>
