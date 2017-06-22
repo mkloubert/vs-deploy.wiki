@@ -6,7 +6,7 @@ Iterates over a list of objects that contain properties (and their values) and d
 
 The following example iterates over the objects of `My FTP server` (s. `from`).
 
-The target writes the values of this objects to the `host`, `user` and `password` properties of `Template for My SFTP server` and starts a deployment for each of them.
+The target writes the values of this objects to the `host`, `user` and `password` properties of `Template for My FTP server` and starts a deployment for each of them.
 
 ```json
 {
