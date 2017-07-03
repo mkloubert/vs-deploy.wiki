@@ -22,7 +22,7 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 ### Spanish
 
-Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/es.ts)
+Language file: [es.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/es.ts)
 
 Up-to-date
 
