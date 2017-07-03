@@ -20,6 +20,12 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 | `prompts` |
 | `sync` |
 
+### Spanish
+
+Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/es.ts)
+
+Up-to-date
+
 ### Russian
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
