@@ -10,7 +10,7 @@ s. [Issue #18](https://github.com/mkloubert/vs-deploy/issues/18#issue-198044394)
 
 The following sub chapters lists all translation properties which are part of [en.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/en.ts), but **missing** in the underlying language file.
 
-### French
+### French (fr)
 
 Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts)
 
@@ -22,19 +22,19 @@ Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/la
 
 ### Portuguese
 
-#### Brazilian
+#### Brazilian (pt-br)
 
 Language file: [pt-br.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/pt-br.ts)
 
 Up-to-date
 
-### Spanish
+### Spanish (es)
 
 Language file: [es.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/es.ts)
 
 Up-to-date
 
-### Russian
+### Russian (ru)
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
