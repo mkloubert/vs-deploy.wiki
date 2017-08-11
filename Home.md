@@ -99,6 +99,7 @@ Add a `deploy` section:
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
 | `templates` | Settings for defining custom [[template / example|templates]] repositories. |
+| `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 | `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open|sync_when_open]] for all packages by default or not. Default: `(false)` |
