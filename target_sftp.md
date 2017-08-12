@@ -133,7 +133,12 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 "user": "tester", "password": "P@ssword123!",
 
                 "connected": [
-                    "rm -r /var/www/my_package_files/*"
+                    "rm -r /var/www/my_package_files/*",
+
+                    {
+                        "command": "whoami",
+                        "writeTo": "current_bash_user"
+                    }
                 ],
 
                 "beforeUpload": [
@@ -146,13 +151,25 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
                 ],
 
                 "closing": [
-                    "chown -R ${user} /var/www/my_package_files/*"
+                    {
+                        "command": "chown -R ${current_bash_user} /var/www/my_package_files/*",
+                        "verbose": true
+                    }
                 ]
             }
         ]
     }
 }
 ```
+
+A command (entry) can be a string or an object with settings:
+
+| Name | Description |
+| ---- | --------- |
+| `command` | The command to execute. |
+| `outputEncoding` | The encoding for the execution output to use. Default: `utf8` |
+| `verbose` | Output execution or not. Default: `(false)` |
+| `writeOutputTo` | The name of the [[placeholders|values]] where to write the output to. This value will be available for the upcoming commands, but will be available for the current deployment only. |
 
 #### beforeUpload / uploaded
 
