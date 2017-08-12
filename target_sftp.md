@@ -170,7 +170,7 @@ A command (entry) can be a string or an object with settings:
 | ---- | --------- |
 | `command` | The command to execute. |
 | `executeBeforeWriteOutputTo` | The [[code|values#code-]] to execute before output is written via `writeOutputTo` setting. The result of the execution will be used as value to write. |
-| `noOutput` | Indicates if output of that command should NOT be fetched. Default: `(false)` |
+| `noOutput` | Indicates if output of that command should NOT be fetched. |
 | `outputEncoding` | The encoding for the execution output to use. Default: `utf8` |
 | `verbose` | Output execution or not. Default: `(false)` |
 | `writeOutputTo` | The name of the [[placeholders|values]] where to write the output to. This value will be available for the upcoming commands, but will be available for the current deployment only. |
