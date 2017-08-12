@@ -137,7 +137,7 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
 
                     {
                         "command": "whoami",
-                        "writeTo": "current_bash_user"
+                        "writeOutputTo": "current_bash_user"
                     }
                 ],
 
