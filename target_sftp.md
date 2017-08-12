@@ -137,7 +137,8 @@ The following example will execute commands on a [Linux](https://en.wikipedia.or
 
                     {
                         "command": "whoami",
-                        "writeOutputTo": "current_bash_user"
+                        "writeOutputTo": "current_bash_user",
+                        "executeBeforeWriteOutputTo": "$others['current_bash_user'].trim()"
                     }
                 ],
 
@@ -167,6 +168,7 @@ A command (entry) can be a string or an object with settings:
 | Name | Description |
 | ---- | --------- |
 | `command` | The command to execute. |
+| `executeBeforeWriteOutputTo` | The [[code|values#code-]] to execute before output is written via `writeOutputTo` setting. |
 | `outputEncoding` | The encoding for the execution output to use. Default: `utf8` |
 | `verbose` | Output execution or not. Default: `(false)` |
 | `writeOutputTo` | The name of the [[placeholders|values]] where to write the output to. This value will be available for the upcoming commands, but will be available for the current deployment only. |
