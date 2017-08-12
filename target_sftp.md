@@ -173,7 +173,7 @@ A command (entry) can be a string or an object with settings:
 | `noOutput` | Indicates if output of that command should NOT be fetched. The default value is defined in the `noCommandOutput` setting of the target. |
 | `outputEncoding` | The encoding for the execution output to use. Default: `utf8` |
 | `verbose` | Output execution or not. Default: `(false)` |
-| `writeOutputTo` | The name of the [[placeholders|values]] where to write the output to. This value will be available for the upcoming commands, but will be available for the current deployment only. |
+| `writeOutputTo` | The name of the [[placeholder|values]] where to write the output to. This value will be available for all upcoming commands, but will be available for the current deployment only. |
 
 #### beforeUpload / uploaded
 
