@@ -37,6 +37,7 @@ Deploys to a SFTP server.
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host` | The host address of the server. Default: `127.0.0.1` |
 | `modes` | An octal value that defines the [chmod](https://en.wikipedia.org/wiki/Chmod) access permission value for the targets files on server. This can also be an object: The properties are [regular expressions](https://en.wikipedia.org/wiki/Regular_expression) that checks the target file (or directory) path and if matching, the value of a matching property will be used as access value (s. [Modes for specific files](#modes-for-specific-files)). |
+| `noCommandOutput` | Default value if output of [commands](#execute-commands-on-server) should NOT be fetched. Default: `(false)` |
 | `password` | Password |
 | `port` | The TCP port of the server. Default: `22` |
 | `privateKey`<sup>*</sup> | The path to the private key file, if authentification should be done via SSH key. |
@@ -169,6 +170,7 @@ A command (entry) can be a string or an object with settings:
 | ---- | --------- |
 | `command` | The command to execute. |
 | `executeBeforeWriteOutputTo` | The [[code|values#code-]] to execute before output is written via `writeOutputTo` setting. The result of the execution will be used as value to write. |
+| `noOutput` | Indicates if output of that command should NOT be fetched. Default: `(false)` |
 | `outputEncoding` | The encoding for the execution output to use. Default: `utf8` |
 | `verbose` | Output execution or not. Default: `(false)` |
 | `writeOutputTo` | The name of the [[placeholders|values]] where to write the output to. This value will be available for the upcoming commands, but will be available for the current deployment only. |
