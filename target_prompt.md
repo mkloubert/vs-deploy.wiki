@@ -66,6 +66,7 @@ The following example lets the user input an username and password and writes th
 | `converterOptions` | The options for the converter script. |
 | `defaultValue` | The initial value. |
 | `description` | A description for the entry. |
+| `handleAs` | The type to convert the user's input to. Possible values are `list` (array), `object` (JSON; can also be scalar values as numbers or booleans) and `string`. Default: `string` |
 | `ignoreFocusOut` | Set to `(true)` to keep the input box open when focus moves to another part of the editor or to another window. Default: `(true)` |
 | `isPassword` | Input value is secret / a password. Default: `(false)` |
 | `properties` | A list of one or more property names inside the target where to write the value to. |
