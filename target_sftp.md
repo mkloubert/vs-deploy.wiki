@@ -32,7 +32,7 @@ Deploys to a SFTP server.
 | `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `closing` | One or more [command to execute](#execute-commands-on-server) on the server BEFORE a connection is going to be closed. |
 | `connected` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a connection has been established. |
-| `dir` | The remote directory on the server. Default: `/` |
+| `dir`<sup>*</sup> | The remote directory on the server. Default: `/` |
 | `hashAlgorithm` | The algorithm to use to verify the fingerprint of a host. Default: `md5` |
 | `hashes` | The optional list of one or more fingerprints, that are used to verify the host. If not defined any host will be accepted. |
 | `host` | The host address of the server. Default: `127.0.0.1` |
