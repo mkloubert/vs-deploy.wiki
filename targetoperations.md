@@ -236,6 +236,7 @@ Opens a target, like an executable or a website.
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
 | `target`<sup>*</sup> | The thing that should be opened. Can be a URL, file or executable. |
 | `useEnvVarsOfWorkspace` | Also use environment variables of the process of current workspace or not. Default: `(false)` |
+| `usePlaceholdersInArguments` | Use placeholders in arguments or not. Default: `(false)` |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
