@@ -239,8 +239,8 @@ Opens a target, like an executable or a website.
 | `usePlaceholdersInArguments` | Use placeholders in `arguments` or not. Default: `(false)` |
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
-<sup>* supports [[placeholders|values]]</sup>
-<sup>** supports [[placeholders|values]], nut NOT by default</sup>
+<sup>* supports [[placeholders|values]]</sup><br />
+<sup>** supports [[placeholders|values]], but NOT by default</sup>
 
 ### script [[&uarr;](#table-of-contents)]
 
