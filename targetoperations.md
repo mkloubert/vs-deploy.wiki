@@ -230,7 +230,7 @@ Opens a target, like an executable or a website.
 
 | Name | Description |
 | ---- | --------- |
-| `arguments` | A list of one or more optional arguments for the execution. |
+| `arguments`<sup>**</sup> | A list of one or more optional arguments for the execution. |
 | `envVars` | An object that defines environment variables for the new process by properties. |
 | `noPlaceholdersForTheseVars` | Defines a list of one or more environment variables that should NOT use [[placeholders|values]]. You also can define `(true)` to deactivate the feature for all variables. |
 | `runInTerminal` | Run in integrated terminal or not. Default: `(false)` |
@@ -240,6 +240,7 @@ Opens a target, like an executable or a website.
 | `wait` | Wait until execution has been finished or not. Default: `(true)` |
 
 <sup>* supports [[placeholders|values]]</sup>
+<sup>** supports [[placeholders|values]], nut NOT by default</sup>
 
 ### script [[&uarr;](#table-of-contents)]
 
