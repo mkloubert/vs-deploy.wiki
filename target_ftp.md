@@ -49,7 +49,7 @@ Deploys to a FTP server.
 | `promptForPassword` | Prompt for a password if not defined. Default: `(true)` | _(all)_ |
 | `rejectUnauthorized` | s. [tls.connect()](https://nodejs.org/api/tls.html#tls_tls_connect_options_callback). Default: `(false)` |`ftp` |
 | `secure` | Use secure connection or not. Default: `(false)` |`ftp` |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. | _(all)_ |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data\|transform_data]] before it is send / after it has been downloaded. | _(all)_ |
 | `transformerOptions` | Optional data for the transformer script. | _(all)_ |
 | `uploaded` | One or more [command to execute](#execute-commands-on-server) on the server AFTER a file has been uploaded. | _(all)_ |
 | `user` | Username. Default: `anonymous` | _(all)_ |
