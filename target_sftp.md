@@ -46,7 +46,7 @@ Deploys to a SFTP server.
 | `privateKeyTargetFormat`<sup>*</sup> | The target format of the private key. s. [node-sshpk](https://github.com/joyent/node-sshpk#parseprivatekeydata-format--auto-options) |
 | `promptForPassword` | Prompt for a password if not defined (or for `privateKeyPassphrase`, if `privateKey` is set). Default: `(true)` |
 | `readyTimeout` | How long (in milliseconds) to wait for the SSH handshake to complete. Default `20000` |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data\|transform_data]] before it is send / after it has been downloaded. |
 | `transformerOptions` | Optional data for the transformer script. |
 | `tryKeyboard` | Try keyboard-interactive user authentication if primary user authentication method fails. Default: `(false)` |
 | `unix` | [[Settings|target_sftp#unix]] for Linux/UNIX based targets. |
