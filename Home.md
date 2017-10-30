@@ -67,12 +67,12 @@ Add a `deploy` section:
 | `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open\|sync_when_open]] in a package. Default: `(false)` |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands\|commands]]).  |
-| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
+| `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change\|deploy_on_change]]). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
-| `env` | [[Settings|environment_settings]] for the environment of the current process. |
+| `env` | [[Settings\|environment_settings]] for the environment of the current process. |
 | `events` | Defines one or more global events. (s. [[Events\|events]]) |
 | `fastCheckForIgnores` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for patterns defined in `ignore` property. Default: `(false)` |
 | `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for packages by default. Default: `(false)` |
@@ -103,7 +103,7 @@ Add a `deploy` section:
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
 | `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open\|sync_when_open]] for all packages by default or not. Default: `(false)` |
-| `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values|values]]) |
+| `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values\|values]]) |
 
 ### Packages [[&uarr;](#settings--)]
 
