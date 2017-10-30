@@ -403,14 +403,14 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 
 | Name | Description |
 | ---- | --------- |
-| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders|values]]), that should be applied to that target. |
-| `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations|targetoperations]] |
-| `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations|targetoperations]] |
+| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders\|values]]), that should be applied to that target. |
+| `beforeDeploy` | List of operations that should be invoked BEFORE target is being deployed. s. [[Operations\|targetoperations]] |
+| `deployed` | The operations that should be invoked AFTER ALL files have been deployed successfully. s. [[Operations\|targetoperations]] |
 | `description` | The description of the target. |
 | `detail`<sup>*</sup> | Additional information that should be shown in the GUI, e.g. |
 | `diffBeforeDeploy` | Start a diff before deploy file(s) or not. Default: `(false)` |
 | `hideIf` | A list of one or more package names that indicates if that target is hidden from GUI if one of the package(s) has been selected. |
-| `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values|values#code-]]. |
+| `if` | One or more conditions (as JavaScript code) that defines if target is available or not, similar to  [[values\|values#code-]]. |
 | `inheritFrom` | One or more target name from where to inherit settings from. |
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
@@ -491,13 +491,13 @@ You can run your VS Code instance into a `host mode`, what means that you are ab
 | `autoStart` | Run on startup or not. Default: `(false)` |
 | `dir`<sup>*</sup> | The directory where incoming files should be stored. Default: `./` |
 | `maxMessageSize` | Maximum size of one remote file message. Default: `16777215` |
-| `messageTransformer`<sup>*</sup> | The path to a module that UNtransforms received message data. s. [[Transform data|transform_data]] |
+| `messageTransformer`<sup>*</sup> | The path to a module that UNtransforms received message data. s. [[Transform data\|transform_data]] |
 | `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `password` | An optional password to use for decrypting received data. |
 | `passwordAlgorithm` | The algorithm for the password to use (s. [crypto.createDecipher](https://nodejs.org/api/crypto.html#crypto_crypto_createdecipher_algorithm_password)). Default: `aes-256-ctr` |
 | `port` | The TCP port the host should be listen on. Default: `23979` |
 | `showPopupOnSuccess` | Show popup if host has been started or stopped successfully. Default: `(true)` |
-| `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data|transform_data]] |
+| `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file AFTER it has been received. s. [[Transform data\|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
 | `validator`<sup>*</sup> | The optional path to the script that validates received files. s. [Validation](#validation-) |
 | `validatorOptions` | The data for the 'validator', if needed. |
