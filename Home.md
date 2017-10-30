@@ -98,7 +98,7 @@ Add a `deploy` section:
 | `startCronJobs` | Starts the cron jobs or not (requires [vs-cron](https://github.com/mkloubert/vs-cron)). Default: `(false)` |
 | `startupCommands` | A list of one or more Visual Studio Code commands that should be run on startup. |
 | `targets` | One or more [target](#targets-) that describe where files can be deployed to. |
-| `templates` | Settings for defining custom [[template / example|templates]] repositories. |
+| `templates` | Settings for defining custom [[template / example\|templates]] repositories. |
 | `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
@@ -138,10 +138,10 @@ Add the subsection `packages` and add one or more entry:
 
 | Name | Description |
 | ---- | --------- |
-| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open|sync_when_open]] in that package. Default: `(false)` |
-| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders|values]]), that should be applied to that package. |
+| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open\|sync_when_open]] in that package. Default: `(false)` |
+| `applyValuesTo` | An object with a list of property names and their values (with optional [[placeholders\|values]]), that should be applied to that package. |
 | `button` | If defined, a [button](#buttons-) is shown in the status bar. Instead of defining properties, you can also use a boolean value, such as `(true)` or `(false)`. |
-| `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change|deploy_on_change]]). Default: `(false)` |
+| `deployOnChange` | One or more files to deploy if they change. `(true)` indicates to deploy to all files of `deployOnSave` (s. [[Deploy on change\|deploy_on_change]]). Default: `(false)` |
 | `deployOnSave` | Deploy a file of this package on save or not. This can be a list of one or more target name (s. [below](#targets-)) to deploy to or `(true)` for all targets. Default: `(false)` |
 | `description` | The description of the package. |
 | `detail`<sup>*</sup> | Additional information that should be shown in the GUI, e.g. |
@@ -150,7 +150,7 @@ Add the subsection `packages` and add one or more entry:
 | `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for this package. Default: `(false)` |
 | `fastCheckOnSync` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "sync when open" for this package. Default: `(false)` |
 | `files` | Files to include (s. [node-glob](https://github.com/isaacs/node-glob)). Default: `**` |
-| `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values|values#code-]]. |
+| `if` | One or more conditions (as JavaScript code) that defines if package is available or not, similar to  [[values\|values#code-]]. |
 | `inheritFrom` | One or more package name from where to inherit settings from. |
 | `isFor` | An optional list of one or more (host)names that package is visible for. |
 | `isHidden` | Hide package in GUI or not. Default: `(false)` |
@@ -161,11 +161,11 @@ Add the subsection `packages` and add one or more entry:
 | `showForDeploy` | Show this package for deploying or not. Default: `(true)` |
 | `showForPull` | Show this package for pulling or not. Default: `(true)` |
 | `sortOrder` | An optional number or object to sort the package elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
-| `syncWhenOpen` | [[Sync files when open|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. Default: `(false)` |
+| `syncWhenOpen` | [[Sync files when open\|sync_when_open]]. This can be an object with settings, a string with a target name from where to sync from or a boolean value, that indicates to activate the feature for all files of that package. Default: `(false)` |
 | `targets` | One or more optional and explicit target names to deploy to. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in that package or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of this [package](#packages-) instead, if its `deployOnSave` property is set to `(true)`. Default: `(false)` |
-| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open|sync_when_open]] for that package or not. Default: `(false)` |
+| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open\|sync_when_open]] for that package or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
