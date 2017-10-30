@@ -64,16 +64,16 @@ Add a `deploy` section:
 | ---- | --------- |
 | `alwaysShowPackageList` | Indicates if package list is shown, even if there is only one entry. Default: `(false)` |
 | `alwaysShowTargetList` | Indicates if target list is shown, even if there is only one entry. Default: `(false)` |
-| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open|sync_when_open]] in a package. Default: `(false)` |
+| `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open\|sync_when_open]] in a package. Default: `(false)` |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
-| `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands|commands]]).  |
+| `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands\|commands]]).  |
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change|deploy_on_change]]). Default: `(true)` |
 | `deployOnSave` | Activate or deactivate 'deploy on save' for all packages. Default: `(true)` |
 | `disableNewVersionPopups` | Disables the display of popups that reports for a new version of that extension. Default: `(false)` |
 | `displayLoadedPlugins` | Display loaded plugins in output window or not. Default: `(true)` |
 | `displayNetworkInfo` | Display network information in output window or not. Default: `(true)` |
 | `env` | [[Settings|environment_settings]] for the environment of the current process. |
-| `events` | Defines one or more global events. (s. [[Events|events]]) |
+| `events` | Defines one or more global events. (s. [[Events\|events]]) |
 | `fastCheckForIgnores` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for patterns defined in `ignore` property. Default: `(false)` |
 | `fastCheckOnChange` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on change" for packages by default. Default: `(false)` |
 | `fastCheckOnSave` | If `(true)` this will use [minimatch](https://github.com/isaacs/minimatch) instead of [node-glob](https://github.com/isaacs/node-glob) for "deploy on save" for packages by default. Default: `(false)` |
@@ -81,10 +81,10 @@ Add a `deploy` section:
 | `globals` | A list of variables that can be accessed globally (from scripts, e.g.). |
 | `host` | Settings for a host that receives files from a remote machine. (s. [host section](https://github.com/mkloubert/vs-deploy/wiki#host-)) |
 | `ignore` | An optional list of one or more [glob](https://github.com/isaacs/node-glob) pattern for files that should ignored, even if they are trying to be deployed. |
-| `imports` | One or more settings to import (s. [[Imports|imports]]). |
+| `imports` | One or more settings to import (s. [[Imports\|imports]]). |
 | `modules` | An optional list of one or more "external" plugin module files (.js) to load. |
 | `name` | A custom machine name. |
-| `open` | A list of files to open on startup. s. [[Open on startup|open_on_startup]] |
+| `open` | A list of files to open on startup. s. [[Open on startup\|open_on_startup]] |
 | `openOutputOnDeploy` | Open the output window before deploying starts or not. Default: `(true)` |
 | `openOutputOnStartup` | Open the output window on after settings have been (re)loaded or not. Default: `(false)` |
 | `packages` | One or more [package](#packages-) that describe which files of your workspace should be deployed. |
@@ -102,7 +102,7 @@ Add a `deploy` section:
 | `timeToWaitBeforeActivateDeployOnChange` | The time (in milliseconds) to wait before activating 'deploy on change' feature. |
 | `useGitIgnoreStylePatterns` | Also check directory patterns, like in `.gitignore` files, in all packages by default or not. Default: `(true)` |
 | `useTargetListForDeployOnSave` | Use `targets` property of a [package](#packages-) instead, if its 'deployOnSave' property is set to `(true)`. Default: `(false)` |
-| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open|sync_when_open]] for all packages by default or not. Default: `(false)` |
+| `useWorkspaceStartTimeForSyncWhenOpen` | Use workspace start time for [[sync when open\|sync_when_open]] for all packages by default or not. Default: `(false)` |
 | `values` | Defines one or more values that can be accessed via placeholders, e.g. (s. [[Values|values]]) |
 
 ### Packages [[&uarr;](#settings--)]
