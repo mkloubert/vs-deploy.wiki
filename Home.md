@@ -415,7 +415,7 @@ Add the subsection `targets` in your `.vscode/settings.json` file and add one or
 | `isFor` | An optional list of one or more (host)names that target is visible for. |
 | `isHidden` | Hide target in GUI or not. Default: `(false)` |
 | `loadFrom`<sup>*</sup> | The source (file) with the base data for that target. If you choose a relative path, you must keep in mind that (in that case) the path is relative to your `settings.json` file and NOT to the workspace! |
-| `mappings` | The optional list of one or more [[folder mappings|folder_mappings]]. |
+| `mappings` | The optional list of one or more [[folder mappings\|folder_mappings]]. |
 | `name` | The name of the target. |
 | `platforms` | One or more platform names the target is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform) |
 | `showIf` | A list of one or more package names that indicates if that target is only shown in GUI if one of the package(s) has been selected. |
