@@ -28,7 +28,7 @@ Deploys to a REST API that is compatible to [vs-rest-api](https://github.com/mkl
 | `password` | The password for basic authentication. |
 | `port` | The TCP of the API host. Default: `1781` |
 | `promptForPassword` | Prompt for a password if not defined. Default: `(true)` |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send / after it has been downloaded. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data\|transform_data]] before it is send / after it has been downloaded. |
 | `transformerOptions` | Optional data for the transformer script. |
 | `user` | The username for basic authentication. |
 
