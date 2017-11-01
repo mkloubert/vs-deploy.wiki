@@ -27,12 +27,12 @@ If you want to receive files from a remote machine, you have to setup your VS Co
 | Name | Description |
 | ---- | --------- |
 | `hosts` | One or more host to deploy to. |
-| `messageTransformer`<sup>*</sup> | The optional path to the script that transforms the data of a whole message BEFORE it is send. s. [[Transform data|transform_data]] |
+| `messageTransformer`<sup>*</sup> | The optional path to the script that transforms the data of a whole message BEFORE it is send. s. [[Transform data\|transform_data]] |
 | `messageTransformerOptions` | The data for the "message data transformation", if needed. |
 | `password` | An optional password to use for encrypting the data to send. |
 | `passwordAlgorithm` | The algorithm for the password to use (s. [crypto.createCipher](https://nodejs.org/api/crypto.html#crypto_crypto_createcipher_algorithm_password)). Default: `aes-256-ctr` |
 | `tag` | An optional value that also should be submitted with each JSON file message. |
-| `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data|transform_data]] |
+| `transformer`<sup>*</sup> | The optional path to the script that transforms the data of a file BEFORE it is send. s. [[Transform data\|transform_data]] |
 | `transformerOptions` | The data for the "file data transformation", if needed. |
 
 <sup>* supports [[placeholders|values]]</sup>
