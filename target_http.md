@@ -69,7 +69,7 @@ Instead of submitting the file contents in the request body, a GET request can s
 | `submitDate` | Submit the `Date` request header or not. Default: `(true)` |
 | `submitFile` | Submit the content of a file or not. Default: `(true)` |
 | `submitFileHeader` | Submit the `X-vsdeploy-file` request header that contains the path of the file that is submitted. Default: `(false)` |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data\|transform_data]] before it is send. |
 | `transformerOptions` | Optional data for the transformer script. |
 | `url` | The request URL. |
 | `user` | The optional username for [Basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication). |
