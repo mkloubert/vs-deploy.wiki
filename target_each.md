@@ -60,7 +60,7 @@ The target writes its values to the `dir` property (s. `to`) of `Template for My
 | `from`<sup>*</sup> | A list of (source) values or the path / URL to a [JSON](https://en.wikipedia.org/wiki/JSON) file that contains the values. |
 | `to` | One or more property names of the target's settings where to write the values to. |
 | `targets` | One or more target (name) to deploy. |
-| `usePlaceholders` | Use [[placeholders|values]] for the source values or not. Default: `(false)` |
+| `usePlaceholders` | Use [[placeholders\|values]] for the source values or not. Default: `(false)` |
 
 <sup>* supports [[placeholders|values]]</sup>
 
