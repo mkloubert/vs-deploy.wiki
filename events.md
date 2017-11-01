@@ -32,7 +32,7 @@ You can return a number (sync execution), a [Promise](https://developer.mozilla.
 | Name | Description |
 | ---- | --------- |
 | `description` | A description for that event. |
-| `if` | One or more conditions (as JavaScript code) that defines if event is available or not, similar to  [[values|values#code-]]. |
+| `if` | One or more conditions (as JavaScript code) that defines if event is available or not, similar to  [[values\|values#code-]]. |
 | `isFor` | A list of one or more (host)names that event is for. |
 | `name` | The name of the event. |
 | `once` | Execute once or not. Default: `(false)` |
