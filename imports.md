@@ -46,7 +46,7 @@ You are also able to define imports in the children.
 | ---- | --------- |
 | `description` | A description for the entry. |
 | `from`<sup>*</sup> | The source (file) with the settings to import. If you choose a relative path, you must keep in mind that (in that case) the path is relative to your `settings.json` file and NOT to the workspace! |
-| `if` | One or more conditions (as JavaScript code) that defines if entry is available or not, similar to  [[values|values#code-]]. |
+| `if` | One or more conditions (as JavaScript code) that defines if entry is available or not, similar to  [[values\|values#code-]]. |
 | `isFor` | A list of one or more (host)names that entry is for. |
 | `merge` | Merge with parent settings or not. Default: `(true)` |
 | `platforms` | One or more platform names the entry is for. s. [process.platform](https://nodejs.org/api/process.html#process_process_platform)
