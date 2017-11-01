@@ -38,7 +38,7 @@ Deploys to a ZIP file and sends it as attachment by mail via SMTP.
 | `requireTLS` | Requires TLS or not. Default: `(false)` |
 | `secure` | Use secure connection or not. Default: `(true)` |
 | `to` | The optional initial list of target email addresses. |
-| `transformer`<sup>*</sup> | The path to the script that [[transforms data|transform_data]] before it is send. |
+| `transformer`<sup>*</sup> | The path to the script that [[transforms data\|transform_data]] before it is send. |
 | `transformerOptions` | Optional data for the transformer script. |
 | `user` | Username |
 
