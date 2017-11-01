@@ -22,7 +22,7 @@ Defines settings for the environment of the current process.
 | Name | Description |
 | ---- | --------- |
 | `importVarsAsPlaceholders` | Automatically import environment variables as [[placeholders|values]] or not. Default: `(false)` |
-| `noPlaceholdersForTheseVars` | Defines a list of one or more variables that should NOT use [[placeholders|values]]. You also can define `(true)` to deactivate the feature for all variables. |
+| `noPlaceholdersForTheseVars` | Defines a list of one or more variables that should NOT use [[placeholders\|values]]. You also can define `(true)` to deactivate the feature for all variables. |
 | `vars`<sup>*</sup> | Defines one or more additional [environment variable](#variables) for the current process. |
 
 <sup>* supports [[placeholders|values]]</sup>
