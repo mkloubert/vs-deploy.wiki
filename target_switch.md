@@ -48,7 +48,7 @@ Switches between existing targets.
 
 | Name | Description |
 | ---- | --------- |
-| `options` | One or more [option](#options). Can also be one or more string which the [targets](homei#targets-) to deploy to. |
+| `options` | One or more [option](#options). Can also be one or more string which the [targets](home#targets-) to deploy to. |
 
 ## Options
 
