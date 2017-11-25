@@ -59,4 +59,4 @@ You can change the state of a switch by using the `Deploy: Change switch` (`exte
 | `description` | The description. |
 | `isDefault` | Is default option or not. Default: `(false)` |
 | `name` | The (display) name. |
-| `targets` | One or more [targets](home#targets-) (name) to deploy to. |
+| `targets` | One or more [target](home#targets-) (names) to deploy to. |
