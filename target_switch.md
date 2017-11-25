@@ -2,7 +2,9 @@
 
 # [!!!IN DEVELOPMENT!!!] Switch
 
-Switches between existing targets.
+Switches between existing [targets](home#targets-).
+
+You can change the state of a switch by using the `Deploy: Change switch` (`extension.deploy.changeSwitch`) command.
 
 ```json
 {
@@ -52,4 +54,9 @@ Switches between existing targets.
 
 ## Options
 
-
+| Name | Description |
+| ---- | --------- |
+| `description` | The description. |
+| `isDefault` | Is default option or not. Default: `(false)` |
+| `name` | The (display) name. |
+| `targets` | One or more [targets](home#targets-) (name) to deploy to. |
