@@ -2,7 +2,7 @@
 
 # [!!!IN DEVELOPMENT!!!] Slack
 
-[Uploads]() to a slack workspace.
+[Uploads](https://api.slack.com/methods/files.upload) to a slack workspace.
 
 ```json
 {
