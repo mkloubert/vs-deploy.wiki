@@ -98,4 +98,5 @@ You can change the state of a switch by using the `Deploy: Change switch` (`exte
 | `description` | The description. |
 | `isDefault` | Is default option or not. Default: `(false)` |
 | `name` | The (display) name. |
+| `sortOrder` | An optional number or object to sort the option elements. If this value is an object, it is searched for a property that contains the name of the current machine, by using its value as sort value. Default: `0` |
 | `targets` | One or more [target](home#targets-) (names) to deploy to. |
