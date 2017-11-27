@@ -14,7 +14,12 @@ The following sub chapters lists all translation properties which are part of [e
 
 Language file: [fr.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/fr.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `plugins.slack` |
+| `plugins.switch` |
+| `selected` |
+| `workspace` |
 
 ### Portuguese
 
@@ -22,16 +27,31 @@ Up-to-date
 
 Language file: [pt-br.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/pt-br.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `plugins.slack` |
+| `plugins.switch` |
+| `selected` |
+| `workspace` |
 
 ### Spanish (es)
 
 Language file: [es.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/es.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `plugins.slack` |
+| `plugins.switch` |
+| `selected` |
+| `workspace` |
 
 ### Russian (ru)
 
 Language file: [ru.ts](https://github.com/mkloubert/vs-deploy/blob/master/src/lang/ru.ts)
 
-Up-to-date
+| Property |
+| ---- |
+| `plugins.slack` |
+| `plugins.switch` |
+| `selected` |
+| `workspace` |
