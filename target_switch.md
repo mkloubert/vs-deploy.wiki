@@ -4,7 +4,7 @@
 
 Switches between existing [targets](home#targets-).
 
-You can change the state of a switch by using the `Deploy: Change switch` (`extension.deploy.changeSwitch`) command.
+You can change the state of a switch by using the `Deploy: Change switch` (`extension.deploy.changeSwitch`) command or a [button](#button).
 
 ```json
 {
