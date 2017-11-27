@@ -65,6 +65,7 @@ Add a `deploy` section:
 | `alwaysShowPackageList` | Indicates if package list is shown, even if there is only one entry. Default: `(false)` |
 | `alwaysShowTargetList` | Indicates if target list is shown, even if there is only one entry. Default: `(false)` |
 | `alwaysSyncIfNewer` | Always synchronize a local file with a newer one when using [[sync when open\|sync_when_open]] in a package. Default: `(false)` |
+| `autoSelectWorkspace` | Select the workspace by active text editor automatically or not. Default `(false)` |
 | `clearOutputOnStartup` | Clear output on startup or not. Default: `(false)` |
 | `commands` | A list of one or more script based commands to register to VS Code (s. [[Commands\|commands]]).  |
 | `deployOnChange` | Activate or deactivate 'deploy on change' for all packages (s. [[Deploy on change\|deploy_on_change]]). Default: `(true)` |
