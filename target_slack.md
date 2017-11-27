@@ -24,5 +24,5 @@
 
 | Name | Description |
 | ---- | --------- |
-| `channels` | One or more channel IDs, separated by comma. |
+| `channels` | One or more channel IDs to deploy to. |
 | `token` | The [API token](https://api.slack.com/custom-integrations) to use. |
