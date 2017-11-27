@@ -1,6 +1,6 @@
 [[Home]] >> [[Targets|Home#targets-]] >> switch
 
-# [!!!IN DEVELOPMENT!!!] Switch
+Switch
 
 Switches between existing [targets](home#targets-).
 
