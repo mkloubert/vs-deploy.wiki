@@ -231,6 +231,7 @@ The extension supports the following target types:
 | [[Remote machines like other VS Code instances\|target_remote]] | |
 | [[REST APIs\|target_api]] like [vs-rest-api](https://github.com/mkloubert/vs-rest-api) | :heavy_check_mark: |
 | [[SFTP\|target_sftp]] | :heavy_check_mark: |
+| [[Slack\|target_slack]] | |
 | [[SQL\|target_sql]] | |
 | [[ZIP files\|target_zip]] | :heavy_check_mark: |
 
@@ -244,6 +245,7 @@ There also some special target types you can use:
 | [map](target_map) | Iterates over a list of object that contains properties (and their values) and deploys for each of them. |
 | [pipeline](target_pipeline) | Pipes a list of sources files to a new destination, by using a script and sends the new file list to a target. |
 | [prompt](target_prompt) | Asks the user for a list of settings that will be applied to one or more other targets. |
+| [switch](target_switch) | Switches between targets. |
 | [test](target_test) | A mock deployer, which is a good tool to check package configuration(s). | :heavy_check_mark: |
 
 Add the subsection `targets` in your `.vscode/settings.json` file and add one or more entry:
