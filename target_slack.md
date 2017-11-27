@@ -1,6 +1,6 @@
 [[Home]] >> [[Targets|Home#targets-]] >> slack
 
-# [!!!IN DEVELOPMENT!!!] Slack
+# Slack
 
 [Uploads](https://api.slack.com/methods/files.upload) to a slack workspace.
 
