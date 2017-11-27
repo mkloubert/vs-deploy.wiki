@@ -91,6 +91,13 @@ You can change the state of a switch by using the `Deploy: Change switch` (`exte
 
 <sup>* supports [[placeholders|values]]</sup>
 
+### Additional [[placeholders|values]]
+
+| Name | Description |
+| ---- | --------- |
+| `selectedSwitch` | The name of the current switch. |
+| `selectedSwitchOption` | The name of the selected switch option. |
+
 ## Options
 
 | Name | Description |
