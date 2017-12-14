@@ -25,7 +25,7 @@ But you also have the chance to define a [custom credential provider](#credentia
 
 | Name | Description |
 | ---- | --------- |
-| `acl` | The ACL for the files in bucket. Default: `public-read` |
+| `acl` | The ACL for the files in bucket, s. [Access Control List (ACL) Overview](https://docs.aws.amazon.com/en_us/AmazonS3/latest/dev/acl-overview.html#canned-acl). Default: `public-read` |
 | `bucket` | The name of the bucket to deploy to. |
 | `checkBeforeDeploy` | Check for newer files before a deployment starts or not.  Default: `(false)` |
 | `contentType` | Defines the content type for all files explicit. |
