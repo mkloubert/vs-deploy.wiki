@@ -514,16 +514,14 @@ Each received file can be validated before it is saved, by using a script.
 An example of a "validator script":
 
 ```javascript
-exports.validate = function(args) {
-    return new Promise(function(resolve, reject) {
-        // take all, but "wwwroot/lib/jquery/LICENSE.txt"
-        resolve('wwwroot/lib/jquery/LICENSE.txt' != args.value.name);
+exports.validate = async function(args) {
+    // take all, but "wwwroot/lib/jquery/LICENSE.txt"
+    return 'wwwroot/lib/jquery/LICENSE.txt' != args.value.name;
 
-        // TIP: you can overwrite the 'args.context.target' property
-        //      if you want to define a new target path
-        //      for the file
-    });
-}
+    // TIP: you can overwrite the 'args.context.target' property
+    //      if you want to define a new target path
+    //      for the file
+};
 ```
 
 ##### args
